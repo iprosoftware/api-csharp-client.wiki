@@ -29,12 +29,14 @@ grant_type=client_credentials
 
 _Response:_
 
+```
 HTTP/1.1 200 OK
 Cache-Control: no-cache, no-store, max-age=0, must-revalidate
 Pragma: no-cache
 Content-Length: 1569
 Content-Type: application/json; charset=utf-8
 Date: Sun, 24 Nov 2013 13:50:36 GMT
+```
 
 ```json
 {
