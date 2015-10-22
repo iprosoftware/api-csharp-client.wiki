@@ -1,1 +1,15 @@
-Welcome to the api-csharp-client wiki!
+## Authentication
+
+[OAuth](#OAuth)
+
+## Availability
+
+[ Get Availability](#GetAvailability)
+
+## Bookings
+
+## Properties
+
+## Attributes
+
+
