@@ -1,5 +1,3 @@
-#iPro software API
-
 ## Authentication
 
 ## Availability
