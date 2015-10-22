@@ -2,7 +2,7 @@
 
 **Request Url: /apis/sources**
 
-_Response data:_ 
+_Response example data:_ 
 ```
 [
   {
@@ -21,7 +21,7 @@ _Response data:_
 
 **Request Url: /apis/bookingrules**
 
-_Response data:_
+_Response example data:_
 
 ```
 {
