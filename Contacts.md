@@ -1,5 +1,9 @@
 **Request Url: /apis/contacts?size=15&index=1&term=**
 
+* `size` is the page size, default value is 15.
+* `index` starts from 1, default value is 1.
+* `term` 
+
 _Response:_
 
 ```json
