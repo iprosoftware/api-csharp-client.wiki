@@ -10,6 +10,7 @@ You need access tokens in order to make API calls to iPro channel system. Follow
 
 _Request:_
 
+```
 POST /oauth/2.0/token HTTP/1.1
 Authorization: Basic MTAwMDo3Y2Y1MjI3OGViMzc0ZjdkYjU1ODg0MmZmOTBmMzM5MzI=
 Content-Type: application/x-www-form-urlencoded; charset=utf-8
@@ -20,6 +21,7 @@ Content-Length: 29
 Expect: 100-continue
 
 grant_type=client_credentials
+```
 
 * Authorization =base64(client_id:client:secret)
 * demo.ipro-software.com should be changed into the host who authorized your application.
