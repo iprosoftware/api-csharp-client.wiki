@@ -2,7 +2,7 @@
 
 * `size` is the page size, default value is 15.
 * `index` starts from 1, default value is 1.
-* `term` 
+* `term` will be used to match FirstName, LastName, Email, City, Postcode in server.
 
 _Response:_
 
