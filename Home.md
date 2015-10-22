@@ -1,10 +1,10 @@
 ## Authentication
 
-[OAuth](#OAuth)
+[OAuth](#/ipro-software/api-csharp-client/wiki/Authentication)
 
 ## Availability
 
-[ Get Availability](#GetAvailability)
+[Get Availability](#/ipro-software/api-csharp-client/wiki/Availability)
 
 ## Bookings
 
