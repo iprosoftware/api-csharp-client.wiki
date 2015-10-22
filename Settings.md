@@ -1,6 +1,6 @@
-## Sources
+## 1. Sources
 
-1. /apis/sources
+**Request Url: /apis/sources**
 
 _Response data:_ 
 ```
@@ -17,7 +17,9 @@ _Response data:_
 
 ```
 
-2. /apis/bookingrules
+## 2. Booking Rules
+
+**Request Url: /apis/bookingrules**
 
 _Response data:_
 
