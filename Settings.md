@@ -3,7 +3,7 @@
 **Request Url: /apis/sources**
 
 _Response example data:_ 
-```
+```json
 [
   {
     "Id": 64,
