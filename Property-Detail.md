@@ -1,0 +1,237 @@
+**Request Url: /apis/property/{propertyId}**
+
+* `propertyId` is the property id, it is int.
+
+_Response:_
+
+```json
+{
+  "Id": 8849,
+  "Name": "Casa Jade",
+  "PropertyName": "Casa Jade",
+  "Title": "Casa Jade",
+  "Suspended": false,
+  "Withdrawn": false,
+  "HideOnWebsite": false,
+  "DisableOnlineBooking": false,
+  "PropertyReference": "1",
+  "PropertyWebsite": null,
+  "Intro": "5 bedroom 3 bathroom luxury Villa, with fully heated swimming pool in Adeje Tenerife. This Villa has everything you would need in a Luxurious Setting. The 2 King-Size Master bedrooms are spacious with there own private balconies and have views of the mountains, pool and surrounding areas.",
+  "MainDescription": "\n\u003cp\u003eCasa Jade is a Stunning Modern built Villa, set over 2 storeys\nand\u0026nbsp; is situated within a Quiet Residential area that\noverlooks the fabulous Del Duque Coastline. This Villa still\nretains a more traditional theme, with Quality Furnishings and\nFurniture throughout.\u0026nbsp; There are typical ceramic terraces,\nfront and rear for sun-bathing and the Pool is completely\nsurrounded by synthetic grass for comfort and safety.\u003cbr /\u003e\n\u003cbr /\u003e\n This Villa is fully equipped with everything you would need for\nyour stay in a Spacious and Relaxing atmosphere.\u0026nbsp; All bedrooms\nare large, two with en-suite and two with balcony terraces enjoying\nviews of the pool and coast. Great for families and couples who\nneed to be near all the amenities and the beach.\u003cbr /\u003e\n\u003cbr /\u003e\n The Heated Swimming Pool (October onwards) is a generous size, 8\nmetres x 5 metres with ample sunbeds and seating for Al Fresco\ndining.\u003cbr /\u003e\n\u003cbr /\u003e\n The \u0027Gran Sur Shopping Complex\u0027 is nearby with Bars, Restaurants,\nShops, Supermarket and Taxi Rank and Local Shop is only a 3 minute\nwalk.\u003c/p\u003e\n\n\u003cp\u003e\u0026nbsp;\u003c/p\u003e\n",
+  "Currency": "€",
+  "HideRates": false,
+  "MinRate": 1395.00,
+  "MaxRate": 1895,
+  "Commission": null,
+  "BreakagesDeposit": 200,
+  "RentalNotesTitle": "Booking Notes",
+  "RentalNotes": "\n\u003cp\u003e\u003cspan\u003e\u003cem\u003eNB:Prices may be subject to change at the advertiser\u0027s\ndiscretion.\u003c/em\u003e\u003c/span\u003e\u003c/p\u003e\n\n\u003cp\u003e\u003cspan\u003eThe price is for the Villa and not per person.\u003cem\u003e\u003cbr /\u003e\n\u003c/em\u003e\u003c/span\u003e\u003c/p\u003e\n\n\u003cp\u003eA deposit will be required in advance for every booking. PayPal\navailable for the deposit if required, just ask when booking.\nCredit cards also accepted through PayPal (PayPal charges will\napply).\u003c/p\u003e\n\n\u003cp\u003e\u003cbr /\u003e\n \u003cstrong\u003eCancellation policy\u003c/strong\u003e: The booking deposit is\nnon-refundable.\u003c/p\u003e\n\n\u003cp\u003e\u003cbr /\u003e\n \u003cem\u003eWe only accept bookings for two weeks over the Christmas and\nNew Y\u003c/em\u003eear.\u003c/p\u003e\n",
+  "Address": "Calle El Sauce C74 \u0026 15",
+  "Address2": "Costa Adeje",
+  "City": "Tenerife",
+  "County": "Canary Islands",
+  "Postcode": "1",
+  "Country": "Spain",
+  "Url": "/tenerife/costa-adeje/casa-jade/",
+  "GeoLocation": "28.0940528753818,-16.72355090831229,19",
+  "Location": [
+    "Tenerife",
+    "Costa Adeje"
+  ],
+  "Attributes": {
+    "Property Type": [
+      "Villa"
+    ],
+    "Theme": [
+      "Golf",
+      "Family",
+      "Luxury",
+      "Beach"
+    ],
+    "Distances": [
+      "Walking Distance to Beach",
+      "Walking Distance to Bars/Restaurants",
+      "Walking Distance to Taxi Rank"
+    ],
+    "Amenities": [
+      "BBQ",
+      "Internet Access",
+      "DVD Player",
+      "Stereo System",
+      "Sea Views",
+      "Wi-Fi",
+      "Full UK TV- ie BBC \u0026 Itv Etc",
+      "Flat Screen TV",
+      "Garden Furniture",
+      "Cot Available",
+      "High Chair",
+      "Safe"
+    ],
+    "Kitchen Amenities": [
+      "Fridge",
+      "Fridge/Freezer",
+      "Washing Machine",
+      "Microwave",
+      "Dishwasher",
+      "Cooker \u0026 Hob",
+      "Coffee Machine",
+      "Toaster \u0026 Kettle",
+      "Iron \u0026 Board"
+    ],
+    "Living Area": [
+      "Seating for 8 People"
+    ],
+    "Bedroom Types": [
+      "2 Double beds",
+      "4 x Twin Beds"
+    ],
+    "Bedrooms": [
+      "4"
+    ],
+    "Activities": [
+      "Golf",
+      "Cycling",
+      "Watersports",
+      "Places of Interest",
+      "Diving Snorkelling",
+      "Waterpark",
+      "Restaurants",
+      "Bars",
+      "Nightlife",
+      "Supermarkets",
+      "Shopping"
+    ],
+    "Suitability": [
+      "Children Welcome",
+      "Children Welcome over the age of 10",
+      "Elderly Friendly Properties"
+    ],
+    "Bathrooms": [
+      "4"
+    ],
+    "Sleeps": [
+      "6"
+    ],
+    "Swimming Pool": [
+      "Private",
+      "Heated"
+    ],
+    "Local Area": [
+      "Local Shop"
+    ],
+    "Nearest Airport": [
+      "Tenerife South"
+    ],
+    "Security Deposit Required": [
+      "£200 GBP"
+    ],
+    "Rental Agreement Type": [
+      "Guaranteed Rental"
+    ]
+  },
+  "SEOTitle": "Casa Jade",
+  "SEOKeywords": "",
+  "SEODescription": "Casa Jade",
+  "Rooms": [
+    {
+      "Id": 10303,
+      "Name": "Double Bedroom With Sea View",
+      "Description": "Lovely double bedrooms with everything you need",
+      "Amenities": [
+        "BED LINEN \u0026 TOWELS",
+        "ALARM CLOCK",
+        "CUPBOARD",
+        "DOUBLE BED",
+        "BUILT-IN WARDROBES",
+        "NIGHT TABLES",
+        "READING LAMPS",
+        "BALCONY",
+        "SATELLITE TV",
+        "AIR CONDITIONING"
+      ],
+      "Sleeps": 2,
+      "RoomNumbers": [
+        
+      ],
+      "Type": 0
+    },
+    {
+      "Id": 10304,
+      "Name": "",
+      "Description": "",
+      "Amenities": [
+        "DOUBLE BED"
+      ],
+      "Sleeps": null,
+      "RoomNumbers": [
+        
+      ],
+      "Type": 0
+    },
+    {
+      "Id": 10305,
+      "Name": "",
+      "Description": "",
+      "Amenities": [
+        "DOUBLE BED"
+      ],
+      "Sleeps": null,
+      "RoomNumbers": [
+        
+      ],
+      "Type": 0
+    },
+    {
+      "Id": 10306,
+      "Name": "",
+      "Description": "",
+      "Amenities": [
+        "DOUBLE BED"
+      ],
+      "Sleeps": null,
+      "RoomNumbers": [
+        
+      ],
+      "Type": 0
+    },
+    {
+      "Id": 10488,
+      "Name": "Outside Space",
+      "Description": "Lovely garden and pool area",
+      "RoomType": "LIVING ROOM",
+      "Amenities": [
+        "SOFA"
+      ],
+      "Type": 1
+    },
+    {
+      "Id": 10507,
+      "Name": "Large Cinema Room",
+      "Description": "Massive wide screen",
+      "RoomType": "LIVING ROOM",
+      "Amenities": [
+        "SOFA"
+      ],
+      "Type": 1
+    },
+    {
+      "Id": 10883,
+      "Name": "",
+      "Description": "",
+      "RoomType": "BATHROOM",
+      "Amenities": [
+        "TOILET"
+      ],
+      "Type": 1
+    }
+  ],
+  "Distances": [
+    {
+      "Name": "Beach xyz",
+      "Distance": 10,
+      "DistanceUnit": "MINUTES WALK",
+      "DistanceType": "BEACH"
+    }
+  ]
+}
+```
