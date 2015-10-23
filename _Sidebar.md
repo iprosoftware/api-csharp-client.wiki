@@ -7,3 +7,4 @@
 * [Contacts](/ipro-software/api-csharp-client/wiki/Contacts)
 * Properties
   * [Properties](/ipro-software/api-csharp-client/wiki/Properties)
+  * [Property Detail](/ipro-software/api-csharp-client/wiki/Property-Detail)
