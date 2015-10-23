@@ -1,0 +1,77 @@
+**Request Url: /apis/propertysearch?size=15&index=1&checkIn=2015-09-21&checkout=2015-10-21&Adults=1&Children=&Nights=&PriceFilterType=Nightly&NightlyPriceRange=10,600&WeeklyPriceRange=**
+
+* `PriceFilterType` can be "Nightly" or "Weekly". If it is Nightly, then NightlyPriceRange should be set. If it is Weekly, then WeeklyPriceRange should be set.
+
+_Response:_
+
+```json
+{
+  "TotalHits": 2,
+  "Items": [
+    {
+      "Id": 9257,
+      "Name": "Casa Vinatigo",
+      "Title": "Casa Vinatigo",
+      "Reference": "7",
+      "Description": "Casa Vinatigo is the principal property on Amarilla Golf’s Championship course.Built in 1986 by one of the founding partners for himself and his family the house has an unrivalled and spectacular  position with commanding views over the course’s signature 110M Par 3... 5th hole.\r\n",
+      "Location": "Amarilla Golf",
+      "Image": "www.iprodemo.co.uk/media/356148/photo 1-10.JPG?id=9259\u0026scale=both\u0026mode=crop\u0026quality=70\u0026width=350\u0026height=250",
+      "InActive": false,
+      "Bathrooms": "2",
+      "Bedrooms": "3",
+      "Sleeps": "6",
+      "Price": 1320,
+      "PriceRange": "€1320",
+      "PropertyType": "Villa",
+      "Wifi": false,
+      "PropertyWebsite": "",
+      "Url": "/tenerife/amarilla-golf/casa-vinatigo/",
+      "Commission": "10.00",
+      "Owner": {
+        "CompanyId": 1910,
+        "CompanyName": "Sarah Duthoit",
+        "ContactId": 1910,
+        "Email": "andy.jones@ipro-software.com",
+        "Phone": "",
+        "Rep": 2075
+      },
+      "IsAvailable": true,
+      "IsBrokenRule": false,
+      "AvailabilityMessage": null,
+      "RatesIncludeVat": false
+    },
+    {
+      "Id": 8867,
+      "Name": "Villa Tinali",
+      "Title": "5 Bedroom Villa with Heated Pool and Jacuzzi Hot Tub",
+      "Reference": "14",
+      "Description": "Villa Tinali is conveniently situated, in a semi-rural location, in the town of Guaragacho. Local amenities, shops, restaurants, bars and supermarkets are all close to hand. Sleeping 11 adults, there are 5 Spacious Bedrooms, 3 bath/shower rooms and Private Heated Swimming Pool - (9mtrs x 5mtrs)",
+      "Location": "Garagacho",
+      "Image": "www.iprodemo.co.uk/media/349527/js57_IMG_1580.jpg?id=9094\u0026scale=both\u0026mode=crop\u0026quality=70\u0026width=350\u0026height=250",
+      "InActive": true,
+      "Bathrooms": "3",
+      "Bedrooms": "5",
+      "Sleeps": "13",
+      "Price": 1400,
+      "PriceRange": "£1400 - £800",
+      "PropertyType": "Villa",
+      "Wifi": false,
+      "PropertyWebsite": "",
+      "Url": "/tenerife/garagacho/villa-tinali/",
+      "Commission": "10.00",
+      "Owner": {
+        "CompanyId": 1909,
+        "CompanyName": "Safdar \u0026 Tina Ali",
+        "ContactId": 1909,
+        "Email": "andy.jones@ipro-software.com",
+        "Phone": "",
+        "Rep": 2075
+      },
+      "IsAvailable": true,
+      "IsBrokenRule": false,
+      "AvailabilityMessage": null,
+      "RatesIncludeVat": false
+    }
+  ]
+}
+```
