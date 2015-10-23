@@ -4,7 +4,6 @@ _Request:_
 
 ```
 Properties[0].Id=8849&Properties[0].Checkin=2015-11-15&Properties[0].Checkout=2015-11-25&Properties[0].Adults=1&Properties[0].Children=&Properties[0].Infants=
-
 ```
 
 _Response:_
