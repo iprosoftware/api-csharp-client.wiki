@@ -1,4 +1,4 @@
-* [Get Started](/ipro-software/api-csharp-client/wiki/Get Started)
+* [Get Started](/ipro-software/api-csharp-client/wiki/Get-Started)
 * Settings
   * [Sources](/ipro-software/api-csharp-client/wiki/Sources)
   * [Booking Rules](/ipro-software/api-csharp-client/wiki/Booking-Rules)
