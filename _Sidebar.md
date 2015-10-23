@@ -4,3 +4,6 @@
   * [Booking Tags](/ipro-software/api-csharp-client/wiki/Booking-Tags)
   * [Locations](/ipro-software/api-csharp-client/wiki/Locations)
   * [Attributes](/ipro-software/api-csharp-client/wiki/Attributes)
+* [Contacts](/ipro-software/api-csharp-client/wiki/Contacts)
+* Properties
+  * [Properties](/ipro-software/api-csharp-client/wiki/Properties)
