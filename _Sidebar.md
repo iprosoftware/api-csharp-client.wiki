@@ -10,3 +10,21 @@
   * [Property Detail](/ipro-software/api-csharp-client/wiki/Property-Detail)
   * [Property Images](/ipro-software/api-csharp-client/wiki/Property-Images)
   * [Property Extras](/ipro-software/api-csharp-client/wiki/Property-Extras)
+  * [Property Rates](/ipro-software/api-csharp-client/wiki/Property-Rates)
+  * [Property Availabilities](/ipro-software/api-csharp-client/wiki/Property-Availabilities)
+  * [Property Day Availabilities](/ipro-software/api-csharp-client/wiki/Property-Day-Availabilities)
+  * [Property Rooms](/ipro-software/api-csharp-client/wiki/Property-Rooms)
+  * [Property Distances](/ipro-software/api-csharp-client/wiki/Property-Distances)
+  * [Property All](/ipro-software/api-csharp-client/wiki/Property-All)
+  * [Property Search](/ipro-software/api-csharp-client/wiki/Property-Search)
+  * [Property Enquiries](/ipro-software/api-csharp-client/wiki/Property-Enquiries)
+* Enquries
+  * [Create Enquiry](/ipro-software/api-csharp-client/wiki/Create-Enquiry)
+* Bookings
+  * [Calculate Booking](/ipro-software/api-csharp-client/wiki/Calculate-Booking)
+  * [Create Booking](/ipro-software/api-csharp-client/wiki/Create-Booking)
+* Reviews
+  * [Reviews](/ipro-software/api-csharp-client/wiki/Reviews)
+  * [Create Review](/ipro-software/api-csharp-client/wiki/Create-Review)
+* Payments
+  * [Create Payment](/ipro-software/api-csharp-client/wiki/Create-Payment)
