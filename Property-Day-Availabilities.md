@@ -1,5 +1,10 @@
 **Request Url: /apis/property/{propertyId}/dayavailability**
 
+`a` -- Available
+`b` -- Booked
+`u` -- Unavailable/Blocked out
+`p` -- Provisional
+
 _Response:_
 
 ```json
