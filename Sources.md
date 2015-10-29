@@ -1,6 +1,6 @@
 **Request Url: /apis/sources**
 
-* You can set `If-Modified-Since in the request headers. This should be UTC date time.
+* You can set `If-Modified-Since` in the request headers. This should be UTC date time.
 If the data is not modified since that date, we will return status code 304 (NotModified) and empty body.
 
 _Response:_ 
