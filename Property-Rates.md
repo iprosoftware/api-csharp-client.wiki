@@ -4,28 +4,31 @@ _Response:_
 
 ```json
 [
-  {
-    "Id": 17570,
-    "StartDate": "2013-11-01",
-    "EndDate": "2020-03-31",
-    "WeeklyRate": null,
-    "NightlyRate": 665.00,
-    "WeekendRate": null,
-    "DiscountWeeklyRate": null,
-    "DiscountWeekendRate": null,
-    "DiscountNightlyRate": null,
-    "DiscountMonthlyRate": null,
-    "ThreeNightShortBreakRate": null,
-    "FourNightShortBreakRate": null,
-    "MonthlyRate": null,
-    "MinimumCharge": null,
-    "Currency": "€",
-    "Occupancy": null,
-    "OccupancyIncrement": null,
-    "ExtraAdults": null,
-    "ExtraChildren": null,
-    "MinStay": null,
-    "ChangeoverDays": null
-  }
+    {
+        "Id": 16640,
+        "StartDate": "2015-11-12",
+        "EndDate": "2016-11-12",
+        "WeeklyRate": null,
+        "NightlyRate": 300,
+        "WeekendRate": 500,
+        "DiscountWeeklyRate": null,
+        "DiscountWeekendRate": null,
+        "DiscountNightlyRate": null,
+        "DiscountMonthlyRate": null,
+        "ThreeNightShortBreakRate": null,
+        "FourNightShortBreakRate": null,
+        "MonthlyRate": 0,
+        "MinimumCharge": 0,
+        "Currency": "$",
+        "Occupancy": null,
+        "OccupancyIncrement": null,
+        "ExtraAdults": null,
+        "ExtraChildren": null,
+        "MinStay": 3,
+        "ChangeoverDays": {
+            "Arrival": "Any",
+            "Departure": "Wednesday,Thursday,Friday,Saturday,Sunday"
+        }
+    }
 ]
 ```
