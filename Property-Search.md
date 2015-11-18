@@ -2,6 +2,9 @@
 
 * `PriceFilterType` can be "Nightly" or "Weekly". If it is Nightly, then `NightlyPriceRange` should be set. If it is Weekly, then `WeeklyPriceRange` should be set.
 
+* `Attributes` First call this api: `apis/amenities` to get all the attributes and cache them in your system.
+For example, you see the json data in that page: https://github.com/ipro-software/api-csharp-client/wiki/Attributes, if you want to get the result with attributes: 4 double beds, 4th Floor, then you can pass the attributes parameter in the api. The request url will be like /apis/propertysearch?size=15&index=1&checkIn=2015-09-21&checkout=2015-10-21&Adults=1&Children=&attributes=7052,1350
+
 _Response:_
 
 ```json
