@@ -5,11 +5,7 @@ We have `RateMode` with Fixed = 0, ByGroupSize = 1
 
 `NightlyRateMode` & `MonthlyRateMode`'s value type is RateMode.
 
-`RateGroupTypeID` can be 
-
-Nightly = 1,
-Weekly = 2,
-Monthly = 3
+`RateGroupTypeID` can be None = 0, Nightly = 1, Weekly = 2, Monthly = 3
 
 _Response:_
 
