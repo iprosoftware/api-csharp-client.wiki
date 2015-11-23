@@ -5,30 +5,48 @@ _Response:_
 ```json
 [
     {
-        "Id": 16640,
-        "StartDate": "2015-11-12",
-        "EndDate": "2016-11-12",
+        "Id": 16629,
+        "StartDate": "2017-07-09",
+        "EndDate": "2017-07-15",
         "WeeklyRate": null,
-        "NightlyRate": 300,
-        "WeekendRate": 500,
+        "NightlyRate": 549,
+        "WeekendRate": null,
         "DiscountWeeklyRate": null,
         "DiscountWeekendRate": null,
         "DiscountNightlyRate": null,
         "DiscountMonthlyRate": null,
         "ThreeNightShortBreakRate": null,
         "FourNightShortBreakRate": null,
-        "MonthlyRate": 0,
-        "MinimumCharge": 0,
-        "Currency": "$",
+        "MonthlyRate": null,
+        "MinimumCharge": null,
+        "Currency": "£",
         "Occupancy": null,
         "OccupancyIncrement": null,
         "ExtraAdults": null,
         "ExtraChildren": null,
-        "MinStay": 3,
+        "MinStay": 7,
         "ChangeoverDays": {
             "Arrival": "Any",
-            "Departure": "Wednesday,Thursday,Friday,Saturday,Sunday"
-        }
+            "Departure": "Any"
+        },
+        "NightlyRateMode": 1,
+        "NightlyRates": [],
+        "MonthlyRateMode": 0,
+        "ByLengthOfStay": false,
+        "GroupSizeRates": [
+            {
+                "RateGroupTypeID": 1,
+                "Guests": 1,
+                "LengthOfStay": 2,
+                "Amount": 23
+            },
+            {
+                "RateGroupTypeID": 1,
+                "Guests": 1,
+                "LengthOfStay": 5,
+                "Amount": 55
+            }
+        ]
     }
 ]
 ```
