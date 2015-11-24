@@ -5,7 +5,7 @@ We have `RateMode` with Fixed = 0, ByGroupSize = 1
 
 `NightlyRateMode` & `MonthlyRateMode`'s value type is RateMode.
 
-`RateGroupTypeID` can be None = 0, Nightly = 1, Weekly = 2, Monthly = 3
+`RateGroupTypeId` can be None = 0, Nightly = 1, Weekly = 2, Monthly = 3
 
 _Response:_
 
@@ -37,7 +37,6 @@ _Response:_
             "Departure": "Any"
         },
         "NightlyRateMode": 1,
-        "NightlyRates": [],
         "MonthlyRateMode": 0,
         "ByLengthOfStay": false,
         "GroupSizeRates": [
