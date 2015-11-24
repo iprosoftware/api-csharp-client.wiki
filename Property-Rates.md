@@ -12,11 +12,11 @@ _Response:_
 ```json
 [
     {
-        "Id": 16629,
-        "StartDate": "2017-07-09",
-        "EndDate": "2017-07-15",
+        "Id": 16648,
+        "StartDate": "2015-11-24",
+        "EndDate": "2016-02-20",
         "WeeklyRate": null,
-        "NightlyRate": 549,
+        "NightlyRate": null,
         "WeekendRate": null,
         "DiscountWeeklyRate": null,
         "DiscountWeekendRate": null,
@@ -25,10 +25,10 @@ _Response:_
         "ThreeNightShortBreakRate": null,
         "FourNightShortBreakRate": null,
         "MonthlyRate": null,
-        "MinimumCharge": null,
-        "Currency": "£",
+        "MinimumCharge": 10,
+        "Currency": null,
         "Occupancy": null,
-        "OccupancyIncrement": null,
+        "OccupancyIncrement": 1,
         "ExtraAdults": null,
         "ExtraChildren": null,
         "MinStay": 7,
@@ -37,20 +37,45 @@ _Response:_
             "Departure": "Any"
         },
         "NightlyRateMode": 1,
+        "NightlyRates": null,
         "MonthlyRateMode": 0,
-        "ByLengthOfStay": false,
+        "ByLengthOfStay": true,
         "GroupSizeRates": [
             {
                 "RateGroupTypeId": 1,
-                "Guests": 1,
-                "LengthOfStay": 2,
-                "Amount": 23
+                "Guests": 2,
+                "LengthOfStay": 1,
+                "Amount": 69.29
             },
             {
                 "RateGroupTypeId": 1,
-                "Guests": 1,
-                "LengthOfStay": 5,
-                "Amount": 55
+                "Guests": 2,
+                "LengthOfStay": 3,
+                "Amount": 20
+            },
+            {
+                "RateGroupTypeId": 1,
+                "Guests": 4,
+                "LengthOfStay": 1,
+                "Amount": 80
+            },
+            {
+                "RateGroupTypeId": 1,
+                "Guests": 4,
+                "LengthOfStay": 3,
+                "Amount": 40
+            },
+            {
+                "RateGroupTypeId": 1,
+                "Guests": 7,
+                "LengthOfStay": 1,
+                "Amount": 85
+            },
+            {
+                "RateGroupTypeId": 1,
+                "Guests": 7,
+                "LengthOfStay": 3,
+                "Amount": 80
             }
         ]
     }
