@@ -42,13 +42,13 @@ _Response:_
         "ByLengthOfStay": false,
         "GroupSizeRates": [
             {
-                "RateGroupTypeID": 1,
+                "RateGroupTypeId": 1,
                 "Guests": 1,
                 "LengthOfStay": 2,
                 "Amount": 23
             },
             {
-                "RateGroupTypeID": 1,
+                "RateGroupTypeId": 1,
                 "Guests": 1,
                 "LengthOfStay": 5,
                 "Amount": 55
