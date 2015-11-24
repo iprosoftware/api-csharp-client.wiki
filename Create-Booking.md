@@ -8,7 +8,7 @@ BookingTagIds=&EnquiryId=&Source=&PaidAmount=300.00&Contact.ContactId=&Contact.T
 
 * ``PaymentToken`` When you use payment provider which supports token payment (such as SegePay and CardSave), you can pass the payment token to us, so that the user can charge the cost from the card in our site via payment token system.
 
-* ``CardPartialNumbers`` You should provide the last 4 numbers of the credit card number when you pass the payment token.
+* ``CardPartialNumbers`` You should provide the last 4 digits of the credit card number when you pass the payment token.
 
 
 _Response:_
