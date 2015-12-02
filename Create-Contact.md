@@ -1,0 +1,20 @@
+**Request Url: /apis/contacts**
+
+_Request:_
+
+```
+Title=Mr&FirstName=John&LastName=Green&Email=test%40gmail.com&EmailAlt=test1%40gmail.com&EmailAlt1=test2%40gmail.com&Telephone=123456&TelephoneAlt=123456&Mobile=123456&Postcode=1234AA&Address=Address1&StreetName=Address2&TownCity=City&CountyArea=CountyArea&CountryCode=GB&CompanyName=CompanyName&Comments=Comments&TypeId=2&DoNotMail=True&DoNotEmail=True&DoNotPhone=True&OnEmailList=True&Commision=10&Balance=10&Retainer=10
+```
+
+* ``TypeId`` See https://github.com/ipro-software/api-csharp-client/wiki/Contact-Types
+
+
+
+_Response:_
+
+```json
+{
+  "Success": true,
+  "ContactId": 4590
+}
+```
