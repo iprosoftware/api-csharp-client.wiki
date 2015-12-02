@@ -5,7 +5,10 @@
   * [Booking Tags](/ipro-software/api-csharp-client/wiki/Booking-Tags)
   * [Locations](/ipro-software/api-csharp-client/wiki/Locations)
   * [Attributes](/ipro-software/api-csharp-client/wiki/Attributes)
-* [Contacts](/ipro-software/api-csharp-client/wiki/Contacts)
+  * [Contact Types](/ipro-software/api-csharp-client/wiki/Contact-Types)
+* Contacts
+  * [Contact Search](/ipro-software/api-csharp-client/wiki/Contacts)
+  * [Create Contact](/ipro-software/api-csharp-client/wiki/Create-Contact)
 * Properties
   * [Properties](/ipro-software/api-csharp-client/wiki/Properties)
   * [Property Detail](/ipro-software/api-csharp-client/wiki/Property-Detail)
