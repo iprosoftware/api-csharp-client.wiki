@@ -3,9 +3,9 @@
 * You can set `If-Modified-Since` in the request headers. This should be UTC date time.
 If the data is not modified since that date, we will return status code 304 (NotModified) and empty body.
 
-`latestRates` if set "today", this call will show all rates after this date and rates from the nearest season.
+* `latestRates` if set "today", this call will show all rates after this date and rates from the nearest season.
 
-In the `Amount` field, the key is the pricing group type:
+* In the `Amount` field, the key is the pricing group type:
 
 1 | 1 night weekend
 2 | 1 night midweek CV
