@@ -12,10 +12,10 @@ If the data is not modified since that date, we will return status code 304 (Not
 + 3 | 1 night event
 + 4 | 2 night midweek
 + 5 | 2 night weekend
-+ 6 |3 night weekend
-+ 7 |Week
++ 6 | 3 night weekend
++ 7 | Week
 + 8 | Midweek
-+ 9 |5 nights
++ 9 | 5 nights
 + 10 | 2 night weekend WV
 + 11 | 3 night weekend WV
 + 12 | Week WV
