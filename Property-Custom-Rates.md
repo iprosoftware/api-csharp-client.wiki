@@ -28,6 +28,7 @@ _Response:_
 [{
 	"Id": 1,
 	"Month": "2015-12",
+        "Notes": "",
 	"WeekPriceList": [{
 		"WeekCommencing": "2015-12-04",
 		"Amount": {
