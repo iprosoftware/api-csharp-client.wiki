@@ -24,6 +24,7 @@ _Response:_
     "MaxRate": 1895,
     "Commission": null,
     "BreakagesDeposit": 200,
+    "AvailabilityNotes": "",
     "RentalNotesTitle": "Booking Notes",
     "RentalNotes": "\n\u003cp\u003e\u003cspan\u003e\u003cem\u003eNB:Prices may be subject to change at the advertiser\u0027s\ndiscretion.\u003c/em\u003e\u003c/span\u003e\u003c/p\u003e\n\n\u003cp\u003e\u003cspan\u003eThe price is for the Villa and not per person.\u003cem\u003e\u003cbr /\u003e\n\u003c/em\u003e\u003c/span\u003e\u003c/p\u003e\n\n\u003cp\u003eA deposit will be required in advance for every booking. PayPal\navailable for the deposit if required, just ask when booking.\nCredit cards also accepted through PayPal (PayPal charges will\napply).\u003c/p\u003e\n\n\u003cp\u003e\u003cbr /\u003e\n \u003cstrong\u003eCancellation policy\u003c/strong\u003e: The booking deposit is\nnon-refundable.\u003c/p\u003e\n\n\u003cp\u003e\u003cbr /\u003e\n \u003cem\u003eWe only accept bookings for two weeks over the Christmas and\nNew Y\u003c/em\u003eear.\u003c/p\u003e\n",
     "Address": "Calle El Sauce C74 \u0026 15",
