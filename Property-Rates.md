@@ -1,5 +1,7 @@
 **Request Url: /apis/property/{propertyId}/rates?nearestSeason=today**
 
+* `propertyId` is the property id, it is integer.
+
 `nearestSeason` if set "today", this call will show all rates after this date and rates from the nearest season.
 
 We have `RateMode` with Fixed = 0, ByGroupSize = 1
