@@ -1,5 +1,7 @@
 **Request Url: /apis/property/{propertyId}/dayavailability**
 
+* `propertyId` is the property id, it is integer.
+
 * `a` -- Available
 
 * `b` -- Booked
