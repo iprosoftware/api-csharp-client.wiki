@@ -1,5 +1,7 @@
 **Request Url: /apis/property/{propertyId}/rooms**
 
+* `propertyId` is the property id, it is integer.
+
 _Response:_
 
 ```json
