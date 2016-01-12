@@ -1,4 +1,6 @@
-**Request Url: /apis/property/8849/enquiries?size=15&index=1**
+**Request Url: /apis/property/{propertyId}/enquiries?size=15&index=1**
+
+* `propertyId` is the property id, it is integer.
 
 _Response:_
 
