@@ -1,6 +1,6 @@
 **Request Url: /apis/reviews**
 
-_Request:_
+_Request Body:_
 
 ```
 ReviewTitle=test review title&rating=4&ReviewDescription=This is a test review content&ReviewerName=John&PropertyId=8849&IsApproved=False
