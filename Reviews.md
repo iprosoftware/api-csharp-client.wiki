@@ -1,5 +1,7 @@
 **Request Url: /apis/reviews?propertyId={propertyId}**
 
+* `propertyId` is the property id, it is integer.
+
 _Response:_
 
 ```json
