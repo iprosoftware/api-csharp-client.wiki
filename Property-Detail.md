@@ -1,6 +1,6 @@
 **Request Url: /apis/property/{propertyId}**
 
-* `propertyId` is the property id, it is int.
+* `propertyId` is the property id, it is integer.
 
 _Response:_
 
