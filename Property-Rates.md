@@ -2,13 +2,13 @@
 
 * `propertyId` is the property id, it is integer.
 
-`nearestSeason` if set "today", this call will show all rates after this date and rates from the nearest season.
+* `nearestSeason` if set "today", this call will show all rates after this date and rates from the nearest season.
 
-We have `RateMode` with Fixed = 0, ByGroupSize = 1
+* We have `RateMode` with Fixed = 0, ByGroupSize = 1
 
-`NightlyRateMode` & `MonthlyRateMode`'s value type is RateMode.
+* `NightlyRateMode` & `MonthlyRateMode`'s value type is RateMode.
 
-`RateGroupTypeId` can be None = 0, Nightly = 1, Weekly = 2, Monthly = 3
+* `RateGroupTypeId` can be None = 0, Nightly = 1, Weekly = 2, Monthly = 3
 
 _Response:_
 
