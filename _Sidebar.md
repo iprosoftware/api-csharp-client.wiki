@@ -27,6 +27,7 @@
 * Enquries
   * [Create Enquiry](/ipro-software/api-csharp-client/wiki/Create-Enquiry)
 * Bookings
+  * [Bookings](/ipro-software/api-csharp-client/wiki/Bookings)
   * [Calculate Booking](/ipro-software/api-csharp-client/wiki/Calculate-Booking)
   * [Create Booking](/ipro-software/api-csharp-client/wiki/Create-Booking)
 * Reviews
