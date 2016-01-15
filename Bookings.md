@@ -1,5 +1,14 @@
 **Request Url: /apis/bookings?size=15=1&index=1&term=&bookingstatus=3&propertyid=&repid=&balancestatus=&taskstatus=-1&orderDateFrom=&orderDateTo=&checkinfrom=&checkinto=&IncludeBookingTags=&LocationId=&ExcludeBookingTags=&Sort=CreateDate&SortDirection=desc**
 
+* `Sort` can be CreateDate,CheckIn.
+* `SortDirection` can be asc,desc.
+
+* `BookingStatus` 
++ 1 Blockout
++ 2 Provisional
++ 3 Booking
++ 4 Cancelled
++ 5 Owner Booking 
 
 
 _Response:_
