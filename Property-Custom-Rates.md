@@ -28,7 +28,7 @@ _Response:_
 ```json
 
 {
-	"AvailabilityNotes": "\u003cp\u003eOur prices and availability for The Yard in Gloucestershire are shown below. Please note that The Yard is suitable for families only. We\u0027d love to help so do call us on 01242 235151 or send us an email to hello@kateandtoms.com.\u003c/p\u003e\n",
+	"AvailabilityNotes": "test",
 	"Rates": [{
 		"Id": 3414,
 		"Month": "2016-01",
