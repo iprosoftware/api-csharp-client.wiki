@@ -35,11 +35,11 @@ _Response:_
 			"Name": "Family"
 		}],
 		"CustomerName":"Mr Ronglin Chen",
-		"Adults":1,
-		"Children":0,
-		"Infants":0,
-		"Pets":0,
-		"BookingStatusId":3
+		"Adults": 1,
+		"Children": 0,
+		"Infants": 0,
+		"Pets": 0,
+		"BookingStatusId": 3
 	}]
 }
 
