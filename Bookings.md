@@ -34,12 +34,12 @@ _Response:_
 			"Id": 1,
 			"Name": "Family"
 		}],
-                "CustomerName":"Mr Ronglin Chen",
-                "Adults":1,
-                "Children":0,
-                "Infants":0,
-                "Pets":0,
-                "BookingStatusId":3
+		"CustomerName":"Mr Ronglin Chen",
+		"Adults":1,
+		"Children":0,
+		"Infants":0,
+		"Pets":0,
+		"BookingStatusId":3
 	}]
 }
 
