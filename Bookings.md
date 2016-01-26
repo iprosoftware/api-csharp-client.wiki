@@ -33,7 +33,7 @@ _Response:_
 		"BookingTags": [{
 			"Id": 1,
 			"Name": "Family"
-		},
+		}],
                 "CustomerName":"Mr Ronglin Chen",
                 "Adults":1,
                 "Children":0,
