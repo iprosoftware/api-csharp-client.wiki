@@ -1,4 +1,4 @@
-**Request Url: /apis/bookings?size=15=1&index=1&term=&bookingstatus=3&propertyid=&repid=&balancestatus=&taskstatus=-1&orderDateFrom=&orderDateTo=&checkinfrom=&checkinto=&IncludeBookingTags=&LocationId=&ExcludeBookingTags=&Sort=CreateDate&SortDirection=desc**
+**Request Url: /apis/bookings?size=15=1&index=1&term=&bookingstatus=3&propertyids=&repid=&balancestatus=&taskstatus=-1&orderDateFrom=&orderDateTo=&checkinfrom=&checkinto=&IncludeBookingTags=&LocationId=&ExcludeBookingTags=&Sort=CreateDate&SortDirection=desc**
 
 * `Sort` can be CreateDate,CheckIn.
 * `SortDirection` can be asc,desc.
