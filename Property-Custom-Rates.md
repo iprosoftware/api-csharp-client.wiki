@@ -10,7 +10,7 @@ If the data is not modified since that date, we will return status code 304 (Not
 * In the `Amount` field, the key is the pricing group type:
 
 + 1 | 1 night weekend
-+ 2 | 1 night midweek CV
++ 3 | 1 night midweek CV
 + 4 | 2 night midweek
 + 5 | 2 night weekend
 + 6 | 3 night weekend
