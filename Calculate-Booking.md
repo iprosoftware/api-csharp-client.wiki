@@ -26,6 +26,8 @@ _Response:_
 		"Extras": 135,
 		"Insurance": 5,
 		"AgentFee": 0,
+		"AccomadationCost": 175,
+		"SmallPartyDiscount": 0,
 		"BreakagesDeposit": 0,
 		"BreakagesDepositInTotalPrice": false,
 		"Availability": false,
