@@ -24,6 +24,7 @@
   * [Property All](/ipro-software/api-csharp-client/wiki/Property-All)
   * [Property Search](/ipro-software/api-csharp-client/wiki/Property-Search)
   * [Property Enquiries](/ipro-software/api-csharp-client/wiki/Property-Enquiries)
+  * [Property Late Deals](/ipro-software/api-csharp-client/wiki/Late-Deals)
 * Enquries
   * [Create Enquiry](/ipro-software/api-csharp-client/wiki/Create-Enquiry)
 * Bookings
