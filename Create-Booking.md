@@ -16,7 +16,7 @@ BookingTagIds=&EnquiryId=&Source=&PaidAmount=300.00&Contact.ContactId=&Contact.T
 
 * ``InsuranceBreakages``: None = 0, Insurance = 1, BreakagesDeposit =2
 
-* ``SendEmail``: allows you to set whether to send or NOT send the emails
+* ``SendEmail``: =true allows you to set whether to send or NOT send the emails
 _Response:_
 
 ```json
