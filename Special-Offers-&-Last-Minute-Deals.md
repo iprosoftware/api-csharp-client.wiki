@@ -5,12 +5,12 @@ Type: SpecificDates, LastMinute, EarlyBird
 
 We have 3 types of offers:
 
-SpecificDate: This is a specific date i.e. 1st Jan - 8th Jan
-SpecificDate: You can also display a range i.e 1st - 30th January (7 Nights)
-LastMinute: Booking within x nights before check in
-EarlyBird: Booking Prior to x nights before check in
+SpecificDate: This is a specific date i.e. 1st Jan - 8th Jan <br />
+SpecificDate: You can also display a range i.e 1st - 30th January (7 Nights)<br />
+LastMinute: Booking within x nights before check in<br />
+EarlyBird: Booking Prior to x nights before check in<br /><br />
 
-The API would then list all of the available weeks with price for that property based on the offer rule.
+The API would then list all of the available weeks with price for that property based on the offer rule.<br />
 
     "StartDate": 01/08/2016,
      "EndDate": 08/08/2016,
@@ -24,17 +24,16 @@ The StartDate and EndDate would be based on the booking rules, i.e. AllowedStart
 
 If property is a saturday changeover, then the weeks would be listed as followings:
 
-7th - 14th August 
-14th - 21st August
-21st - 28th August
+7th - 14th August <br />
+14th - 21st August<br />
+21st - 28th August<br /><br />
 
 As the offers are only applicable if the week is between the start and end date of the offer.
 
-LastMinute
-No, of nights before check in
-Seasons Applicable - All, Peak, Off Peak, Summer - If blank the API should mark as 'All'
-Calculate on Final Price = False / True, if true they calculate the discount after all discounts
-Today's Date = 19th July 2015
+LastMinute<br />
+No, of nights before check in Seasons Applicable - All, Peak, Off Peak, Summer - If blank the API should mark as 'All' <br />
+Calculate on Final Price = False / True, if true they calculate the discount after all discounts<br />
+Today's Date = 19th July 2015<br />
 [{
     "PropertyId": 7572,
     "Type": LastMinute,
