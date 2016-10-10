@@ -1,6 +1,9 @@
 **Request Url: /apis/specialoffers?propertyID=8707&type=specificDates**
 
-propertyID: The unique reference number of the property (umbraco Node ID)
+propertyID: The unique reference number of the property (umbraco Node ID)<br />
+
+If you leave the propertyID blank it will call all properties
+
 Type: SpecificDates, LastMinute, EarlyBird
 
 We have 3 types of offers:
