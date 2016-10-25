@@ -233,6 +233,7 @@ _Response:_
       "DistanceUnit": "MINUTES WALK",
       "DistanceType": "BEACH"
     }
-  ]
+  ],
+  "TrustPilotTag":"Trust Pilot Tag"
 }
 ```
