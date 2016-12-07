@@ -80,6 +80,12 @@ _Response:_
                 "LengthOfStay": 3,
                 "Amount": 80
             }
+        ],
+        "PricingGroupsRates":[
+           {
+                "Price": 80.00,
+                "PricingGroupID": 3
+           }
         ]
     }
 ]
