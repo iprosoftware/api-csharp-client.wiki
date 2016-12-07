@@ -11,6 +11,7 @@
 * `RateGroupTypeId` can be None = 0, Nightly = 1, Weekly = 2, Monthly = 3
 
 * `PricingGroupsRates` filled when "Enable Pricing Groups" is enabled for property. Rates are taken from Pricing Groups page.
+
 _Response:_
 
 ```json
