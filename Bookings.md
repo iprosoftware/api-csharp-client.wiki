@@ -34,12 +34,39 @@ _Response:_
 			"Id": 1,
 			"Name": "Family"
 		}],
+                "ContactID": 123,
 		"CustomerName": "Mr Ronglin Chen",
 		"Adults": 1,
 		"Children": 0,
 		"Infants": 0,
 		"Pets": 0,
-		"BookingStatusId": 3
+		"BookingStatusId": 3,
+                "Guests":[{
+                        "Name":"iPro Test",
+                        "Age":"25",
+                        "Passport":"1234566",
+                        "Email":"iprotest@ipro-software.com",
+                        "Mobile":"123456789"
+                     },
+                     {
+                        "Name":"iPro Test",
+                        "Age":"25",
+                        "Passport":"1234566",
+                        "Email":"iprotest@ipro-software.com",
+                        "Mobile":"123456789"
+                     }
+                ],
+                "HolidayExtrasOrdered":[{
+                        "Name":"Extras 1",
+                        "Qty":1,
+                        "Price":95.00
+                     },
+                     {
+                        "Name":"Extra 2",
+                        "Qty":2,
+                        "Price":30.00
+                     }
+               ]
 	}]
 }
 
