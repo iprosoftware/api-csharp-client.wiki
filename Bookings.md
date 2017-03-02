@@ -47,7 +47,7 @@ _Response:_
 			"Id": 1,
 			"Name": "Family"
 		}],
-         "ContactID": 123,
+        "ContactID": 123,
 		"CustomerName": "Mr Ronglin Chen",
 		"Adults": 1,
 		"Children": 0,
