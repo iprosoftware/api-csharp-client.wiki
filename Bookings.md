@@ -19,7 +19,7 @@ _Response:_
 	"TotalHits": 23,
 	"Items": [ {
 		"BookingId": 3352,
-             "ExternalReservationID":"12345",
+         "ExternalReservationID":"12345",
 		"OrderTime": "2015-12-29T08:08:00.0000000Z",
 		"ModifiedTime": "2016-01-15T01:52:39.2530000Z",
 		"CheckIn": "2016-01-01",
