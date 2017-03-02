@@ -19,11 +19,25 @@ _Response:_
 	"TotalHits": 23,
 	"Items": [ {
 		"BookingId": 3352,
+                "ExternalReservationID":"12345",
 		"OrderTime": "2015-12-29T08:08:00.0000000Z",
 		"ModifiedTime": "2016-01-15T01:52:39.2530000Z",
 		"CheckIn": "2016-01-01",
 		"CheckOut": "2016-01-09",
-		"Country": "GB",
+		"Country": "GB",           
+                "RenterAmount":1000.00,
+                "BookingFee":25.00,
+                "BookingFeeVAT":4.17,
+                "HolidayExtras":0.00,
+                "InsuranceTotal":0.00,
+                "AgentCommission":0.0000,
+                "Discount":100.0000,
+                "PaymentCharges":0.00,
+                "Compensation":0.00,
+                "RenterBalance":0.00,
+                "Commission":0,
+                "CommissionVAT":20.0000,
+                "SecurityDeposit":100.00,
 		"RenterTotal": 500.00,
 		"BookingFee": 25.00,
 		"PropertyTypes": ["Apartment", "Penthouse Duplex"],
@@ -59,12 +73,16 @@ _Response:_
                 "HolidayExtrasOrdered":[{
                         "Name":"Extras 1",
                         "Qty":1,
-                        "Price":95.00
+                        "Price":95.00,
+                        "ExtraNetPrice":50.00,
+                        "PayableToOwner":true
                      },
                      {
                         "Name":"Extra 2",
                         "Qty":2,
-                        "Price":30.00
+                        "Price":30.00,
+                        "ExtraNetPrice":50.00,
+                        "PayableToOwner":true
                      }
                ]
 	}]
