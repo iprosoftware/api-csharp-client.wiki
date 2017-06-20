@@ -8,6 +8,7 @@
   * [Contact Types](/ipro-software/api-csharp-client/wiki/Contact-Types)
 * Contacts
   * [Contact Search](/ipro-software/api-csharp-client/wiki/Contacts)
+  * [Get Contact](/ipro-software/api-csharp-client/wiki/Get-Contact)
   * [Create Contact](/ipro-software/api-csharp-client/wiki/Create-Contact)
   * [External Contact](/ipro-software/api-csharp-client/wiki/External-Contact)
 * Properties
