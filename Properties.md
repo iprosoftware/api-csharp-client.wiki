@@ -116,6 +116,9 @@ _Response:_
     "PropertyName": "Casa Jade",
     "VirtualTour":"",
     "VirtualTourTitle":"",
+    "Short Break Supplements":"1234"
+    "Allowed Start Days":"1235"
+    "Minimum Length of Stay":"1236"
     "Bedrooms": 4,
     "Bathrooms": 4,
     "Sleeps": 6,
