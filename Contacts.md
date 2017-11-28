@@ -1,4 +1,4 @@
-**Request Url: /apis/contacts?size=15&index=1&term=**&phone=01380819474
+**Request Url: /apis/contacts?size=15&index=1&term=&phone=01380819474**
 
 * `size` is the page size, default value is 15.
 * `index` starts from 1, default value is 1.
