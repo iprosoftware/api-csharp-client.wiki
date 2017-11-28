@@ -3,6 +3,7 @@
 * `size` is the page size, default value is 15.
 * `index` starts from 1, default value is 1.
 * `term` will be used to match FirstName, LastName, Email, City, Postcode in server.
+* `Phone` this will search the following fields Phone, Mobile, Alt Phone
 
 _Response:_
 
