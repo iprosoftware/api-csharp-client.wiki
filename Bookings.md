@@ -10,6 +10,13 @@
 + 4 Cancelled
 + 5 Owner Booking 
 
+* `contactIDs' Search by single contact or multiple contacts
+* `orderDateFrom` & `orderDateTo` Search based on order date of the booking
+* `checkingfrom` & `checkinto` Search based on check in date
+* `LocationId` Filter bookings by location
+* `IncludeBookingTags` Include bookings that have been tagged with x
+* `ExcludeBookingTags` Exclube bookings that have been tagged with x
+* `modifiedTimeFrom` & `modifiedTimeTo` Monitor booking changes to update in real time
 
 _Response:_
 
