@@ -46,7 +46,8 @@ _Response:_
       "IsAvailable": true,
       "IsBrokenRule": false,
       "AvailabilityMessage": null,
-      "RatesIncludeVat": false
+      "RatesIncludeVat": false,
+      "AverageRating": 10
     },
     {
       "Id": 8867,
@@ -78,7 +79,8 @@ _Response:_
       "IsAvailable": true,
       "IsBrokenRule": false,
       "AvailabilityMessage": null,
-      "RatesIncludeVat": false
+      "RatesIncludeVat": false,
+      "AverageRating": 10
     }
   ]
 }
