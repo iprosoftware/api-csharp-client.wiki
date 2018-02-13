@@ -27,6 +27,6 @@ _Response:_
     "8862"
   ],
   "CreateDate": "2015-10-23T09:49:17.0365971Z",
-   Currency: "€"
+   "Currency": "€"
 }
 ```
