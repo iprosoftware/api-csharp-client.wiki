@@ -12,6 +12,7 @@
 
 * `PricingGroupsRates` filled when "Enable Pricing Groups" is enabled for property. Rates are taken from Pricing Groups page.
 
+* `nextWeeks` this call will show all rates up to provided number of weeks forward (should be used together with nearestSeason)
 _Response:_
 
 ```json
