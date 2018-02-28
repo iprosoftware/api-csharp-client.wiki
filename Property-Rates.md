@@ -1,4 +1,4 @@
-**Request Url: /apis/property/{propertyId}/rates?nearestSeason=today**
+**Request Url: /apis/property/{propertyId}/rates?startDate=2018-02-28&nextWeeks=4**
 
 * `propertyId` is the property id, it is integer.
 
