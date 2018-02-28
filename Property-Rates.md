@@ -2,7 +2,7 @@
 
 * `propertyId` is the property id, it is integer.
 
-* `nearestSeason` if set "today", this call will show all rates after this date and rates from the nearest season.
+* `startDate` this call will show all rates after this date.
 
 * We have `RateMode` with Fixed = 0, ByGroupSize = 1
 
@@ -12,7 +12,7 @@
 
 * `PricingGroupsRates` filled when "Enable Pricing Groups" is enabled for property. Rates are taken from Pricing Groups page.
 
-* `nextWeeks` this call will show all rates up to provided number of weeks forward (should be used together with nearestSeason)
+* `nextWeeks` this call will show all rates up to provided number of weeks forward (should be used together with startDate)
 _Response:_
 
 ```json
