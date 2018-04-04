@@ -25,13 +25,13 @@ _Response:_
 {
 	"TotalHits": 23,
 	"Items": [ {
-		"BookingId": 3352,
+	"BookingId": 3352,
         "ExternalReservationID":"12345",
-		"OrderTime": "2015-12-29T08:08:00.0000000Z",
-		"ModifiedTime": "2016-01-15T01:52:39.2530000Z",
-		"CheckIn": "2016-01-01",
-		"CheckOut": "2016-01-09",
-		"Country": "GB",           
+	"OrderTime": "2015-12-29T08:08:00.0000000Z",
+	"ModifiedTime": "2016-01-15T01:52:39.2530000Z",
+	"CheckIn": "2016-01-01",
+	"CheckOut": "2016-01-09",
+	"Country": "GB",           
         "RenterAmount":1000.00,
         "BookingFee":25.00,
         "BookingFeeVAT":4.17,
@@ -45,37 +45,37 @@ _Response:_
         "Commission":0,
         "CommissionVAT":20.0000,
         "SecurityDeposit":100.00,
-		"RenterTotal": 500.00,
-		"PropertyTypes": ["Apartment", "Penthouse Duplex"],
-		"RatePerDay": 62.50,
-		"Status": "Active",
-		"Source": "Airbnb",
-		"BookingTags": [{
-			"Id": 1,
-			"Name": "Family"
-		}],
+	"RenterTotal": 500.00,
+	"PropertyTypes": ["Apartment", "Penthouse Duplex"],
+	"RatePerDay": 62.50,
+	"Status": "Active",
+	"Source": "Airbnb",
+	"BookingTags": [{
+		"Id": 1,
+		"Name": "Family"
+	}],
         "ContactID": 123,
-		"CustomerName": "Mr Ronglin Chen",
-		"Adults": 1,
-		"Children": 0,
-		"Infants": 0,
-		"Pets": 0,
-		"BookingStatusId": 3,
-                "Guests":[{
-                        "Name":"iPro Test",
-                        "Age":"25",
-                        "Passport":"1234566",
-                        "Email":"iprotest@ipro-software.com",
-                        "Mobile":"123456789"
-                     },
-                     {
-                        "Name":"iPro Test",
-                        "Age":"25",
-                        "Passport":"1234566",
-                        "Email":"iprotest@ipro-software.com",
-                        "Mobile":"123456789"
-                     }
-                ],
+	"CustomerName": "Mr Ronglin Chen",
+	"Adults": 1,
+	"Children": 0,
+	"Infants": 0,
+	"Pets": 0,
+	"BookingStatusId": 3,
+        "Guests":[{
+                "Name":"iPro Test",
+                "Age":"25",
+                "Passport":"1234566",
+                "Email":"iprotest@ipro-software.com",
+                "Mobile":"123456789"
+              },
+              {
+                "Name":"iPro Test",
+                "Age":"25",
+                "Passport":"1234566",
+                "Email":"iprotest@ipro-software.com",
+                "Mobile":"123456789"
+              }
+         ],
                 "HolidayExtrasOrdered":[{
                         "Name":"Extras 1",
                         "Qty":1,
@@ -91,7 +91,7 @@ _Response:_
                         "PayableToOwner":true
                      }
                ],
-               "TransactionID": "40e47410-2733-4194-b194-c7b1c44c09ff"
+         "TransactionID": "40e47410-2733-4194-b194-c7b1c44c09ff"
 	}]
 }
 
