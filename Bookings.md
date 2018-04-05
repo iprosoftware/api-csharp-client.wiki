@@ -96,3 +96,6 @@ _Response:_
 }
 
 ```
+
+If you wish to use the secure payment pages built into iPro you can use the TransactionID to build a URL i.e. 
+https://booking.clientdomain.com/ipro/webmethod.ashx?methodName=ipro.payments.payonline&transactionId=40e47410-2733-4194-b194-c7b1c44c09ff
