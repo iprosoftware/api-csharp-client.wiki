@@ -27,6 +27,9 @@ _Response:_
 ```json
 {
   "Success": true,
-  "BookingId": 3347
+  "BookingId": 3347,
+  "PaymentUrl":"http://booking.clientdomain.com/tenerife/golf-del-sur/villa-mountain-view?alttemplate=make-booking-payment\u0026id=3683"
 }
 ```
+
+The paymentURL allows you to use the built in payment providers within your custom checkout process, you will need to provide iPro with a returnURL so that we can direct the customer back to your website on completion.
