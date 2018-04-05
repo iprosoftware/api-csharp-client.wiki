@@ -20,6 +20,8 @@ BookingTagIds=&EnquiryId=&Source=&PaidAmount=300.00&Contact.ContactId=&Contact.T
 
 * ``Commission Type``: Discount not deducted = 1, Discount deducted from commission = 2, Discount deducted from owner amount = 3, Discount split between owner and commission 50/50 = 4, Commission Based on Net Price = 5
 
+* ``internalNotes `` : This parameter will allow you to push any notes from your custom checkout process into "Private Internal Notes" within the booking page
+
 _Response:_
 
 ```json
