@@ -33,7 +33,47 @@ _Response:_
       "InvalidArrivalDayWarning": "",
       "InvalidDepartureDayWarning": "",
       "Blocks": [
-        
+        {
+          "Id": 11441,
+          "Name": "test",
+          "StartDate": "09/05/2018",
+          "EndDate": "23/05/2018",
+          "AllowedArrivalDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "AllowedDepartureDays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "BlockDateMessage": "",
+          "ShortBreakStartDays": [
+            "Friday",
+            "Sunday"
+          ],
+          "ShortBreakEndDays": [
+            "Monday",
+            "Saturday"
+          ]
+        }
+      ],
+      "ShortBreakStartDays": [
+        "Wednesday",
+        "Friday"
+      ],
+      "ShortBreakEndDays": [
+        "Tuesday",
+        "Saturday"
       ]
     },
     {
