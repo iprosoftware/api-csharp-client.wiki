@@ -89,7 +89,9 @@ _Response:_
       "InvalidDepartureDayWarning": "Changeover day for this property is sat to sat",
       "Blocks": [
         
-      ]
+      ],
+      "ShortBreakStartDays": [],
+      "ShortBreakEndDays": []
     },
     {
       "Id": 10253,
@@ -106,7 +108,9 @@ _Response:_
       "InvalidDepartureDayWarning": "Changeover days are mon or fri",
       "Blocks": [
         
-      ]
+      ],
+      "ShortBreakStartDays": [],
+      "ShortBreakEndDays": []
     },
     {
       "Id": 10456,
@@ -125,7 +129,9 @@ _Response:_
       "InvalidDepartureDayWarning": "Departure days are Monday, Thursday and Friday",
       "Blocks": [
         
-      ]
+      ],
+      "ShortBreakStartDays": [],
+      "ShortBreakEndDays": []
     },
     {
       "Id": 10678,
@@ -148,7 +154,9 @@ _Response:_
       "InvalidDepartureDayWarning": "No departs on the weekend",
       "Blocks": [
         
-      ]
+      ],
+      "ShortBreakStartDays": [],
+      "ShortBreakEndDays": []
     },
     {
       "Id": 10712,
@@ -163,7 +171,9 @@ _Response:_
       "InvalidDepartureDayWarning": "",
       "Blocks": [
         
-      ]
+      ],
+      "ShortBreakStartDays": [],
+      "ShortBreakEndDays": []
     },
     {
       "Id": 10725,
@@ -178,7 +188,9 @@ _Response:_
       "InvalidDepartureDayWarning": "",
       "Blocks": [
         
-      ]
+      ],
+      "ShortBreakStartDays": [],
+      "ShortBreakEndDays": []
     }
   ],
   "MinimumLengthOfStays": [
