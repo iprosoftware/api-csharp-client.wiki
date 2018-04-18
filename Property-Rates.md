@@ -92,22 +92,22 @@ _Response:_
         ],
        "ShortBreaks": [
            "LengthOfStay": [
-                 {
-                      "LengthOfStay": 3,
-                      "Amount": 200
-                 },
-                 {
-                      "LengthOfStay": 4,
-                      "Amount": 228
-                 },
-                 {
-                      "LengthOfStay": 5,
-                      "Amount": 243
-                 },
-                 {
-                     "LengthOfStay": 6,
-                     "Amount": 257
-                 }
+            {
+                 "LengthOfStay": 3,
+                 "Amount": 200
+            },
+            {
+                 "LengthOfStay": 4,
+                 "Amount": 228
+            },
+            {
+                 "LengthOfStay": 5,
+                 "Amount": 243
+            },
+            {
+                 "LengthOfStay": 6,
+                 "Amount": 257
+            }
            ],
            "ChangeoverDays": {
                "Id": 10678,
