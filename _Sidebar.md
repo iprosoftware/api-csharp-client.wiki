@@ -40,5 +40,5 @@
   * [Create Payment](/ipro-software/api-csharp-client/wiki/Create-Payment)
 * Offers & Deals
   * [Property Late Deals](/ipro-software/api-csharp-client/wiki/Late-Deals)
-  * [Property Offers](/ipro-software/api-csharp-client/wiki/Offers)
+  * [Property Offers](/iprosoftware/api-csharp-client/wiki/Special-Offers-&-Last-Minute-Deals)
 
