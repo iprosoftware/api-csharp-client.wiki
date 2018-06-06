@@ -1,4 +1,12 @@
-**Request Url: /apis/properties**
+**Request Url: /apis/properties?ownerID=&PropertyID=8900&Bedrooms=5&Bathrooms=5&Sleeps=10**
+
+Search Parameters:
+
+ownerID is the unique ID for the property owner, it is an integer, it's a CompanyID
+PropertyID is the unique ID for the property, it is an integer
+Bedrooms is fixed attribute, it is an integer
+Bathrooms: fixed attribute, it is an integer
+Sleeps: fixed Attributes, it is an integer
 
 _Response:_
 
