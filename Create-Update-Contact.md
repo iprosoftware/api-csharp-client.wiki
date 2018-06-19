@@ -1,4 +1,4 @@
-**Request Url: /apis/contacts**
+**Request Url: /apis/contacts?contactId= **
 
 _Request Body:_
 
@@ -7,7 +7,7 @@ Title=Mr&FirstName=John&LastName=Green&Email=test%40gmail.com&EmailAlt=test1%40g
 ```
 
 * ``TypeId`` See https://github.com/ipro-software/api-csharp-client/wiki/Contact-Types
-
+contactId: ID of updating contact, if you create new contact, contactId must be empty  
 
 
 _Response:_
