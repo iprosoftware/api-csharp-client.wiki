@@ -33,6 +33,7 @@
   * [Bookings](/ipro-software/api-csharp-client/wiki/Bookings)
   * [Calculate Booking](/ipro-software/api-csharp-client/wiki/Calculate-Booking)
   * [Create Booking](/ipro-software/api-csharp-client/wiki/Create-Booking)
+  * [Statements](/ipro-software/api-csharp-client/wiki/Statements)
 * Reviews
   * [Reviews](/ipro-software/api-csharp-client/wiki/Reviews)
   * [Create Review](/ipro-software/api-csharp-client/wiki/Create-Review)
