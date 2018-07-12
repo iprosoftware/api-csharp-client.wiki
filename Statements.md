@@ -1,6 +1,6 @@
 **Request Url: /apis/statements?ownerId=**
 
-* `ownerId` - filter statemnts by owner.
+* `ownerId` - filter statements by owner.
 
 _Response:_
 
