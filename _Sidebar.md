@@ -43,4 +43,5 @@
 * Offers & Deals
   * [Property Late Deals](/ipro-software/api-csharp-client/wiki/Late-Deals)
   * [Property Offers](/iprosoftware/api-csharp-client/wiki/Special-Offers-&-Last-Minute-Deals)
+  * [Vouchers](/iprosoftware/api-csharp-client/wiki/vouchers)
 
