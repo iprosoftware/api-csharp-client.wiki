@@ -2,13 +2,18 @@
 
 * `propertyId` is the property id, it is integer.
 
-* `a` -- Available
+* `A` -- Available
 
-* `b` -- Booked
+* `C` -- Available as start date for booking
 
-* `u` -- Unavailable/Blocked out
+* `B` -- Booked
 
-* `p` -- Provisional
+* `U` -- Unavailable/Blocked out
+
+* `P` -- Provisional
+
+* `OB` -- Booked by owner
+
 
 
 _Response:_
