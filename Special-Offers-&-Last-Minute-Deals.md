@@ -1,6 +1,6 @@
 **Request Url: /apis/specialoffers?propertyID=8707,8708,8709&type=specificDates**
 
-propertyID: The unique reference number of the property (umbraco Node ID)<br />
+propertyID: List of unique references numbers of the properties (umbraco Node ID)<br />
 
 If you leave the propertyID blank it will call all properties
 
