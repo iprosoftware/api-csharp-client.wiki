@@ -1,4 +1,4 @@
-**Request Url: /apis/specialoffers?propertyID=8707&type=specificDates**
+**Request Url: /apis/specialoffers?propertyID=8707,8708,8709&type=specificDates**
 
 propertyID: The unique reference number of the property (umbraco Node ID)<br />
 
