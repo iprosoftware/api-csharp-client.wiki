@@ -91,7 +91,12 @@ _Response:_
                         "PayableToOwner":true
                      }
                ],
-         "TransactionID": "40e47410-2733-4194-b194-c7b1c44c09ff"
+         "TransactionID": "40e47410-2733-4194-b194-c7b1c44c09ff",
+         "Currency": "£",
+         "Deposit": 450,
+         "DepositDueDate": "19/07/2018",
+         "Balance": 450,
+         "BalanceDueDate": "19/07/2018"
 	}]
 }
 
