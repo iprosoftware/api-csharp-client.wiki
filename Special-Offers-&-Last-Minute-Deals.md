@@ -15,13 +15,46 @@ EarlyBird: Booking Prior to x nights before check in<br /><br />
 
 The API would then list all of the available weeks with price for that property based on the offer rule.<br />
 
-    "StartDate": 01/08/2016,
-     "EndDate": 08/08/2016,
-     "Was": 1000,
-     "Now": 800,
-     "Saving": 200,
-     "URL": /location/pembrokeshire/north-pembrokeshire/st-davids-peninsula/st-davids/carn-llidi-cottage/?&checkin=01%2F08%2F2016&checkout=08%2F08%2F2016
-     "Available: True,
+[{
+"PropertyId":10328,
+"Type":"StayLength",
+"DiscountPercentage":0.00,
+"StartDate":"28/09/2018",
+"EndDate":"23/11/2018",
+"Nights":null,
+"CalculateOnFinalPrice":false,
+"Seasons":"All",
+"Condition":8,
+"Weeks":[]},
+{
+"PropertyId":10328,
+"Type":"StayLength",
+"DiscountPercentage":0.10,
+"StartDate":"28/09/2018",
+"EndDate":"23/11/2018",
+"Nights":null,
+"CalculateOnFinalPrice":false,
+"Seasons":"All",
+"Condition":2,"Weeks":
+[
+{"StartDate":"05/11/2018",
+"EndDate":"12/11/2018",
+"Was":390,
+"Now":351,
+"Saving":39,
+"URL":"/llyn-peninsula/pwllheli/llys-bach-y-ffor/?checkin=05%2f11%2f2018\u0026checkout=12%2f11%2f2018",
+"Available":true
+},
+{"StartDate":"12/11/2018",
+"EndDate":"19/11/2018",
+"Was":390,"Now":351,
+"Saving":39,
+"URL":"/llyn-peninsula/pwllheli/llys-bach-y-ffor/?checkin=12%2f11%2f2018\u0026checkout=19%2f11%2f2018",
+"Available":true
+}
+]
+}
+]
 
 The StartDate and EndDate would be based on the booking rules, i.e. AllowedStartDays, availability
 
