@@ -15,10 +15,10 @@ EarlyBird: Booking Prior to x nights before check in<br /><br />
 
 The API would then list all of the available weeks with price for that property based on the offer rule.<br />
 
-`[{`
-`"PropertyId":10328,`
-`"Type":"StayLength",`
-`"DiscountPercentage":0.00,`
+`[{
+"PropertyId":10328,
+"Type":"StayLength",
+"DiscountPercentage":0.00,
 `"StartDate":"28/09/2018",`
 `"EndDate":"23/11/2018",`
 `"Nights":null,`
