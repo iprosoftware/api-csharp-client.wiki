@@ -1,4 +1,4 @@
-**Request Url: /apis/ /vouchers/[code]**
+**Request Url: /apis/ /vouchers/[?VoucherCode=code]**
 
 * [code] = The unique code of the voucher
 
