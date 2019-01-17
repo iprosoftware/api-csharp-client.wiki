@@ -28,7 +28,7 @@ _Response:_
 {
   "Success": true,
   "BookingId": 3347,
-  "PaymentUrl":"http://booking.clientdomain.com/tenerife/golf-del-sur/villa-mountain-view?alttemplate=make-booking-payment\u0026id=3683"
+  "PaymentUrl":"http://booking.clientdomain.com/tenerife/golf-del-sur/villa-mountain-view?alttemplate=make-booking-payment&id=3683"
 }
 ```
 
