@@ -22,6 +22,8 @@ BookingTagIds=&EnquiryId=&Source=&PaidAmount=300.00&Contact.ContactId=&Contact.T
 
 * ``internalNotes `` : This parameter will allow you to push any notes from your custom checkout process into "Private Internal Notes" within the booking page
 
+* ``voucherCode `` : This parameter will allow you to push the voucherCode with the booking, iPro will validate the voucherCode and confirm if accepted i.e. &voucherCode=AB1234
+
 _Response:_
 
 ```json
