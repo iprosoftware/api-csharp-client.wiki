@@ -17,6 +17,7 @@
 * `IncludeBookingTags` Include bookings that have been tagged with x
 * `ExcludeBookingTags` Exclube bookings that have been tagged with x
 * `modifiedTimeFrom` & `modifiedTimeTo` Monitor booking changes to update in real time
+* `bookingID` : You can search by &bookingID=1234 to bring back an exact bookingID
 
 _Response:_
 
