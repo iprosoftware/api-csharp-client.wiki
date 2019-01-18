@@ -5,6 +5,10 @@
 * `term` will be used to match FirstName, LastName, Email, City, Postcode in server.
 * `Phone` this will search the following fields Phone, Mobile, Alt Phone
 
+If there are duplicate records they will be displayed in contactID order so the latest ID will be displayed last.
+
+i.e. Id1, Id2, Id3, Id4 etc....
+
 _Response:_
 
 ```json
