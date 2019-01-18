@@ -10,7 +10,7 @@
 + 4 Cancelled
 + 5 Owner Booking 
 
-* `contactIDs' Search by single contact or multiple contacts
+* ``contactIDs`` Search by single contact or multiple contacts
 * `orderDateFrom` & `orderDateTo` Search based on order date of the booking
 * `checkinfrom` & `checkinto` Search based on check in date
 * `LocationId` Filter bookings by location
