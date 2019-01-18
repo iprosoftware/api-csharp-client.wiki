@@ -3,10 +3,11 @@
 _Request Body:_
 
 ```
-Properties[0].Id=8849&Properties[0].Checkin=2016-01-15&Properties[0].Checkout=2016-01-25&Properties[0].Adults=1&Properties[0].Children=&Properties[0].Infants=&Properties[0].InsuranceBreakages=1&Properties[0].Extras[0].Id=8297&Properties[0].Extras[0].Qty=1&Properties[0].Extras[1].Id=9240&Properties[0].Extras[1].Qty=1
+Properties[0].Id=8849&Properties[0].Checkin=2016-01-15&Properties[0].Checkout=2016-01-25&Properties[0].Adults=1&Properties[0].Children=&Properties[0].Infants=&Properties[0].InsuranceBreakages=1&Properties[0].Extras[0].Id=8297&Properties[0].Extras[0].Qty=1&Properties[0].Extras[1].Id=9240&Properties[0].Extras[1].Qty=1&voucherCode=AB1234
 ```
 
 * ``InsuranceBreakages``: None = 0, Insurance = 1, BreakagesDeposit =2
+* ``voucherCode``: If you supply a voucherCode iPro will validate the code and apply the discount to the booking i.e. &voucherCode=AB1234
 
 
 _Response:_
@@ -33,6 +34,7 @@ _Response:_
 		"Availability": false,
 		"MinStayPassed": true,
 		"ChangeoverPassed": true,
+                "voucherCode": 1,
 		"Message": "Booking overlaps with another booking.",
 		"ExtraItems": [{
 			"Id": 8297,
