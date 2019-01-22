@@ -3,7 +3,7 @@
 _Request Body:_
 
 ```
-Properties[0].Id=8849&Properties[0].Checkin=2016-01-15&Properties[0].Checkout=2016-01-25&Properties[0].Adults=1&Properties[0].Children=&Properties[0].Infants=&Properties[0].InsuranceBreakages=1&Properties[0].Extras[0].Id=8297&Properties[0].Extras[0].Qty=1&Properties[0].Extras[1].Id=9240&Properties[0].Extras[1].Qty=1&voucherCode=AB1234
+Properties[0].Id=8849&Properties[0].Checkin=2016-01-15&Properties[0].Checkout=2016-01-25&Properties[0].Adults=1&Properties[0].Children=&Properties[0].Infants=&Properties[0].InsuranceBreakages=1&Properties[0].Extras[0].Id=8297&Properties[0].Extras[0].Qty=1&Properties[0].Extras[1].Id=9240&Properties[0].Extras[1].Qty=1&&Properties[0].voucherCode=AB1234
 ```
 
 * ``InsuranceBreakages``: None = 0, Insurance = 1, BreakagesDeposit =2
