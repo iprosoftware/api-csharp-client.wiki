@@ -8,7 +8,6 @@
 + 2 Provisional
 + 3 Booking
 + 4 Cancelled
-+ 5 Owner Booking 
 
 * ``contactIDs`` Search by single contact or multiple contacts
 * `orderDateFrom` & `orderDateTo` Search based on order date of the booking
