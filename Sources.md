@@ -20,10 +20,6 @@ _Response:_
     "Name": "Booking.com"
   },
   {
-    "Id": 56,
-    "Name": "Carmen Leon"
-  },
-  {
     "Id": 25,
     "Name": "Family / Friends"
   },
@@ -34,14 +30,6 @@ _Response:_
   {
     "Id": 5,
     "Name": "Holiday Rentals"
-  },
-  {
-    "Id": 65,
-    "Name": "Holiday Velvet"
-  },
-  {
-    "Id": 67,
-    "Name": "I-Pro test"
   },
   {
     "Id": 58,
@@ -67,18 +55,6 @@ _Response:_
     "Id": 1,
     "Name": "Search Engine"
   },
-  {
-    "Id": 57,
-    "Name": "Tanya Wanless"
-  },
-  {
-    "Id": 12,
-    "Name": "The Holiday Let"
-  },
-  {
-    "Id": 62,
-    "Name": "Vanity Fair"
-  }
 ]
 
 ```
