@@ -3,7 +3,7 @@
 * `size` is the page size, default value is 15.
 * `index` starts from 1, default value is 1.
 * `term` will be used to match FirstName, LastName, Email, City, Postcode in server.
-* `Phone` this will search the following fields Phone, Mobile, Alt Phone
+* `phone` this will search the following fields Phone, Mobile, Alt Phone
 
 If there are duplicate records they will be displayed in contactID order so the latest ID will be displayed last.
 
