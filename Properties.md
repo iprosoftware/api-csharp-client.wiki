@@ -2,11 +2,11 @@
 
 Search Parameters:
 
-ownerID is the unique ID for the property owner, it is an integer, it's a CompanyID
-PropertyID is the unique ID for the property, it is an integer
-Bedrooms is fixed attribute, it is an integer
-Bathrooms: fixed attribute, it is an integer
-Sleeps: fixed Attributes, it is an integer
+* ownerID is the unique ID for the property owner, it is an integer, it's a CompanyID
+* PropertyID is the unique ID for the property, it is an integer
+* Bedrooms is fixed attribute, it is an integer
+* Bathrooms: fixed attribute, it is an integer
+* Sleeps: fixed Attributes, it is an integer
 
 _Response:_
 
