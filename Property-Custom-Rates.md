@@ -1,12 +1,19 @@
-**Request Url: /apis/property/{propertyid}/customrates**
-
-* `propertyId` is the property id, it is integer.
-
+## Request 
+* Url: **/apis/property/{propertyid}/customrates**
+* Method: **GET**
+### Headers
 * You can set `If-Modified-Since` in the request headers. This should be UTC date time.
 If the data is not modified since that date, we will return status code 304 (NotModified) and empty body.
 
+### Path parameters
+* `propertyId` is the property id, it is integer.
+
+### Query parameters
 * `latestRates` if set "today", this call will show all rates after this date and rates from the nearest season.
 
+## Response
+
+### Response parameters
 * In the `Amount` field, the key is the pricing group type:
 
 + 1 | 1 night weekend
@@ -22,7 +29,7 @@ If the data is not modified since that date, we will return status code 304 (Not
 + 12 | Week WV
 + 13 | Midweek WV
 
-_Response:_
+### Example response
 
 ```json
 
