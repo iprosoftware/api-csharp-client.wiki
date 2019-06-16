@@ -7,9 +7,8 @@ If you leave the propertyID blank it will call all properties
 ### Type
 Can be: SpecificDates, LastMinute, EarlyBird
 
-We have 3 types of offers:
-**SpecificDate**: This is a specific date i.e. 1st Jan - 8th Jan <br />
-**SpecificDate**: You can also display a range i.e 1st - 30th January (7 Nights)<br />
+We have 3 types of offers:<br />
+**SpecificDate**: This is a specific date i.e. 1st Jan - 8th Jan. *SpecificDate* You can also display a range i.e 1st - 30th January (7 Nights)<br />
 **LastMinute**: Booking within x nights before check in<br />
 **EarlyBird**: Booking Prior to x nights before check in<br /><br />
 
