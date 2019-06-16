@@ -1,17 +1,17 @@
 **Request Url: /apis/specialoffers?propertyID=8707,8708,8709&type=specificDates**
 
-propertyID: List of unique references numbers of the properties (umbraco Node ID)<br />
-
+### propertyID
+List of unique references numbers of the properties (umbraco Node ID)<br />
 If you leave the propertyID blank it will call all properties
 
-Type: SpecificDates, LastMinute, EarlyBird
+### Type
+Can be: SpecificDates, LastMinute, EarlyBird
 
 We have 3 types of offers:
-
-SpecificDate: This is a specific date i.e. 1st Jan - 8th Jan <br />
-SpecificDate: You can also display a range i.e 1st - 30th January (7 Nights)<br />
-LastMinute: Booking within x nights before check in<br />
-EarlyBird: Booking Prior to x nights before check in<br /><br />
+**SpecificDate**: This is a specific date i.e. 1st Jan - 8th Jan <br />
+**SpecificDate**: You can also display a range i.e 1st - 30th January (7 Nights)<br />
+**LastMinute**: Booking within x nights before check in<br />
+**EarlyBird**: Booking Prior to x nights before check in<br /><br />
 
 The API would then list all of the available weeks with price for that property based on the offer rule.<br />
 
