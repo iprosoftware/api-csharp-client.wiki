@@ -2,6 +2,8 @@
 
 Request method `POST`
 
+Specify `Id` in request payload for update exists property, remove it for creating new a property.
+
 _Request payload:_
 
 ```json
