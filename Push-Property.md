@@ -1,8 +1,8 @@
 **Request Url: /apis/property**
 
-Request method `POST`
+* Request method `POST`
 
-Specify `Id` in request payload for update exists property, remove it for creating new a property.
+* Specify `Id` in request payload for update exists property, remove it for creating new a property
 
 _Request payload:_
 
