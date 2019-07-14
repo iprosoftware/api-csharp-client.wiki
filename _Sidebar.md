@@ -27,6 +27,7 @@
   * [Property Search](/ipro-software/api-csharp-client/wiki/Property-Search)
   * [Property Enquiries](/ipro-software/api-csharp-client/wiki/Property-Enquiries)
   * [Property Welcome Pack](/ipro-software/api-csharp-client/wiki/Property-Welcome-Pack)
+  * [Push Property](/iprosoftware/api-csharp-client/wiki/Push-Property)
 
 * Enquries
   * [Create Enquiry](/ipro-software/api-csharp-client/wiki/Create-Enquiry)
