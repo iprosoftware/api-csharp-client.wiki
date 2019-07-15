@@ -4,9 +4,7 @@
 
 * Content-Type `application/json`
 
-_Request payload:_
-
-* Specify `Id` in request payload to update property, remove it for creating new property
+* Request payload: (Specify `Id` in request payload to update property, remove it for creating new property)
 
 ```json
 {
