@@ -1,12 +1,15 @@
-**Request Url: /apis/property**
+_Request:_
 
-* Request method `POST`
+* Url `/apis/property`
+
+* Method `POST`
 
 * Content-Type `application/json`
 
-_Request payload:_
+* Payload
 
-* Specify `Id` in request payload to update property, remove it for creating new property
+1. Specify `Id` in request payload to update existing property
+2. Remove `Id` field or its value for creating new property
 
 ```json
 {
@@ -244,6 +247,10 @@ _Request payload:_
 
 _Response:_
 
+* Content-Type `application/json`
+
+* Payload
+
 ```json
 {
   "PropertyId": 8849,
@@ -251,5 +258,18 @@ _Response:_
   "Logs": [
     "..."
   ]
+}
+```
+
+_Error Response:_
+
+* Content-Type `application/json`
+
+* Payload
+
+```json
+{
+  "Success": false,
+  "Message": "..."
 }
 ```
