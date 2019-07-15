@@ -2,6 +2,8 @@
 
 * Request method `POST`
 
+* Content-Type `application/json`
+
 * Specify `Id` in request payload to update property, remove it for creating new property
 
 _Request payload:_
