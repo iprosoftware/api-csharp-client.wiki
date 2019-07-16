@@ -142,7 +142,6 @@ _Request:_
   "SEODescription": "Casa Jade",
   "Rooms": [
     {
-      "Id": 10303,
       "Name": "Double Bedroom With Sea View",
       "Description": "Lovely double bedrooms with everything you need",
       "Amenities": [
@@ -164,7 +163,6 @@ _Request:_
       "Type": 0
     },
     {
-      "Id": 10304,
       "Name": "",
       "Description": "",
       "Amenities": [
@@ -177,7 +175,6 @@ _Request:_
       "Type": 0
     },
     {
-      "Id": 10305,
       "Name": "",
       "Description": "",
       "Amenities": [
@@ -190,7 +187,6 @@ _Request:_
       "Type": 0
     },
     {
-      "Id": 10306,
       "Name": "",
       "Description": "",
       "Amenities": [
@@ -203,7 +199,6 @@ _Request:_
       "Type": 0
     },
     {
-      "Id": 10488,
       "Name": "Outside Space",
       "Description": "Lovely garden and pool area",
       "RoomType": "LIVING ROOM",
@@ -213,7 +208,6 @@ _Request:_
       "Type": 1
     },
     {
-      "Id": 10507,
       "Name": "Large Cinema Room",
       "Description": "Massive wide screen",
       "RoomType": "LIVING ROOM",
@@ -223,7 +217,6 @@ _Request:_
       "Type": 1
     },
     {
-      "Id": 10883,
       "Name": "",
       "Description": "",
       "RoomType": "BATHROOM",
