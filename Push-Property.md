@@ -20,32 +20,40 @@ _Request:_
   "Suspended": false,
   "Withdrawn": false,
   "HideOnWebsite": false,
-  "DisableOnlineBooking": false,
+  "DisableOnlineBooking": true,
   "PropertyReference": "1",
+  "ContractRenewalDate": null,
   "PropertyWebsite": null,
   "Intro": "5 bedroom 3 bathroom luxury Villa, with fully heated swimming pool in Adeje Tenerife. This Villa has everything you would need in a Luxurious Setting. The 2 King-Size Master bedrooms are spacious with there own private balconies and have views of the mountains, pool and surrounding areas.",
-  "MainDescription": "\n\u003cp\u003eCasa Jade is a Stunning Modern built Villa, set over 2 storeys\nand\u0026nbsp; is situated within a Quiet Residential area that\noverlooks the fabulous Del Duque Coastline. This Villa still\nretains a more traditional theme, with Quality Furnishings and\nFurniture throughout.\u0026nbsp; There are typical ceramic terraces,\nfront and rear for sun-bathing and the Pool is completely\nsurrounded by synthetic grass for comfort and safety.\u003cbr /\u003e\n\u003cbr /\u003e\n This Villa is fully equipped with everything you would need for\nyour stay in a Spacious and Relaxing atmosphere.\u0026nbsp; All bedrooms\nare large, two with en-suite and two with balcony terraces enjoying\nviews of the pool and coast. Great for families and couples who\nneed to be near all the amenities and the beach.\u003cbr /\u003e\n\u003cbr /\u003e\n The Heated Swimming Pool (October onwards) is a generous size, 8\nmetres x 5 metres with ample sunbeds and seating for Al Fresco\ndining.\u003cbr /\u003e\n\u003cbr /\u003e\n The \u0027Gran Sur Shopping Complex\u0027 is nearby with Bars, Restaurants,\nShops, Supermarket and Taxi Rank and Local Shop is only a 3 minute\nwalk.\u003c/p\u003e\n\n\u003cp\u003e\u0026nbsp;\u003c/p\u003e\n",
+  "MainDescription": "\n<p>Casa Jade is a Stunning Modern built Villa, set over 2 storeys\nand&nbsp; is situated within a Quiet Residential area that\noverlooks the fabulous Del Duque Coastline. This Villa still\nretains a more traditional theme, with Quality Furnishings and\nFurniture throughout.&nbsp; There are typical ceramic terraces,\nfront and rear for sun-bathing and the Pool is completely\nsurrounded by synthetic grass for comfort and safety.<br />\n<br />\n This Villa is fully equipped with everything you would need for\nyour stay in a Spacious and Relaxing atmosphere.&nbsp; All bedrooms\nare large, two with en-suite and two with balcony terraces enjoying\nviews of the pool and coast. Great for families and couples who\nneed to be near all the amenities and the beach.<br />\n<br />\n The Heated Swimming Pool (October onwards) is a generous size, 8\nmetres x 5 metres with ample sunbeds and seating for Al Fresco\ndining.<br />\n<br />\n The 'Gran Sur Shopping Complex' is nearby with Bars, Restaurants,\nShops, Supermarket and Taxi Rank and Local Shop is only a 3 minute\nwalk.</p>\n\n<p>&nbsp;</p>\n",
   "Currency": "€",
   "HideRates": false,
-  "MinRate": 1395.00,
+  "MinRate": 1395,
   "MaxRate": 1895,
-  "Commission": null,
   "BreakagesDeposit": 200,
-  "AvailabilityNotes": "",
   "RentalNotesTitle": "Booking Notes",
-  "RentalNotes": "\n\u003cp\u003e\u003cspan\u003e\u003cem\u003eNB:Prices may be subject to change at the advertiser\u0027s\ndiscretion.\u003c/em\u003e\u003c/span\u003e\u003c/p\u003e\n\n\u003cp\u003e\u003cspan\u003eThe price is for the Villa and not per person.\u003cem\u003e\u003cbr /\u003e\n\u003c/em\u003e\u003c/span\u003e\u003c/p\u003e\n\n\u003cp\u003eA deposit will be required in advance for every booking. PayPal\navailable for the deposit if required, just ask when booking.\nCredit cards also accepted through PayPal (PayPal charges will\napply).\u003c/p\u003e\n\n\u003cp\u003e\u003cbr /\u003e\n \u003cstrong\u003eCancellation policy\u003c/strong\u003e: The booking deposit is\nnon-refundable.\u003c/p\u003e\n\n\u003cp\u003e\u003cbr /\u003e\n \u003cem\u003eWe only accept bookings for two weeks over the Christmas and\nNew Y\u003c/em\u003eear.\u003c/p\u003e\n",
-  "Address": "Calle El Sauce C74 \u0026 15",
+  "RentalNotes": "\n<p><span><em>NB:Prices may be subject to change at the advertiser's\ndiscretion.</em></span></p>\n\n<p><span>The price is for the Villa and not per person.<em><br />\n</em></span></p>\n\n<p>A deposit will be required in advance for every booking. PayPal\navailable for the deposit if required, just ask when booking.\nCredit cards also accepted through PayPal (PayPal charges will\napply).</p>\n\n<p><br />\n <strong>Cancellation policy</strong>: The booking deposit is\nnon-refundable.</p>\n\n<p><br />\n <em>We only accept bookings for two weeks over the Christmas and\nNew Y</em>ear.</p>\n",
+  "AvailabilityNotes": "\n<p>availability notes</p>\n",
+  "Address": "Calle El Sauce C74 & 15",
   "Address2": "Costa Adeje",
   "City": "Tenerife",
   "County": "Canary Islands",
   "Postcode": "1",
   "Country": "Spain",
-  "Url": "/tenerife/costa-adeje/casa-jade/",
-  "GeoLocation": "28.0940528753818,-16.72355090831229,19",
+  "Url": "http://azores-staging.i-pro3.co.uk/tenerife/costa-adeje/casa-jade/",
+  "GeoLocation": "28.0940528753818,-16.7235509083123,19",
+  "Pros": "Property Pros",
+  "Cons": "Property Cons ",
+  "BuildSize": "",
+  "PlotSize": "",
+  "Licence": "",
+  "Warnings": "",
   "Location": [
     "Tenerife",
     "Costa Adeje"
   ],
+  "VirtualTour": "",
+  "VirtualTourTitle": "",
   "Attributes": {
     "Property Type": [
       "Villa"
@@ -66,14 +74,17 @@ _Request:_
       "Internet Access",
       "DVD Player",
       "Stereo System",
+      "Air Conditioning",
       "Sea Views",
+      "Table Tennis",
       "Wi-Fi",
-      "Full UK TV- ie BBC \u0026 Itv Etc",
+      "Full UK TV- ie BBC & Itv Etc",
       "Flat Screen TV",
       "Garden Furniture",
       "Cot Available",
       "High Chair",
-      "Safe"
+      "Safe",
+      "ipod Docking Station"
     ],
     "Kitchen Amenities": [
       "Fridge",
@@ -81,10 +92,10 @@ _Request:_
       "Washing Machine",
       "Microwave",
       "Dishwasher",
-      "Cooker \u0026 Hob",
+      "Cooker & Hob",
       "Coffee Machine",
-      "Toaster \u0026 Kettle",
-      "Iron \u0026 Board"
+      "Toaster & Kettle",
+      "Iron & Board"
     ],
     "Living Area": [
       "Seating for 8 People"
@@ -115,10 +126,10 @@ _Request:_
       "Elderly Friendly Properties"
     ],
     "Bathrooms": [
-      "4"
+      "6"
     ],
     "Sleeps": [
-      "6"
+      "4"
     ],
     "Swimming Pool": [
       "Private",
@@ -138,14 +149,16 @@ _Request:_
     ]
   },
   "SEOTitle": "Casa Jade",
-  "SEOKeywords": "",
+  "SEOKeywords": "Casa Jade",
   "SEODescription": "Casa Jade",
   "Rooms": [
     {
+      "Sleeps": 2,
+      "RoomNumbers": [],
       "Name": "Double Bedroom With Sea View",
       "Description": "Lovely double bedrooms with everything you need",
       "Amenities": [
-        "BED LINEN \u0026 TOWELS",
+        "BED LINEN & TOWELS",
         "ALARM CLOCK",
         "CUPBOARD",
         "DOUBLE BED",
@@ -156,70 +169,60 @@ _Request:_
         "SATELLITE TV",
         "AIR CONDITIONING"
       ],
-      "Sleeps": 2,
-      "RoomNumbers": [
-        
-      ],
       "Type": 0
     },
     {
+      "Sleeps": null,
+      "RoomNumbers": [],
       "Name": "",
       "Description": "",
       "Amenities": [
         "DOUBLE BED"
       ],
-      "Sleeps": null,
-      "RoomNumbers": [
-        
-      ],
       "Type": 0
     },
     {
+      "Sleeps": null,
+      "RoomNumbers": [],
       "Name": "",
       "Description": "",
       "Amenities": [
         "DOUBLE BED"
       ],
-      "Sleeps": null,
-      "RoomNumbers": [
-        
-      ],
       "Type": 0
     },
     {
+      "Sleeps": null,
+      "RoomNumbers": [],
       "Name": "",
       "Description": "",
       "Amenities": [
         "DOUBLE BED"
       ],
-      "Sleeps": null,
-      "RoomNumbers": [
-        
-      ],
       "Type": 0
     },
     {
+      "RoomType": "LIVING ROOM",
       "Name": "Outside Space",
       "Description": "Lovely garden and pool area",
-      "RoomType": "LIVING ROOM",
       "Amenities": [
         "SOFA"
       ],
       "Type": 1
     },
     {
+      "RoomType": "LIVING ROOM",
       "Name": "Large Cinema Room",
       "Description": "Massive wide screen",
-      "RoomType": "LIVING ROOM",
       "Amenities": [
         "SOFA"
       ],
       "Type": 1
     },
     {
+      "RoomType": "BATHROOM",
       "Name": "",
       "Description": "",
-      "RoomType": "BATHROOM",
       "Amenities": [
         "TOILET"
       ],
@@ -232,9 +235,15 @@ _Request:_
       "Distance": 10,
       "DistanceUnit": "MINUTES WALK",
       "DistanceType": "BEACH"
+    },
+    {
+      "Name": "Lake",
+      "Distance": 1,
+      "DistanceUnit": "MINUTES WALK",
+      "DistanceType": "BEACH"
     }
   ],
-  "TrustPilotTag":"Trust Pilot Tag"
+  "TrustPilotTag": "Trust Pilot Tag"
 }
 ```
 
