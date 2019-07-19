@@ -146,9 +146,15 @@ _Response:_
   "SEODescription": "Casa Jade",
   "Rooms": [
     {
-      "Sleeps": 2,
-      "RoomNumbers": [],
+      "Sleeps": null,
+      "RoomNumbers": [
+        {
+          "Number": "dddd",
+          "Notes": "ddd"
+        }
+      ],
       "Id": 10303,
+      "NodeName": "Double Bedroom With Sea View",
       "Name": "Double Bedroom With Sea View",
       "Description": "Lovely double bedrooms with everything you need",
       "Amenities": [
@@ -167,8 +173,14 @@ _Response:_
     },
     {
       "Sleeps": null,
-      "RoomNumbers": [],
+      "RoomNumbers": [
+        {
+          "Number": "aaaa",
+          "Notes": "aaaa"
+        }
+      ],
       "Id": 10304,
+      "NodeName": "Bedroom2",
       "Name": "",
       "Description": "",
       "Amenities": [
@@ -178,8 +190,14 @@ _Response:_
     },
     {
       "Sleeps": null,
-      "RoomNumbers": [],
+      "RoomNumbers": [
+        {
+          "Number": "yyy",
+          "Notes": "yyy"
+        }
+      ],
       "Id": 10305,
+      "NodeName": "Bedroom3",
       "Name": "",
       "Description": "",
       "Amenities": [
@@ -191,6 +209,19 @@ _Response:_
       "Sleeps": null,
       "RoomNumbers": [],
       "Id": 10306,
+      "NodeName": "Bedroom4",
+      "Name": "",
+      "Description": "",
+      "Amenities": [
+        "DOUBLE BED"
+      ],
+      "Type": 0
+    },
+    {
+      "Sleeps": null,
+      "RoomNumbers": [],
+      "Id": 12821,
+      "NodeName": "",
       "Name": "",
       "Description": "",
       "Amenities": [
@@ -201,6 +232,7 @@ _Response:_
     {
       "RoomType": "LIVING ROOM",
       "Id": 10488,
+      "NodeName": "Explore",
       "Name": "Outside Space",
       "Description": "Lovely garden and pool area",
       "Amenities": [
@@ -211,6 +243,7 @@ _Response:_
     {
       "RoomType": "LIVING ROOM",
       "Id": 10507,
+      "NodeName": "Cinema Room",
       "Name": "Large Cinema Room",
       "Description": "Massive wide screen",
       "Amenities": [
@@ -221,10 +254,33 @@ _Response:_
     {
       "RoomType": "BATHROOM",
       "Id": 10883,
+      "NodeName": "Bathroom",
       "Name": "",
       "Description": "",
       "Amenities": [
         "TOILET"
+      ],
+      "Type": 1
+    },
+    {
+      "RoomType": "",
+      "Id": 12823,
+      "NodeName": "Outside Space",
+      "Name": "Outside Space",
+      "Description": "Lovely garden and pool area",
+      "Amenities": [
+        "SOFA"
+      ],
+      "Type": 1
+    },
+    {
+      "RoomType": "",
+      "Id": 12824,
+      "NodeName": "Large Cinema Room",
+      "Name": "Large Cinema Room",
+      "Description": "Massive wide screen",
+      "Amenities": [
+        "SOFA"
       ],
       "Type": 1
     }
@@ -232,13 +288,13 @@ _Response:_
   "Distances": [
     {
       "Name": "Beach xyz",
-      "Distance": 10,
+      "Distance": "10",
       "DistanceUnit": "MINUTES WALK",
       "DistanceType": "BEACH"
     },
     {
       "Name": "Lake",
-      "Distance": 1,
+      "Distance": "1",
       "DistanceUnit": "MINUTES WALK",
       "DistanceType": "BEACH"
     }
