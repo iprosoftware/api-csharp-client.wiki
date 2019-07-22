@@ -14,3 +14,7 @@ _Response:_
   "PaymentId": 1207
 }
 ```
+
+The *PaymentScheduleIds* determine to which payment schedule the payment you are sending will be applied (e.g. rental deposit, rental balance).
+
+Setting the value as "1,2" will automatically link the payment towards the rental deposit, and if that's already paid will automatically link it then to the rental balance.
