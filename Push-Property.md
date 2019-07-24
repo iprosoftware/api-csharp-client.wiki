@@ -30,6 +30,7 @@ _Request:_
   "HideRates": false,
   "MinRate": 1395,
   "MaxRate": 1895,
+  "Commission": 200,
   "BreakagesDeposit": 200,
   "RentalNotesTitle": "Booking Notes",
   "RentalNotes": "\n<p><span><em>NB:Prices may be subject to change at the advertiser's\ndiscretion.</em></span></p>\n\n<p><span>The price is for the Villa and not per person.<em><br />\n</em></span></p>\n\n<p>A deposit will be required in advance for every booking. PayPal\navailable for the deposit if required, just ask when booking.\nCredit cards also accepted through PayPal (PayPal charges will\napply).</p>\n\n<p><br />\n <strong>Cancellation policy</strong>: The booking deposit is\nnon-refundable.</p>\n\n<p><br />\n <em>We only accept bookings for two weeks over the Christmas and\nNew Y</em>ear.</p>\n",
