@@ -11,7 +11,7 @@ _Request:_
 1. Specify `"Id"` in request payload to update existing property
 2. Remove `"Id"` field or its value for creating new property
 3. Partial update is supported. For example, payload `{ "Id": 8849, "Intro": "..." }` will only update `"Intro"` field and leave all other field value it was.
-4. Image source supports - `url of image with public accessable` or `base64 encoded string image content`
+4. Image `"Source"` supports - `url of image with public accessable` and also `base64 encoded string image content`.
 
 ```json
 {
