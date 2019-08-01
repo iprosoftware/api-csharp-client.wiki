@@ -57,6 +57,10 @@ _Request:_
   ],
   "VirtualTour": "",
   "VirtualTourTitle": "",
+  "TrustPilotTag": "Trust Pilot Tag"
+  "SEOTitle": "Casa Jade",
+  "SEOKeywords": "Casa Jade",
+  "SEODescription": "Casa Jade",
   "Attributes": {
     "Property Type": [
       "Villa"
@@ -151,9 +155,6 @@ _Request:_
       "Guaranteed Rental"
     ]
   },
-  "SEOTitle": "Casa Jade",
-  "SEOKeywords": "Casa Jade",
-  "SEODescription": "Casa Jade",
   "Rooms": [
     {
       "Sleeps": null,
@@ -309,7 +310,13 @@ _Request:_
       "DistanceType": "BEACH"
     }
   ],
-  "TrustPilotTag": "Trust Pilot Tag"
+  "Images": [
+    {
+      "Id": "googlelogo_color_272x92dp.png",
+      "Name": "Google Logo",
+      "Source": "https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png"
+    }
+  ]
 }
 ```
 
