@@ -313,7 +313,7 @@ _Request:_
   ],
   "Images": [
     {
-      "Id": "googlelogo_color_272x92dp.png",
+      "Id": "googlelogo_color_272x92dp",
       "Name": "Google Logo",
       "Source": "https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png"
     }
