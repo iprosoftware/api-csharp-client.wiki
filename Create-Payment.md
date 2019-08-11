@@ -18,8 +18,20 @@ _Response:_
 **Payment Status:**
 
 0 = Cleared
+
 1 = Not Cleared
+
 2 = Deferred
+
+Payment Schedules:
+
+YOU MUST DEFINE THE PAYMENT SCHEDULE
+
+1 = Deposit
+
+2 = Balance
+
+3 = Security Deposit
 
 The *PaymentScheduleIds* determine to which payment schedule the payment you are sending will be applied (e.g. rental deposit, rental balance).
 
