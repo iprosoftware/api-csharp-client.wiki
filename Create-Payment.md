@@ -27,11 +27,9 @@ Payment Schedules:
 
 YOU MUST DEFINE THE PAYMENT SCHEDULE
 
-1 = Deposit
+1 = Pay Booking Fee, Deposit, Balance, Extras in Order
 
-2 = Balance
-
-3 = Security Deposit
+Assign specific payment schedule ID = 54828
 
 The *PaymentScheduleIds* determine to which payment schedule the payment you are sending will be applied (e.g. rental deposit, rental balance).
 
