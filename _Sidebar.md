@@ -28,6 +28,8 @@
   * [Property Enquiries](/ipro-software/api-csharp-client/wiki/Property-Enquiries)
   * [Property Welcome Pack](/ipro-software/api-csharp-client/wiki/Property-Welcome-Pack)
   * [Push Property](/iprosoftware/api-csharp-client/wiki/Push-Property)
+  * [Properties Last Updated](/iprosoftware/api-csharp-client/wiki/Properties-Last-Updated)
+  * [Property Day Availability Check](/iprosoftware/api-csharp-client/wiki/Property-Day-Availability-Check)
 
 * Enquries
   * [Create Enquiry](/ipro-software/api-csharp-client/wiki/Create-Enquiry)
