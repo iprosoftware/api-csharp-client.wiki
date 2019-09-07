@@ -1,6 +1,10 @@
 _Request:_
 
-* Url `/apis/complaints/search?bookingid=1234&contactid=1234&propertyid=1234`
+* Url `/apis/complaints/search??index=1&size=15&bookingid=1234&contactid=1234&propertyid=1234`
+
+* Query `index` `optional` integer type, start from 1.
+
+* Query `size` `optional` integer type, page size default to 15 if not specified.
 
 * Query `bookingid` `optional` integer type
 
@@ -13,17 +17,20 @@ _Request:_
 _Response:_
 
 ```json
-[
-  {
-    "BookingId": 1234,
-    "ContactId": 1234,
-    "PropertyId": 1234,
-    "ComplaintCategory": "Cleanliness",
-    "ComplaintNotes": "The property was filthy on arrival",
-    "ComplaintConclusion": "Agreed a £200 refund",
-    "CompensationAmount": 200,
-    "CompensationOwnerAmount": 200,
-    "CurrencySymbol": "£"
-  }
-]
+{
+  "TotalHits": 2,
+  "Items": [
+    {
+      "BookingId": 1234,
+      "ContactId": 1234,
+      "PropertyId": 1234,
+      "ComplaintCategory": "Cleanliness",
+      "ComplaintNotes": "The property was filthy on arrival",
+      "ComplaintConclusion": "Agreed a £200 refund",
+      "CompensationAmount": 200,
+      "CompensationOwnerAmount": 200,
+      "CurrencySymbol": "£"
+    }
+  ]
+}
 ```
