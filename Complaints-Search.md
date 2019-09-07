@@ -2,11 +2,11 @@ _Request:_
 
 * Url `/apis/complaints/search?bookingid=1234&contactid=1234&propertyid=1234`
 
-* Parameter `bookingid` `optional` integer type
+* Query `bookingid` `optional` integer type
 
-* Parameter `contactid` `optional` integer type
+* Query `contactid` `optional` integer type
 
-* Parameter `propertyid` `optional` integer type
+* Query `propertyid` `optional` integer type
 
 * Method `GET`
 
