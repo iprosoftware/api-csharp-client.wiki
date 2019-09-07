@@ -11,6 +11,7 @@
   * [Get Contact](/ipro-software/api-csharp-client/wiki/Get-Contact)
   * [Create Contact](/iprosoftware/api-csharp-client/wiki/Create-Update-Contact)
   * [External Contact](/ipro-software/api-csharp-client/wiki/External-Contact)
+  * [Contact Complaints](/iprosoftware/api-csharp-client/wiki/Contact-Complaints)
 * Properties
   * [Properties](/ipro-software/api-csharp-client/wiki/Properties)
   * [Property Detail](/ipro-software/api-csharp-client/wiki/Property-Detail)
@@ -30,7 +31,7 @@
   * [Push Property](/iprosoftware/api-csharp-client/wiki/Push-Property)
   * [Properties Last Updated](/iprosoftware/api-csharp-client/wiki/Properties-Last-Updated)
   * [Property Day Availability Check](/iprosoftware/api-csharp-client/wiki/Property-Day-Availability-Check)
-
+  * [Property Complaints](/iprosoftware/api-csharp-client/wiki/Property-Complaints)
 * Enquries
   * [Create Enquiry](/ipro-software/api-csharp-client/wiki/Create-Enquiry)
 * Bookings
@@ -39,6 +40,7 @@
   * [Create Booking](/ipro-software/api-csharp-client/wiki/Create-Booking)
   * [Cancel Booking](/ipro-software/api-csharp-client/wiki/Cancel-Booking)
   * [Statements](/ipro-software/api-csharp-client/wiki/Statements)
+  * [Booking Complaints](/iprosoftware/api-csharp-client/wiki/Booking-Complaints)
 * Reviews
   * [Reviews](/ipro-software/api-csharp-client/wiki/Reviews)
   * [Create Review](/ipro-software/api-csharp-client/wiki/Create-Review)
