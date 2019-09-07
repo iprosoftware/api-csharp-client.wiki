@@ -38,6 +38,7 @@
   * [Create Booking](/ipro-software/api-csharp-client/wiki/Create-Booking)
   * [Cancel Booking](/ipro-software/api-csharp-client/wiki/Cancel-Booking)
   * [Statements](/ipro-software/api-csharp-client/wiki/Statements)
+  * [Booking Complaints](/iprosoftware/api-csharp-client/wiki/Booking-Complaints)
   * [Complaints Search](/iprosoftware/api-csharp-client/wiki/Complaints-Search)
 * Reviews
   * [Reviews](/ipro-software/api-csharp-client/wiki/Reviews)
