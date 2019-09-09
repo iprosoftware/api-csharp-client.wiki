@@ -1,6 +1,6 @@
 _Request:_
 
-* Url `/apis/complaints/search??index=1&size=15&bookingid=1234&contactid=1234&propertyid=1234`
+* Url `/apis/complaints/search?index=1&size=15&bookingid={bookingid}&contactid={contactid}&propertyid={propertyid}`
 
 * Query `index` `optional` integer type, start from 1.
 
