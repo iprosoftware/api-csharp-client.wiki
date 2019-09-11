@@ -18,12 +18,11 @@ _Response:_
 
 ```json
 {
-  "TotalHits": 2,
+  "TotalCount": 2,
+  "TotalPages": 1,
   "Items": [
     {
       "BookingId": 1234,
-      "PropertyId": 1234,
-      "PropertyOwnerId": 1234,
       "ComplaintCategory": "Cleanliness",
       "ComplaintNotes": "The property was filthy on arrival",
       "ComplaintConclusion": "Agreed a £200 refund",
@@ -36,8 +35,6 @@ _Response:_
 ```
 
 * `BookingId` Unique booking ID
-* `PropertyId` ID of relevant property
-* `PropertyOwnerId` ID of relevant property owner (Company Id)
 * `ComplaintCategory` Category of complaints set within the iPro system
 * `ComplaintNotes` Details of the complaint
 * `ComplaintConclusion` What has been agreed to satisfy the complaint
