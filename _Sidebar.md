@@ -30,9 +30,9 @@
   * [Push Property](/iprosoftware/api-csharp-client/wiki/Push-Property)
   * [Properties Last Updated](/iprosoftware/api-csharp-client/wiki/Properties-Last-Updated)
   * [Property Day Availability Check](/iprosoftware/api-csharp-client/wiki/Property-Day-Availability-Check)
+  * [Property Reviews](/iprosoftware/api-csharp-client/wiki/Property-Reviews)
 * Enquries
   * [Create Enquiry](/ipro-software/api-csharp-client/wiki/Create-Enquiry)
-  * [Property Reviews](/iprosoftware/api-csharp-client/wiki/Property-Reviews)
 * Bookings
   * [Bookings](/ipro-software/api-csharp-client/wiki/Bookings)
   * [Calculate Booking](/ipro-software/api-csharp-client/wiki/Calculate-Booking)
