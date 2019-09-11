@@ -12,13 +12,13 @@ _Request:_
 
 * `bookingTagId` `optional` integer type
 
-* `checkInDate` `optional` string type, such as "2019-09-12"
+* `checkInDate` `optional` string type, such as `2019-09-12`
 
-* `checkOutDate` `optional` string type, such as "2019-09-12"
+* `checkOutDate` `optional` string type, such as `2019-09-12`
 
-* `bookedDateStart` `optional` string type, such as "2019-09-12"
+* `bookedDateStart` `optional` string type, such as `2019-09-12`
 
-* `bookedDateEnd` `optional` string type, such as "2019-09-12"
+* `bookedDateEnd` `optional` string type, such as `2019-09-12`
 
 * Method `GET`
 
