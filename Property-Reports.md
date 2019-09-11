@@ -4,7 +4,7 @@ _Request:_
 
 * `propertyId` `required` integer type
 
-* `reporttype` `required` only support `1` for now
+* `reporttype` `required` only support `1` for now. will add more reports as needed
 
 * `bookingTagId` `optional` integer type
 
