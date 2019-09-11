@@ -28,3 +28,4 @@ _Response:_
 * `ComplaintConclusion` What has been agreed to satisfy the complaint
 * `CompensationAmount` How much if anything was refunded to the customer / guest
 * `CompensationOwnerAmount` How much was agreed with the owner of the property for them to pay to the agency
+* `CurrencySymbol` Currency symbol for the amounts
