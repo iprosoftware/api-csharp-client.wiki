@@ -21,3 +21,10 @@ _Response:_
   }
 ]
 ```
+
+* `BookingId` Unique BookingID
+* `ComplaintCategory` Category of complaints set within the iPro system
+* `ComplaintNotes` Details of the complaint
+* `ComplaintConclusion` What has been agreed to satisfy the complaint
+* `CompensationAmount` How much if anything was refunded to the customer / guest
+* `CompensationOwnerAmount` How much was agreed with the owner of the property for them to pay to the agency
