@@ -44,6 +44,7 @@
 * Reviews
   * [Reviews](/ipro-software/api-csharp-client/wiki/Reviews)
   * [Create Review](/ipro-software/api-csharp-client/wiki/Create-Review)
+  * [Reviews Search](/ipro-software/api-csharp-client/wiki/Reviews-Search)
 * Payments
   * [Create Payment](/ipro-software/api-csharp-client/wiki/Create-Payment)
 * Offers & Deals
