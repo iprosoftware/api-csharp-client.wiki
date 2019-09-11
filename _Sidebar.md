@@ -31,6 +31,7 @@
   * [Properties Last Updated](/iprosoftware/api-csharp-client/wiki/Properties-Last-Updated)
   * [Property Day Availability Check](/iprosoftware/api-csharp-client/wiki/Property-Day-Availability-Check)
   * [Property Reviews](/iprosoftware/api-csharp-client/wiki/Property-Reviews)
+  * [Property Reports](/iprosoftware/api-csharp-client/wiki/Property-Reports)
 * Enquries
   * [Create Enquiry](/ipro-software/api-csharp-client/wiki/Create-Enquiry)
 * Bookings
