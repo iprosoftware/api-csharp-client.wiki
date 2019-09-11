@@ -1,6 +1,6 @@
 _Request:_
 
-* Url `/apis/booking/{bookingid}/complaints`
+* Url `/apis/booking/{bookingid}/complaints?index=1&size=15`
 
 * Parameter `bookingid` is the booking id, it is integer
 
