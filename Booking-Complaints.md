@@ -9,19 +9,28 @@ _Request:_
 _Response:_
 
 ```json
-[
-  {
-    "BookingId": 1234,
-    "ComplaintCategory": "Cleanliness",
-    "ComplaintNotes": "The property was filthy on arrival",
-    "ComplaintConclusion": "Agreed a £200 refund",
-    "CompensationAmount": 200,
-    "CompensationOwnerAmount": 200,
-    "CurrencySymbol": "£"
-  }
-]
+{
+  "PropertyId": 8848,
+  "PropertyName": "Casa Jade",
+  "LeadGuestName": "Rulee Chen",
+  "TotalCount": 2,
+  "TotalPages": 1,
+  "Items": [
+    {
+      "BookingId": 1234,
+      "ComplaintCategory": "Cleanliness",
+      "ComplaintNotes": "The property was filthy on arrival",
+      "ComplaintConclusion": "Agreed a £200 refund",
+      "CompensationAmount": 200,
+      "CompensationOwnerAmount": 200,
+      "CurrencySymbol": "£"
+    }
+  ]
+}
 ```
-
+* `PropertyId` Unique iPro Property Reference
+* `PropertyName` Property Name from the Map Field
+* `LeadGuestName` Lead Guest name on the booking
 * `BookingId` Unique BookingID
 * `ComplaintCategory` Category of complaints set within the iPro system
 * `ComplaintNotes` Details of the complaint
