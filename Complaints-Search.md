@@ -1,6 +1,6 @@
 _Request:_
 
-* Url `/apis/complaints/search?index=1&size=15&bookingid={bookingid}&contactid={contactid}&propertyid={propertyid}`
+* Url `/apis/complaints/search?index=1&size=15&bookingid={bookingid}&propertyid={propertyid}&propertyownerid={propertyOwnerId}`
 
 * Query `index` `optional` integer type, start from 1.
 
@@ -8,9 +8,9 @@ _Request:_
 
 * Query `bookingid` `optional` integer type
 
-* Query `contactid` `optional` integer type
-
 * Query `propertyid` `optional` integer type
+
+* Query `propertyOwnerId` `optional` integer type
 
 * Method `GET`
 
@@ -22,8 +22,8 @@ _Response:_
   "Items": [
     {
       "BookingId": 1234,
-      "ContactId": 1234,
       "PropertyId": 1234,
+      "PropertyOwnerId": 1234,
       "ComplaintCategory": "Cleanliness",
       "ComplaintNotes": "The property was filthy on arrival",
       "ComplaintConclusion": "Agreed a £200 refund",
@@ -34,3 +34,13 @@ _Response:_
   ]
 }
 ```
+
+* `BookingId` Unique booking ID
+* `PropertyId` ID of relevant property
+* `PropertyOwnerId` ID of relevant property owner (Company Id)
+* `ComplaintCategory` Category of complaints set within the iPro system
+* `ComplaintNotes` Details of the complaint
+* `ComplaintConclusion` What has been agreed to satisfy the complaint
+* `CompensationAmount` How much if anything was refunded to the customer / guest
+* `CompensationOwnerAmount` How much was agreed with the owner of the property for them to pay to the agency
+* `CurrencySymbol` Currency symbol for the amounts
