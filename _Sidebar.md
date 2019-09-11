@@ -31,7 +31,6 @@
   * [Properties Last Updated](/iprosoftware/api-csharp-client/wiki/Properties-Last-Updated)
   * [Property Day Availability Check](/iprosoftware/api-csharp-client/wiki/Property-Day-Availability-Check)
   * [Property Reviews](/iprosoftware/api-csharp-client/wiki/Property-Reviews)
-  * [Property Reports](/iprosoftware/api-csharp-client/wiki/Property-Reports)
 * Enquries
   * [Create Enquiry](/ipro-software/api-csharp-client/wiki/Create-Enquiry)
 * Bookings
@@ -52,4 +51,5 @@
   * [Property Late Deals](/ipro-software/api-csharp-client/wiki/Late-Deals)
   * [Property Offers](/iprosoftware/api-csharp-client/wiki/Special-Offers-&-Last-Minute-Deals)
   * [Vouchers](/iprosoftware/api-csharp-client/wiki/Voucher-API---Query-vouchers-to-bring-through-validation-and-price)
-
+* Reports
+  * [Property Reports](/iprosoftware/api-csharp-client/wiki/Property-Reports)
