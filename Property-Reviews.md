@@ -12,6 +12,7 @@ _Response:_
 {
   "PropertyId": 8848,
   "PropertyName": "Casa Jade",
+  "AverageRating": "4.5/5",
   "TotalCount": 2,
   "TotalPages": 1,
   "Items": [
