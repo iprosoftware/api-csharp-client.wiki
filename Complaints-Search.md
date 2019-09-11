@@ -29,6 +29,15 @@ _Response:_
       "CompensationAmount": 200,
       "CompensationOwnerAmount": 200,
       "CurrencySymbol": "£"
+    },
+    {
+      "BookingId": 1234,
+      "ComplaintCategory": "Cleanliness",
+      "ComplaintNotes": "The property was filthy on arrival",
+      "ComplaintConclusion": "Agreed a £200 refund",
+      "CompensationAmount": 200,
+      "CompensationOwnerAmount": 200,
+      "CurrencySymbol": "£"
     }
   ]
 }
