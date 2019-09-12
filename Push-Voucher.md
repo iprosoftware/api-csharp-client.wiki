@@ -7,6 +7,9 @@ _Request:_
 * Content-Type `application/json`
 
 * Payload
+1. `"TypeOfDiscount"` 0-FixedValue, 1-Percentage
+2. `"ValidFor"` 0-BookedBetween, 1-HolidayDates
+
 ```json
 {
   "VoucherCode": "HRLH001",
