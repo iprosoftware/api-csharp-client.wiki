@@ -23,8 +23,8 @@ _Request:_
 ```
 * `"VoucherCode"` `required`
 * `"VoucherValue"` `required`
-* `"TypeOfDiscount"` `required` 0-Fixed Value, 1-Percentage
-* `"ValidFor"` 0-Booked Between (default), 1-Holiday Dates
+* `"TypeOfDiscount"` `required` `0`-Fixed Value, `1`-Percentage
+* `"ValidFor"` `0`-Booked Between (default), `1`-Holiday Dates
 * `"MinimumNights"` Set x number of minimum night booking to be valid (1 - 30)
 
 _Error Response:_
