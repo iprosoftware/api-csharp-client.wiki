@@ -17,7 +17,7 @@ _Request:_
   "ValidFrom": "2019-09-12",
   "ValidTo": "2019-12-31",
   "PropertyIds": "8849,8850",
-  "ContactId": "68",
+  "ContactId": 68,
   "Notes": "General discount to use on quotes",
 }
 ```
