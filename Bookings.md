@@ -96,7 +96,9 @@ _Response:_
          "Deposit": 450,
          "DepositDueDate": "19/07/2018",
          "Balance": 450,
-         "BalanceDueDate": "19/07/2018"
+         "BalanceDueDate": "19/07/2018",
+         "GuestNotes":"guest notes test",
+         "HouseKeeperNotes":"house keper notes test"
 	}]
 }
 
