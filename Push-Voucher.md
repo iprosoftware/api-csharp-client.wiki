@@ -27,7 +27,7 @@ _Request:_
 * `"ValidFor"` `0`-Booked Between (default), `1`-Holiday Dates
 * `"MinimumNights"` Set x number of minimum night booking to be valid (1 - 30)
 
-_Error Response:_
+_Response:_
 
 * Content-Type `application/json`
 
