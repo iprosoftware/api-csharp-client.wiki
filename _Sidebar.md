@@ -40,6 +40,7 @@
   * [Cancel Booking](/ipro-software/api-csharp-client/wiki/Cancel-Booking)
   * [Update Booking](/ipro-software/api-csharp-client/wiki/Update-Booking)
   * [Statements](/ipro-software/api-csharp-client/wiki/Statements)
+  * [Booking Letters](/iprosoftware/api-csharp-client/wiki/Booking-Letters)
   * [Booking Complaints](/iprosoftware/api-csharp-client/wiki/Booking-Complaints)
   * [Complaints Search](/iprosoftware/api-csharp-client/wiki/Complaints-Search)
 * Reviews
