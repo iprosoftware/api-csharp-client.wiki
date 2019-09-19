@@ -6,6 +6,7 @@ _Response:_
 
 ```json
 {
-   "IsSuccess":true
+  Status Code: 200
+  "Booking has been updated"
 }
 ```
