@@ -11,6 +11,8 @@ _Response:_
 ```json
 {
   "BookingId": 6632,
+  "TotalCount": 2,
+  "TotalPages": 1,
   "Items": [
     {
       "Category": "Deposit Paid Confirmation",
