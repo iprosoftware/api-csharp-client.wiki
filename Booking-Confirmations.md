@@ -1,0 +1,25 @@
+_Request:_
+
+* Url `/apis/booking/{bookingid}/confirmations`
+
+* Parameter `bookingid` is the booking id, it is integer
+
+* Method `GET`
+
+_Response:_
+
+```json
+{
+  "BookingId": 6632,
+  "Items": [
+    {
+      "Category": "Deposit Paid Confirmation",
+      "FileUrl": "https://secure.perfectstays.co.uk/letters/6632/8758/143786.pdf"
+    },
+    {
+      "Category": "Balance Paid Confirmation",
+      "FileUrl": "https://secure.perfectstays.co.uk/letters/6632/11920/143787.pdf"
+    }
+  ]
+}
+```
