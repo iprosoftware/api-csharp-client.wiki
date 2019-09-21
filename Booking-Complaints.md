@@ -28,10 +28,11 @@ _Response:_
   ]
 }
 ```
+
+* `BookingId` Unique BookingID
 * `PropertyId` Unique iPro Property Reference
 * `PropertyName` Property Name from the Map Field
 * `LeadGuestName` Lead Guest name on the booking
-* `BookingId` Unique BookingID
 * `ComplaintCategory` Category of complaints set within the iPro system
 * `ComplaintNotes` Details of the complaint
 * `ComplaintConclusion` What has been agreed to satisfy the complaint
