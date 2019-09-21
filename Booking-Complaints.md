@@ -10,14 +10,15 @@ _Response:_
 
 ```json
 {
-  "PropertyId": 8848,
-  "PropertyName": "Casa Jade",
-  "LeadGuestName": "Rulee Chen",
+  "BookingId": 1234,
   "TotalCount": 2,
   "TotalPages": 1,
   "Items": [
     {
       "BookingId": 1234,
+      "PropertyId": 8848,
+      "PropertyName": "Casa Jade",
+      "LeadGuestName": "Rulee Chen",
       "ComplaintCategory": "Cleanliness",
       "ComplaintNotes": "The property was filthy on arrival",
       "ComplaintConclusion": "Agreed a £200 refund",
@@ -27,6 +28,9 @@ _Response:_
     },
     {
       "BookingId": 1234,
+      "PropertyId": 8848,
+      "PropertyName": "Casa Jade",
+      "LeadGuestName": "Rulee Chen",
       "ComplaintCategory": "Cleanliness",
       "ComplaintNotes": "The property was filthy on arrival",
       "ComplaintConclusion": "Agreed a £200 refund",
