@@ -23,6 +23,9 @@ _Response:_
   "Items": [
     {
       "BookingId": 1234,
+      "PropertyId": 8848,
+      "PropertyName": "Casa Jade",
+      "LeadGuestName": "Rulee Chen",
       "ComplaintCategory": "Cleanliness",
       "ComplaintNotes": "The property was filthy on arrival",
       "ComplaintConclusion": "Agreed a £200 refund",
@@ -32,6 +35,9 @@ _Response:_
     },
     {
       "BookingId": 1234,
+      "PropertyId": 8848,
+      "PropertyName": "Casa Jade",
+      "LeadGuestName": "Rulee Chen",
       "ComplaintCategory": "Cleanliness",
       "ComplaintNotes": "The property was filthy on arrival",
       "ComplaintConclusion": "Agreed a £200 refund",
@@ -44,6 +50,9 @@ _Response:_
 ```
 
 * `BookingId` Unique booking ID
+* `PropertyId` Unique iPro Property Reference
+* `PropertyName` Property Name from the Map Field
+* `LeadGuestName` Lead Guest name on the booking
 * `ComplaintCategory` Category of complaints set within the iPro system
 * `ComplaintNotes` Details of the complaint
 * `ComplaintConclusion` What has been agreed to satisfy the complaint
