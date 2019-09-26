@@ -98,7 +98,8 @@ _Response:_
          "Balance": 450,
          "BalanceDueDate": "19/07/2018",
          "GuestNotes":"guest notes test",
-         "HouseKeeperNotes":"house keper notes test"
+         "HouseKeeperNotes":"house keper notes test",
+         "InternalNotes": "internal notes test"
 	}]
 }
 
