@@ -2,6 +2,14 @@
 
 * `BookingId` is the booking id of the booking you want to update.  It is an integer.
 
+* Method `POST`
+
+* Content-Type `application/json`
+
+* Payload
+
+1. Specify `"Guest Notes"` in request payload to update existing booking
+
 _Response:_
 
 ```json
