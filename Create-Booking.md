@@ -24,6 +24,8 @@ BookingTagIds=&EnquiryId=&Source=&PaidAmount=300.00&Contact.ContactId=&Contact.T
 
 * ``voucherCode `` : This parameter will allow you to push the voucherCode with the booking, iPro will validate the voucherCode and confirm if accepted i.e. &voucherCode=AB1234
 
+* ``GuestNotes `` : This parameter will allow you to push guest notes into "Guest Notes" field within the booking page
+
 _Response:_
 
 ```json
