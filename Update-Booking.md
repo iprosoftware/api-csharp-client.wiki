@@ -8,11 +8,15 @@
 
 * Payload
 
-1. Specify `"Guest Notes"` in request payload to update existing booking
+1. Specify `"Guest Notes"` in request payload to update existing booking (Guest Notes field)
+2. Specify `"House Keeper Notes"` in request payload to update existing booking (House keeper notes field)
+3. Specify `"Internal Notes"` in request payload to update existing booking (Private Internal Notes field)
 
 ```json
 {
-  "GuestNotes": "guest notes"
+  "GuestNotes": "guest notes",
+  "HouseKeeperNotes": "house keeper notes",
+  "InternalNotes": "internal notes"
 }
 ```
 
