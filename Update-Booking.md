@@ -10,6 +10,11 @@
 
 1. Specify `"Guest Notes"` in request payload to update existing booking
 
+```json
+{
+  "GuestNotes": "guest notes"
+}
+
 _Response:_
 
 ```json
