@@ -26,6 +26,10 @@ BookingTagIds=&EnquiryId=&Source=&PaidAmount=300.00&Contact.ContactId=&Contact.T
 
 * ``GuestNotes `` : This parameter will allow you to push guest notes into "Guest Notes" field within the booking page
 
+* ``AccommodationCost `` : This parameter will allow you to specify the cost of the booking.  If not included the cost will be calculated based on the rates, but if it is included the price in the booking will be set to this value
+
+* ``ownerAmount `` : This parameter will allow you to specify the amount that the owner receives from the booking.  If not included the owner amount  will be calculated based on the commission, but if it is included the owner amount in the booking will be set to this value
+
 _Response:_
 
 ```json
