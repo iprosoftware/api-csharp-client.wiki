@@ -19,19 +19,19 @@ _Response:_
     {
       "Amount": 1310,
       "CurrencySymbol": "€",
-      "FileUrl": "/services/statement/download/75"
+      "FileUrl": "/services/statement/export/75"
     },
     {
       "Amount": 5291,
       "CurrencySymbol": "€",
-      "FileUrl": "/services/statement/download/106"
+      "FileUrl": "/services/statement/export/106"
     }
   ],
   "AnnualStatements": [
     {
       "Amount": 6601,
       "CurrencySymbol": "€",
-      "FileUrl": "/services/annualstatement/download?CompanyId=3114&From=2019-06-11&To=2019-10-05"
+      "FileUrl": "/services/annualstatement/export?CompanyId=3114&From=2019-06-11&To=2019-10-05"
     }
   ]
 }
