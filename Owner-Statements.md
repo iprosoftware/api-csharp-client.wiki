@@ -29,7 +29,7 @@ _Response:_
   ],
   "AnnualStatements": [
     {
-      "Amount": 123,
+      "Amount": 6601,
       "CurrencySymbol": "€",
       "FileUrl": "/services/annualstatement/download?CompanyId=3114&From=2019-06-11&To=2019-10-05"
     }
