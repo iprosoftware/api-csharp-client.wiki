@@ -14,24 +14,34 @@ _Response:_
 
 ```json
 {
-  "OwnerId": 3114,
+  "OwnerId": 1710,
   "Statements": [
     {
-      "Amount": 1310,
-      "CurrencySymbol": "€",
-      "FileUrl": "/services/statement/export/75"
+      "Amount": 2430,
+      "CurrencySymbol": "£",
+      "FileUrl": "/services/statement/export/111"
     },
     {
-      "Amount": 5291,
-      "CurrencySymbol": "€",
+      "Amount": 0,
+      "CurrencySymbol": "£",
+      "FileUrl": "/services/statement/export/109"
+    },
+    {
+      "Amount": -196,
+      "CurrencySymbol": "£",
+      "FileUrl": "/services/statement/export/102"
+    },
+    {
+      "Amount": -140,
+      "CurrencySymbol": "£",
       "FileUrl": "/services/statement/export/106"
     }
   ],
   "AnnualStatements": [
     {
-      "Amount": 6601,
-      "CurrencySymbol": "€",
-      "FileUrl": "/services/annualstatement/export?CompanyId=3114&From=2019-06-11&To=2019-10-05"
+      "Amount": 2430,
+      "CurrencySymbol": "£",
+      "FileUrl": "/services/annualstatement/export?CompanyId=1710&From=2018-11-01&To=2018-12-31"
     }
   ]
 }
