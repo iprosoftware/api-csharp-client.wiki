@@ -3,7 +3,7 @@
 _Request Body:_
 
 ```
-firstname=Dayi&lastname=Chen&propertyids=8849,8862&startdate=2015-11-23&enddate=2015-11-30&days=&budget=&mobile=13599927367&phone=&email=dayi@ipro-software.com&adults=2&children=1&source=&comments=Test from iPro&createdate=2015-10-23T09:49:17.0365971Z&currency=EUR
+firstname=Dayi&lastname=Chen&propertyids=8849,8862&startdate=2015-11-23&enddate=2015-11-30&days=&budget=&mobile=13599927367&phone=&email=dayi@ipro-software.com&adults=2&children=1&source=&comments=Test from iPro&createdate=2015-10-23T09:49:17.0365971Z&currency=EUR&BrandId=1
 ```
 
 _Response:_
