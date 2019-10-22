@@ -15,6 +15,7 @@ _Response:_
 ```json
 {
   "Success": true,
-  "ContactId": 4590
+  "ContactId": 4590,
+  "CompanyId": 4321
 }
 ```
