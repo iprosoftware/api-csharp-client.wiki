@@ -19,30 +19,26 @@ _Response:_
     {
       "Amount": 2430,
       "CurrencySymbol": "£",
-      "FileUrl": "/services/statement/export/111"
+      "FileUrl": "/apis/statement/1710/pdf/111"
     },
     {
       "Amount": 0,
       "CurrencySymbol": "£",
-      "FileUrl": "/services/statement/export/109"
+      "FileUrl": "/apis/statement/1710/pdf/109"
     },
     {
       "Amount": -196,
       "CurrencySymbol": "£",
-      "FileUrl": "/services/statement/export/102"
+      "FileUrl": "/apis/statement/1710/pdf/102"
     },
     {
       "Amount": -140,
       "CurrencySymbol": "£",
-      "FileUrl": "/services/statement/export/106"
+      "FileUrl": "/apis/statement/1710/pdf/106"
     }
   ],
   "AnnualStatements": [
-    {
-      "Amount": 2430,
-      "CurrencySymbol": "£",
-      "FileUrl": "/services/annualstatement/export?CompanyId=1710&From=2018-11-01&To=2018-12-31"
-    }
+    "/apis/statement/1710/pdf/annual?from=2018-10-28&to=2019-10-27"
   ]
 }
 ```
