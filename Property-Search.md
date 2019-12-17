@@ -1,4 +1,4 @@
-**Request Url: /apis/propertysearch?size=15&index=1&checkIn=2015-09-21&checkout=2015-10-21&LocationID=&Adults=1&Children=&Nights=&PriceFilterType=Nightly&NightlyPriceRange=10,600&WeeklyPriceRange=&Attributes=123,456&Sort=Name&SortDirection=asc**
+**Request Url: /apis/propertysearch?size=15&index=1&checkIn=2015-09-21&checkout=2015-10-21&LocationID=&Adults=1&Children=&Nights=&PriceFilterType=Nightly&NightlyPriceRange=10,600&WeeklyPriceRange=&Attributes=123,456&Sort=Name&SortDirection=asc&IsBrokenRule=false**
 
 * `PriceFilterType` can be "Nightly" or "Weekly". If it is Nightly, then `NightlyPriceRange` should be set. If it is Weekly, then `WeeklyPriceRange` should be set.
 
@@ -9,6 +9,8 @@ For example, you see the json data in that page: https://github.com/ipro-softwar
 
 * `Sort` Possible values: Ref, Name, Sleeps, Bedrooms, Bathrooms, Commission, Price
 * `SortDirection` Possible values: asc, desc. The default value is desc.
+
+* `IsBrokenRule` Possible values: false, true, any. The default value is false.
 
 _Response:_
 
