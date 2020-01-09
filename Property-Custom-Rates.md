@@ -16,18 +16,19 @@ If the data is not modified since that date, we will return status code 304 (Not
 ### Response parameters
 * In the `Amount` field, the key is the pricing group type:
 
-+ 1 | 1 night weekend
-+ 3 | 1 night midweek CV
-+ 4 | 2 night midweek
-+ 5 | 2 night weekend
-+ 6 | 3 night weekend
-+ 7 | Week
-+ 8 | Midweek
-+ 9 | 5 nights
-+ 10 | 2 night weekend WV
-+ 11 | 3 night weekend WV
-+ 12 | Week WV
-+ 13 | Midweek WV
++ 10 | 1 night weekend
++ 15 | 1 night midweek
++ 20 | 1 night midweek CV
++ 50 | 2 night weekend
++ 60 | 3 night weekend
++ 70 | Week
++ 80 | Midweek
++ 85 | 2 night midweek
++ 90 | 5 nights
++ 100 | 2 night weekend WV
++ 110 | 3 night weekend WV
++ 120 | Week WV
++ 130 | Midweek WV
 
 ### Example response
 
