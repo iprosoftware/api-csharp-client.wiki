@@ -14,7 +14,7 @@ If the data is not modified since that date, we will return status code 304 (Not
 ## Response
 
 ### Response parameters
-* In the `Amount` field, the key is the pricing group type:
+* In the `Amount` field, the key is the pricing group type (**`WV`** - `Wedding Venue`):
     + 10 | 1 night weekend
     + 15 | 1 night midweek
     + 20 | 1 night midweek CV
