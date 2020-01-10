@@ -15,20 +15,28 @@ If the data is not modified since that date, we will return status code 304 (Not
 
 ### Response parameters
 * In the `Amount` field, the key is the pricing group type:
+    + 10 | 1 night weekend
+    + 15 | 1 night midweek
+    + 20 | 1 night midweek CV
+    + 50 | 2 night weekend
+    + 60 | 3 night weekend
+    + 70 | Week
+    + 80 | Midweek
+    + 85 | 2 night midweek
+    + 90 | 5 nights
+    + 100 | 2 night weekend WV
+    + 110 | 3 night weekend WV
+    + 120 | Week WV
+    + 130 | Midweek WV
+* The prices that are returned may contain the following values:
+    + **`+`**(any positive value): Prices From
+    + **`0`**: Use previous week pricing
+    + **`-1`**: no price for this week
+    + **`-2`**: Hide column from pricing group
+    + **`*`**: 1st Special Offer
+    + **`**`**: 2nd Special Offer
+    + **`***`**: 3rd Special Offer
 
-+ 10 | 1 night weekend
-+ 15 | 1 night midweek
-+ 20 | 1 night midweek CV
-+ 50 | 2 night weekend
-+ 60 | 3 night weekend
-+ 70 | Week
-+ 80 | Midweek
-+ 85 | 2 night midweek
-+ 90 | 5 nights
-+ 100 | 2 night weekend WV
-+ 110 | 3 night weekend WV
-+ 120 | Week WV
-+ 130 | Midweek WV
 
 ### Example response
 
