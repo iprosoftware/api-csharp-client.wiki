@@ -12,7 +12,7 @@ _Request:_
 2. Remove `"Id"` field or specify `null` value for creating new property
 3. Partial update is supported. For example, payload `{ "Id": 8849, "Intro": "..." }` will only update `"Intro"` field and leave all other field value it was.
 4. Image `"Source"` supports - `url of image with public accessable` and also `base64 encoded string image content`.
-5. Use `"OwnerCompanyId"` for linking to a existing contact. Specify the owner details on `"OwnerCompany"` for creating new. `"OwnerCompanyId"` is prior when both `"OwnerCompanyId"` and `"OwnerCompany"` have value.
+5. Use `"OwnerCompanyId"` for linking to a existing owner. Specify the owner details on `"OwnerCompany"` for creating new. `"OwnerCompanyId"` is prior when both `"OwnerCompanyId"` and `"OwnerCompany"` have value.
 6. Use `"AssignedContacts"`: [{ "ContactId": 3423 }, { "ContactId": 6216 }] for linking to existing contacts and specify contact details for creating new.
 
 ```json
