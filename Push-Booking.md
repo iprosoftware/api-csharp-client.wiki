@@ -1,0 +1,142 @@
+_Request:_
+
+* Url `/apis/booking`
+
+* Method `POST`
+
+* Content-Type `application/json`
+
+* Payload
+
+1. Specify `"BookingId"` in request payload to update existing booking
+2. Remove `"BookingId"` field or specify `null` value for creating new booking
+3. Use `"ContactId"` for linking to a existing customer. Specify the customer details on `"Contact"` for creating new. `"ContactId"` is prior when both `"ContactId"` and `"Contact"` have value.
+
+```json
+{
+  "BookingId": null,
+  "ExternalId": "968751",
+  "TransactionId": "40e47410-2733-4194-b194-c7b1c44c09ff",
+  "BookingStatusId": 3,
+  "OrderTime": "2020-01-15 18:30",
+  "ModifiedTime": "2020-01-17 09:01",
+  "Currency": "€",
+  "BookingFee": 0.00,
+  "BookingFeeVAT": 0.00,
+  "PaymentCharges": 0.00,
+  "BookingNotes": "",
+  "InternalNotes": "",
+  "ArrivalNotes": "",
+  "DepartureNotes": "",
+  "Source": "Website",
+  "ContactId": null,
+  "Contact": {
+    "ExternalId": "abc123d",
+    "Title": "Mr",
+    "FirstName": "Fred",
+    "LastName": "Pauline",
+    "Email": "paulinearthur2000@yahoo.co.uk",
+    "Email1": "",
+    "Email2": "",
+    "Mobile": "07906900027",
+    "AltPhone": "",
+    "Telephone": "02037229118",
+    "Address": "Oulds",
+    "Address1": "10 Woodcote Hall",
+    "Postcode": "SM6 0QT",
+    "County": "",
+    "City": "Wallington Surrey",
+    "Country": "United Kingdom",
+    "CompanyName": "",
+    "Signature": "",
+    "Source": "",
+    "Comments": "",
+    "ByPost": false,
+    "ByEmail": false,
+    "ByTelephone": false,
+    "BySms": false,
+    "AddedToBlacklist": false,
+    "OnEmailList": false,
+    "IsArchived": false
+  },
+  "RepId": null,
+  "Tags": [
+    "Contractor",
+    "Complaint Raised"
+  ],
+  "Properties": [
+    {
+      "CheckInDate": "2020-01-17",
+      "CheckOutDate": "2020-01-24",
+      "CheckInTime": "18:12",
+      "CheckOutTime": "11:30",
+      "Adults": 1,
+      "Children": 0,
+      "Infants": 0
+    }
+  ],
+  "Payments": [
+    {
+      "Amount": 136.00,
+      "PaymentMethod": "Visa",
+      "PaymentDate": "2020-01-17 09:02:05",
+      "PaymentCategory": 0,
+      "PaymentType": 0,
+      "Comments": "{00F993E3-F9E3-A10A-54FF-10D1903445EC}"
+    }
+  ]
+}
+```
+
+* `"PaymentCategory"` `optional`  
+`0` - None  
+`1` - Deposit  
+`2` - BalancePaid  
+`3` - Refunded  
+`4` - PartPayment  
+`5` - DamagesPayment  
+`6` - DeferredPayment  
+`7` - CashOnArrival  
+`8` - CompensationAwarded  
+`9` - CancellationFee  
+`10` - TransferSecurityDeposit  
+`11` - BookingFee  
+`12` - HolidayExtra  
+
+* `"PaymentType"` `optional`  
+`0` - None  
+`1` - PaymentToOwner  
+`2` - ReceiptFromRenter  
+`3` - BreakagesDeposit  
+`4` - PaymentToSupplier  
+`5` - PaymentToGuest  
+`6` - TransferSecurityDeposit  
+
+_Response:_
+
+* Content-Type `application/json`
+
+* Payload
+
+```json
+{
+  "BookingId": 5917,
+  "Success": true,
+  "Logs": [
+    "..."
+  ]
+}
+```
+
+_Error Response:_
+
+* Content-Type `application/json`
+
+* Payload
+
+```json
+{
+  "Success": false,
+  "Message": "..."
+}
+```
