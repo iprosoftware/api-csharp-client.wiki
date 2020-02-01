@@ -44,6 +44,7 @@
   * [Booking Confirmations](/iprosoftware/api-csharp-client/wiki/Booking-Confirmations)
   * [Booking Complaints](/iprosoftware/api-csharp-client/wiki/Booking-Complaints)
   * [Complaints Search](/iprosoftware/api-csharp-client/wiki/Complaints-Search)
+  * [Push Booking](/iprosoftware/api-csharp-client/wiki/Push-Booking)
 * Reviews
   * [Reviews](/ipro-software/api-csharp-client/wiki/Reviews)
   * [Create Review](/ipro-software/api-csharp-client/wiki/Create-Review)
