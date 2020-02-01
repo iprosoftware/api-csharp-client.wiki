@@ -17,6 +17,7 @@ _Request:_
   "BookingId": null,
   "ExternalId": "968751",
   "TransactionId": "40e47410-2733-4194-b194-c7b1c44c09ff",
+  "BrandId": null,
   "BookingStatusId": 3,
   "OrderTime": "2020-01-15 18:30",
   "ModifiedTime": "2020-01-17 09:01",
@@ -72,7 +73,19 @@ _Request:_
       "CheckOutTime": "11:30",
       "Adults": 1,
       "Children": 0,
-      "Infants": 0
+      "Infants": 0,
+      "Notes": "guest notes test",
+      "HouseKeeperNotes": "house keeper notes",
+      "HolidayExtras": [
+        {
+          "ExtraName": "Travel Cot",
+          "ExtraDescription": "Travel Cot (including bedding)",
+          "Quantity": 1,
+          "Price": 36.00,
+          "NetPrice": 0,
+          "PayableToOwner": false
+        }
+      ]
     }
   ],
   "Payments": [
