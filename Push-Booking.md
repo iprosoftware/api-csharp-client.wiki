@@ -10,6 +10,7 @@ _Request:_
 
 1. Specify `"BookingId"` in request payload to update existing booking
 2. Remove `"BookingId"` field or specify `null` value for creating new booking
+4. Use `"RepId"` for linking to a existing user. Specify the user email on `"Rep"` for linking via user's email. `"RepId"` is prior when both `"RepId"` and `"Rep"` have value.
 3. Use `"ContactId"` for linking to a existing customer. Specify the customer details on `"Contact"` for creating new. `"ContactId"` is prior when both `"ContactId"` and `"Contact"` have value.
 
 ```json
@@ -30,6 +31,10 @@ _Request:_
   "ArrivalNotes": "",
   "DepartureNotes": "",
   "Source": "Website",
+  "RepId": null,
+  "Rep": {
+    "Email": "tommy.ludford@ipro-software.com"
+  },
   "ContactId": null,
   "Contact": {
     "ExternalId": "abc123d",
@@ -60,7 +65,6 @@ _Request:_
     "OnEmailList": false,
     "IsArchived": false
   },
-  "RepId": null,
   "Tags": [
     "Contractor",
     "Complaint Raised"
