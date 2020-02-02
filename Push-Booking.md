@@ -16,13 +16,13 @@ _Request:_
 {
   "BookingId": null,
   "ExternalId": "968751",
-  "TransactionId": "40e47410-2733-4194-b194-c7b1c44c09ff",
+  "TransactionId": "40e47410-2733-4194-b194-c7b1c44c00ff",
   "BrandId": null,
   "BookingStatusId": 3,
   "OrderTime": "2020-01-15 18:30",
   "ModifiedTime": "2020-01-17 09:01",
   "Currency": "€",
-  "BookingFee": 0.00,
+  "BookingFee": 25.00,
   "BookingFeeVAT": 0.00,
   "PaymentCharges": 0.00,
   "BookingNotes": "",
@@ -34,17 +34,17 @@ _Request:_
   "Contact": {
     "ExternalId": "abc123d",
     "Title": "Mr",
-    "FirstName": "Fred",
-    "LastName": "Pauline",
-    "Email": "paulinearthur2000@yahoo.co.uk",
+    "FirstName": "Arthur",
+    "LastName": "Arquibel",
+    "Email": "arthur.arquibel@fake.co.uk",
     "Email1": "",
     "Email2": "",
-    "Mobile": "07906900027",
+    "Mobile": "07907800010",
     "AltPhone": "",
-    "Telephone": "02037229118",
+    "Telephone": "02037119448",
     "Address": "Oulds",
-    "Address1": "10 Woodcote Hall",
-    "Postcode": "SM6 0QT",
+    "Address1": "14 Woodcote Hall",
+    "Postcode": "SM10 0QT",
     "County": "",
     "City": "Wallington Surrey",
     "Country": "United Kingdom",
@@ -67,6 +67,7 @@ _Request:_
   ],
   "Properties": [
     {
+      "PropertyId": 8849,
       "CheckInDate": "2020-01-17",
       "CheckOutDate": "2020-01-24",
       "CheckInTime": "18:12",
@@ -76,7 +77,16 @@ _Request:_
       "Infants": 0,
       "Notes": "guest notes test",
       "HouseKeeperNotes": "house keeper notes",
-      "HolidayExtras": [
+      "Guests": [
+        {
+          "Name": "Arthur Arquibel",
+          "Age": "20",
+          "Passport": "",
+          "Email": "arthur.arquibel@fake.co.uk",
+          "Mobile": "07906900010"
+        }
+      ],
+      "Extras": [
         {
           "ExtraName": "Travel Cot",
           "ExtraDescription": "Travel Cot (including bedding)",
