@@ -94,6 +94,14 @@ _Request:_
           "Price": 36.00,
           "NetPrice": 0,
           "PayableToOwner": false
+        },
+        {
+          "Name": "Pets",
+          "Title": "Pets",
+          "Quantity": 1,
+          "Price": 10.00,
+          "NetPrice": 0,
+          "PayableToOwner": false
         }
       ]
     }
