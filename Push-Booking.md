@@ -141,7 +141,7 @@ _Request:_
       "DueDate": "2020-06-22",
       "PaidTime": null,
       "PayTo": 0,
-      "Status": "",
+      "Status": 0,
       "PaymentCategory": 2,
       "PaymentType": 2
     }
@@ -178,7 +178,7 @@ _Request:_
 `1` - Supplier  
 `2` - Commission  
 
-* `"ScheduleStatus"` `optional`  
+* `"ScheduleStatus"` `required`  
 `0` - Pending  
 `1` - Overdue  
 `2` - Paid  
