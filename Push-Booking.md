@@ -77,6 +77,8 @@ _Request:_
       "Infants": 0,
       "Notes": "guest notes test",
       "HouseKeeperNotes": "house keeper notes",
+      "Discount": 62.4,
+      "BalanceDueDate": "2020-05-08",
       "Guests": [
         {
           "Name": "Arthur Arquibel",
