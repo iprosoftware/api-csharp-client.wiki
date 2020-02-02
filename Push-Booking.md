@@ -12,6 +12,7 @@ _Request:_
 2. Remove `"BookingId"` field or specify `null` value for creating new booking
 4. Use `"RepContactId"` for linking to a existing user. Specify the user email on `"RepContact"` for linking via user's email. `"RepContactId"` is prior when both `"RepContactId"` and `"RepContact"` have value.
 3. Use `"ContactId"` for linking to a existing customer. Specify the customer details on `"Contact"` for creating new. `"ContactId"` is prior when both `"ContactId"` and `"Contact"` have value.
+4. Remove `"SecurityDeposit"` field or specify `null` value for retrieving the value from linked property.
 
 ```json
 {
@@ -82,6 +83,11 @@ _Request:_
       "Notes": "guest notes test",
       "HouseKeeperNotes": "house keeper notes",
       "Discount": 62.4,
+      "SecurityDeposit": 100.00,
+      "SecurityInsurance": null,
+      "RenterTotal": 285.60,
+      "OwnerTotal": 183.71,
+      "OwnerBalance": 183.71,
       "BalanceDueDate": "2020-05-08",
       "Guests": [
         {
