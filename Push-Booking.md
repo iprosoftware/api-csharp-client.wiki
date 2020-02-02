@@ -121,6 +121,30 @@ _Request:_
       "PaymentType": 0,
       "Comments": "{00F993E3-F9E3-A10A-54FF-10D1903445EC}"
     }
+  ],
+  "PaymentSchedules": [
+    {
+      "Name": "Deposit",
+      "Amount": 16.29,
+      "Balance": 0,
+      "DueDate": "2020-01-15",
+      "PaidTime": "2020-01-15",
+      "PayTo": 0,
+      "Status": 2,
+      "PaymentCategory": 1,
+      "PaymentType": 2
+    },
+    {
+      "Name": "Balance",
+      "Amount": 183.71,
+      "Balance": 183.71,
+      "DueDate": "2020-06-22",
+      "PaidTime": null,
+      "PayTo": 0,
+      "Status": "",
+      "PaymentCategory": 2,
+      "PaymentType": 2
+    }
   ]
 }
 ```
@@ -148,6 +172,18 @@ _Request:_
 `4` - PaymentToSupplier  
 `5` - PaymentToGuest  
 `6` - TransferSecurityDeposit  
+
+* `"PayTo"` `required`  
+`0` - Client  
+`1` - Supplier  
+`2` - Commission  
+
+* `"ScheduleStatus"` `optional`  
+`0` - Pending  
+`1` - Overdue  
+`2` - Paid  
+`3` - Overpaid  
+`4` - Underpaid  
 
 _Response:_
 
