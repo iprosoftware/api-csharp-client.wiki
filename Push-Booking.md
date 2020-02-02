@@ -88,8 +88,8 @@ _Request:_
       ],
       "Extras": [
         {
-          "ExtraName": "Travel Cot",
-          "ExtraDescription": "Travel Cot (including bedding)",
+          "Name": "Travel Cot",
+          "Title": "Travel Cot (including bedding)",
           "Quantity": 1,
           "Price": 36.00,
           "NetPrice": 0,
