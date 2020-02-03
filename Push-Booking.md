@@ -81,7 +81,7 @@ _Request:_
       "Adults": 1,
       "Children": 0,
       "Infants": 0,
-      "Notes": "guest notes test",
+      "Notes": "guest notes",
       "HouseKeeperNotes": "house keeper notes",
       "Discount": 62.4,
       "Commission": 65.89,
