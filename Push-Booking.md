@@ -26,7 +26,7 @@ _Request:_
   "Currency": "€",
   "BookingFee": 25.00,
   "BookingFeeVAT": 0.00,
-  "BookingNotes": "",
+  "HolidayNotes": "",
   "InternalNotes": "",
   "ArrivalNotes": "",
   "DepartureNotes": "",
