@@ -114,7 +114,7 @@ _Request:_
         {
           "Name": "Pets",
           "Description": "Pets",
-          "Quantity": 1,
+          "Quantity": 2,
           "Price": 10.00,
           "NetPrice": 0,
           "PayableToOwner": false
