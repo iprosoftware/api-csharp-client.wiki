@@ -87,6 +87,7 @@ _Request:_
       "SecurityDeposit": 100.00,
       "SecurityInsurance": null,
       "RenterTotal": 285.60,
+      "RenterBalance": 149.60,
       "OwnerTotal": 183.71,
       "OwnerBalance": 183.71,
       "BalanceDueDate": "2020-05-08",
