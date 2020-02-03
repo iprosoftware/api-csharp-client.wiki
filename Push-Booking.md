@@ -105,7 +105,7 @@ _Request:_
       "Extras": [
         {
           "Name": "Travel Cot",
-          "Title": "Travel Cot (including bedding)",
+          "Description": "Travel Cot (including bedding)",
           "Quantity": 1,
           "Price": 36.00,
           "NetPrice": 0,
@@ -113,7 +113,7 @@ _Request:_
         },
         {
           "Name": "Pets",
-          "Title": "Pets",
+          "Description": "Pets",
           "Quantity": 1,
           "Price": 10.00,
           "NetPrice": 0,
