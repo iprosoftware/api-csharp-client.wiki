@@ -83,6 +83,8 @@ _Request:_
       "Notes": "guest notes test",
       "HouseKeeperNotes": "house keeper notes",
       "Discount": 62.4,
+      "Commission": 65.89,
+      "CommissionVAT": 20.0000,
       "SecurityDeposit": 100.00,
       "SecurityInsurance": null,
       "RenterTotal": 285.60,
