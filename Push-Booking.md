@@ -182,6 +182,7 @@ _Request:_
 `4` - PaymentToSupplier  
 `5` - PaymentToGuest  
 `6` - TransferSecurityDeposit  
+`7` - BreakagesInsurance  
 
 * `"PayTo"` `required`  
 `0` - Client  
