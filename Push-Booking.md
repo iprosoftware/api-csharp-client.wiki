@@ -8,11 +8,13 @@ _Request:_
 
 * Payload
 
-1. Specify `"BookingId"` in request payload to update existing booking
-2. Remove `"BookingId"` field or specify `null` value for creating new booking
+1. Specify `"BookingId"` in request payload to update existing booking.
+2. Remove `"BookingId"` field or specify `null` value for creating new booking.
 4. Use `"RepContactId"` for linking to a existing user. Specify the user email on `"RepContact"` for linking via user's email. `"RepContactId"` is prior when both `"RepContactId"` and `"RepContact"` have value.
 3. Use `"ContactId"` for linking to a existing customer. Specify the customer details on `"Contact"` for creating new. `"ContactId"` is prior when both `"ContactId"` and `"Contact"` have value.
 4. Remove `"SecurityDeposit"` field or specify `null` value for default to the value from relevant property.
+5. Remove `"RenterExtras"` field or specify `null` value for calculating it from extra details.
+6. Remove `"OwnerExtras"` field or specify `null` value for calculating it from extra details.
 
 ```json
 {
@@ -89,10 +91,11 @@ _Request:_
       "SecurityDeposit": 100.00,
       "SecurityInsurance": null,
       "RenterAmount": 285.60,
+      "RenterExtras": null,
       "RenterTotal": 285.60,
       "RenterBalance": 149.60,
       "OwnerAmount": 183.71,
-      "OwnerExtras": 0,
+      "OwnerExtras": null,
       "OwnerTotal": 183.71,
       "OwnerBalance": 183.71,
       "BalanceDueDate": "2020-05-08",
