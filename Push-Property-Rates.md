@@ -1,6 +1,6 @@
 **Request Url: /apis/property/{propertyId}/rates**
 
-JSON
+
 [{"StartDate": "2019-11-24",
 "EndDate": "2020-02-20",
 "WeeklyRate": 800,
