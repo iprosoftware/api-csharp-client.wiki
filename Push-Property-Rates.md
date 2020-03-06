@@ -1,6 +1,14 @@
-**Request Url: /apis/property/{propertyId}/rates**
+_Request:_
 
+* Url `/apis/{propertyID}/rates`
 
+* Method `POST`
+
+* Content-Type `application/json`
+
+* Payload
+
+```json
 [{"StartDate": "2019-11-24",
 "EndDate": "2020-02-20",
 "WeeklyRate": 800,
@@ -24,4 +32,4 @@
 "Departure": "Friday"
 }}]
 
-
+```
