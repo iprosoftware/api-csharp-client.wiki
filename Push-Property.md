@@ -424,7 +424,7 @@ _Request:_
       "Title": "Good",
       "Description": "Experience is very good",
       "Reviewer": "Steve",
-      "Rating": 0.5,
+      "Rating": 0.5
     }
   ]
 }
