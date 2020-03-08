@@ -14,6 +14,7 @@ _Request:_
 4. Image `"Source"` supports - `url of image with public accessable` and also `base64 encoded string image content`.
 5. Use `"OwnerCompanyId"` for linking to a existing owner. Specify the owner details on `"OwnerCompany"` for creating new. `"OwnerCompanyId"` is prior when both `"OwnerCompanyId"` and `"OwnerCompany"` have value.
 6. Use `"AssignedContacts"`: [{ "ContactId": 3423 }, { "ContactId": 6216 }] for linking to existing contacts and specify contact details for creating new.
+7. Reviews Rating between 0 and 5.
 
 ```json
 {
@@ -422,7 +423,8 @@ _Request:_
     {
       "Title": "Good",
       "Description": "Experience is very good",
-      "Reviewer": "Steve"
+      "Reviewer": "Steve",
+      "Rating": 0.5,
     }
   ]
 }
