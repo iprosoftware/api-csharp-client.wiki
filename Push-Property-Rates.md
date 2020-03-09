@@ -1,6 +1,6 @@
 _Request:_
 
-* Url `/apis/{propertyID}/rates`
+* Url `/apis/property/{propertyID}/rates`
 
 * Method `POST`
 
