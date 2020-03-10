@@ -298,18 +298,6 @@ _Request:_
       "Type": 0
     },
     {
-      "Sleeps": null,
-      "RoomNumbers": [],
-      "Id": 12821,
-      "NodeName": "",
-      "Name": "",
-      "Description": "",
-      "Amenities": [
-        "DOUBLE BED"
-      ],
-      "Type": 0
-    },
-    {
       "RoomType": "LIVING ROOM",
       "Id": 10488,
       "NodeName": "Explore",
