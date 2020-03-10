@@ -416,7 +416,7 @@ _Request:_
       "BySms": false,
       "AddedToBlacklist": false,
       "OnEmailList": false,
-      "IsArchived": false,
+      "IsArchived": false
     }
   ],
   "Reviews": [
