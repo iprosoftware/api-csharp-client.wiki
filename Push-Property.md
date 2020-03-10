@@ -427,6 +427,8 @@ _Response:_
 ```json
 {
   "PropertyId": 8849,
+  "PropertyName": "Casa Jade",
+  "PropertyReference": "1",
   "Success": true,
   "Logs": [
     "..."
