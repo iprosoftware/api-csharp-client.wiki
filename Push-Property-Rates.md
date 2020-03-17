@@ -8,6 +8,15 @@ _Request:_
 
 * Payload
 
+Please note if you know the ID for the custom changeover day rule, use 'ID' or if you have set specific changeover days you can enter the allowed days for check in or check out i.e. 
+
+This rule will allow arrivals and departures on a Friday or Saturday
+
+"Arrival": "Friday, Saturday",
+"Departure": "Friday, Saturday"
+
+Any = Flexible arrivals any day of the week
+
 ```json
 [{"StartDate": "2019-11-24",
 "EndDate": "2020-02-20",
