@@ -22,6 +22,9 @@ _Response:_
         "StartDate": "2015-11-24",
         "EndDate": "2016-02-20",
         "WeeklyRate": null,
+        "BookingFee": £40,
+        "InclusiveExtras": £100,
+        "DisplayPrice": £1,640,
         "NightlyRate": null,
         "WeekendRate": null,
         "DiscountWeeklyRate": null,
@@ -52,25 +55,37 @@ _Response:_
                 "RateGroupTypeId": 1,
                 "Guests": 2,
                 "LengthOfStay": 1,
-                "Amount": 69.29
+                "Amount": 69.29,
+                "BookingFee": 40,
+                "InclusiveExtras": 50,
+                "DisplayPrice": 490
             },
             {
                 "RateGroupTypeId": 1,
                 "Guests": 2,
                 "LengthOfStay": 3,
-                "Amount": 20
+                "Amount": 20,
+                "BookingFee": 40,
+                "InclusiveExtras": 50,
+                "DisplayPrice": 490
             },
             {
                 "RateGroupTypeId": 1,
                 "Guests": 4,
                 "LengthOfStay": 1,
-                "Amount": 80
+                "Amount": 80,
+                "BookingFee": 40,
+                "InclusiveExtras": 50,
+                "DisplayPrice": 490,
             },
             {
                 "RateGroupTypeId": 1,
                 "Guests": 4,
                 "LengthOfStay": 3,
-                "Amount": 40
+                "Amount": 40,
+                "BookingFee": 40,
+                "InclusiveExtras": 50,
+                "DisplayPrice": 490
             },
             {
                 "RateGroupTypeId": 1,
@@ -82,7 +97,10 @@ _Response:_
                 "RateGroupTypeId": 1,
                 "Guests": 7,
                 "LengthOfStay": 3,
-                "Amount": 80
+                "Amount": 80,
+                "BookingFee": 40,
+                "InclusiveExtras": 50,
+                "DisplayPrice": 490
             }
         ],
         "PricingGroupsRates": [
@@ -95,19 +113,31 @@ _Response:_
            "LengthOfStay": [
             {
                  "LengthOfStay": 3,
-                 "Amount": 200
+                 "Amount": 200,
+                 "BookingFee": 40,
+                 "InclusiveExtras": 50,
+                 "DisplayPrice": 290
             },
             {
                  "LengthOfStay": 4,
-                 "Amount": 228
+                 "Amount": 228,
+                 "BookingFee": 40,
+                 "InclusiveExtras": 50,
+                 "DisplayPrice": 290
             },
             {
                  "LengthOfStay": 5,
-                 "Amount": 243
+                 "Amount": 243,
+                 "BookingFee": 40,
+                 "InclusiveExtras": 50,
+                 "DisplayPrice": 290
             },
             {
                  "LengthOfStay": 6,
-                 "Amount": 257
+                 "Amount": 257,
+                 "BookingFee": 40,
+                 "InclusiveExtras": 50,
+                 "DisplayPrice": 290
             }
            ],
            "ChangeoverDays": {
