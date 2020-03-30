@@ -19,6 +19,7 @@ _Request:_
 ```json
 {
   "Id": 8849,
+  "ExternalId": "80A46EF9",
   "OwnerCompanyId": null,
   "OwnerCompany": {
     "ExternalId": "abc123a",
@@ -427,6 +428,7 @@ _Response:_
 ```json
 {
   "PropertyId": 8849,
+  "ExternalId": "80A46EF9",
   "PropertyName": "Casa Jade",
   "PropertyReference": "1",
   "Success": true,
