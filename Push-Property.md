@@ -19,10 +19,10 @@ _Request:_
 ```json
 {
   "Id": 8849,
-  "ExternalId": "80A46EF9",
+  "ExternalId": "4A030B2BDDE0",
   "OwnerCompanyId": null,
   "OwnerCompany": {
-    "ExternalId": "abc123a",
+    "ExternalId": "B65CCE2B239D",
     "Title": "Mr",
     "FirstName": "Fred",
     "LastName": "Chin",
@@ -379,7 +379,7 @@ _Request:_
     {
       "ContactId": null,
       "ContactType": "KeyHolder",
-      "ExternalId": "abc123b",
+      "ExternalId": "007F0D60477E",
       "Title": "Mr",
       "FirstName": "Steve",
       "LastName": "Long",
@@ -428,7 +428,7 @@ _Response:_
 ```json
 {
   "PropertyId": 8849,
-  "ExternalId": "80A46EF9",
+  "ExternalId": "4A030B2BDDE0",
   "PropertyName": "Casa Jade",
   "PropertyReference": "1",
   "Success": true,
