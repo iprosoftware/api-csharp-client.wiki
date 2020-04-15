@@ -25,6 +25,7 @@ _Response:_
   "HideRates": false,
   "MinRate": 1395,
   "MaxRate": 1895,
+  "RatesIncludeVat": true,
   "Commission": 200,
   "BreakagesDeposit": 200,
   "RentalNotesTitle": "Booking Notes",
