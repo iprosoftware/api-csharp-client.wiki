@@ -1,17 +1,46 @@
-**Request Url: /apis/reviews**
+_Request:_
 
-_Request Body:_
+* Url `/apis/reviews`
 
-```
-ReviewTitle=test review title&rating=4&ReviewDescription=This is a test review content&ReviewerName=John&PropertyId=8849&IsApproved=False
+* Method `POST`
 
+* Content-Type `application/json`
+
+* Payload
+```json
+{
+  "PropertyId": 8849,
+  "Rating": 5,
+  "ReviewTitle": "test review title",
+  "ReviewDescription": "This is a test review content",
+  "ReviewerName": "John Wang",
+  "ManagementComments": null,
+  "IsApproved": false
+}
 ```
 
 _Response:_
 
+* Content-Type `application/json`
+
+* Payload
+
 ```json
 {
   "Success": true,
-  "ReviewId": 11065
+  "ReviewId": 43139,
+}
+```
+
+_Error Response:_
+
+* Content-Type `application/json`
+
+* Payload
+
+```json
+{
+  "Success": false,
+  "Message": "..."
 }
 ```
