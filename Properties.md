@@ -139,6 +139,7 @@ _Response:_
     "HideOnWebsite": false,
     "MinRate": "€1395.00",
     "MaxRate": "€1895",
+    "RatesIncludeVat": true,
     "MinMaxPriceRange": "€4655",
     "Price": 4655.00,
     "Owner": {
