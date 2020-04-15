@@ -21,6 +21,7 @@ _Response:_
   "Intro": "5 bedroom 3 bathroom luxury Villa, with fully heated swimming pool in Adeje Tenerife. This Villa has everything you would need in a Luxurious Setting. The 2 King-Size Master bedrooms are spacious with there own private balconies and have views of the mountains, pool and surrounding areas.",
   "MainDescription": "\n<p>Casa Jade is a Stunning Modern built Villa, set over 2 storeys\nand&nbsp; is situated within a Quiet Residential area that\noverlooks the fabulous Del Duque Coastline. This Villa still\nretains a more traditional theme, with Quality Furnishings and\nFurniture throughout.&nbsp; There are typical ceramic terraces,\nfront and rear for sun-bathing and the Pool is completely\nsurrounded by synthetic grass for comfort and safety.<br />\n<br />\n This Villa is fully equipped with everything you would need for\nyour stay in a Spacious and Relaxing atmosphere.&nbsp; All bedrooms\nare large, two with en-suite and two with balcony terraces enjoying\nviews of the pool and coast. Great for families and couples who\nneed to be near all the amenities and the beach.<br />\n<br />\n The Heated Swimming Pool (October onwards) is a generous size, 8\nmetres x 5 metres with ample sunbeds and seating for Al Fresco\ndining.<br />\n<br />\n The 'Gran Sur Shopping Complex' is nearby with Bars, Restaurants,\nShops, Supermarket and Taxi Rank and Local Shop is only a 3 minute\nwalk.</p>\n\n<p>&nbsp;</p>\n",
   "Currency": "€",
+  "CurrencyISO": "EUR",
   "HideRates": false,
   "MinRate": 1395,
   "MaxRate": 1895,
