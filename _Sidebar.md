@@ -25,6 +25,7 @@
   * [Property Distances](/ipro-software/api-csharp-client/wiki/Property-Distances)
   * [Property All](/ipro-software/api-csharp-client/wiki/Property-All)
   * [Property Search](/ipro-software/api-csharp-client/wiki/Property-Search)
+  * [Property Search Lite](/ipro-software/api-csharp-client/wiki/Property-Search-Lite)
   * [Property Enquiries](/ipro-software/api-csharp-client/wiki/Property-Enquiries)
   * [Property Welcome Pack](/ipro-software/api-csharp-client/wiki/Property-Welcome-Pack)
   * [Push Property](/iprosoftware/api-csharp-client/wiki/Push-Property)
