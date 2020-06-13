@@ -416,7 +416,7 @@ _Request:_
       "Reviewer": "Steve",
       "Rating": 0.5,
       "ManagementComments": "Thank you!",
-      "IsPublished": true,
+      "Published": true,
       "PublishedDate": "2020-06-13 11:02:05"
     }
   ]
