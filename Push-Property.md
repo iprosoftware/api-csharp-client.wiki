@@ -415,6 +415,8 @@ _Request:_
       "Description": "Experience is very good",
       "Reviewer": "Steve",
       "Rating": 0.5,
+      "ManagementComments": "Thank you!",
+      "IsPublished": true,
       "PublishedDate": "2020-06-13 11:02:05"
     }
   ]
