@@ -14,6 +14,8 @@
 
 * `OB` -- Booked by owner
 
+* `SBC` -- Available as start date for a short break  booking (less than 7 nights)
+
 
 
 _Response:_
