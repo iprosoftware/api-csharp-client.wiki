@@ -13,6 +13,7 @@ _Response:_
   "Id": 4373,
   "Adults": 2,
   "Children": 1,
+  "Infants", "1",
   "Pets": "1",
   "Budget": null,
   "Comments": "Test from iPro",
