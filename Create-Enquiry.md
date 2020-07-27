@@ -13,8 +13,10 @@ _Response:_
   "Id": 4373,
   "Adults": 2,
   "Children": 1,
+  "Pets": "1",
   "Budget": null,
   "Comments": "Test from iPro",
+  "Notes": "Added from website IP 123.6.6.6.1 07/07/2020 14:53",
   "Days": null,
   "Email": "dayi@ipro-software.com",
   "StartDate": "2015-11-23",
@@ -27,6 +29,7 @@ _Response:_
     "8862"
   ],
   "CreateDate": "2015-10-23T09:49:17.0365971Z",
-  "Currency": "€"
+  "Currency": "€",
+  "NatureOfStay": "Birthday"
 }
 ```
