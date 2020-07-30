@@ -69,7 +69,7 @@ _Response:_
   }
 }
 ```
-#Glossary#
+# Glossary
 
 **Income** - This is calculated based on the accommodation cost only
 
