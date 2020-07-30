@@ -72,8 +72,13 @@ _Response:_
 # Glossary
 
 Income - This is calculated based on the accommodation cost only
+
 AgencyBookings - Bookings that were processed by your own Agency
+
 OwnerBookings - Bookings that were processed by the owner of the property
+
 Blockouts - Nights blocked for some other reason
+
 BookingValuesCurrentYear - This shows the value of the bookings based on check in date per month
+
 TypeOfBooking - This is based on the booking tags used within the booking, it simply counts how many bookings have the tag assigned to the booking
