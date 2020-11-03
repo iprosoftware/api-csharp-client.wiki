@@ -11,6 +11,7 @@
   * [Get Contact](/ipro-software/api-csharp-client/wiki/Get-Contact)
   * [Create Contact](/iprosoftware/api-csharp-client/wiki/Create-Update-Contact)
   * [External Contact](/ipro-software/api-csharp-client/wiki/External-Contact)
+  * [Authenticate Contact](/ipro-software/api-csharp-client/wiki/Authenticate-Contact)
 * Properties
   * [Properties](/ipro-software/api-csharp-client/wiki/Properties)
   * [Property Detail](/ipro-software/api-csharp-client/wiki/Property-Detail)
