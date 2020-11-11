@@ -132,8 +132,6 @@ Professor,
 
 * ``BookingTagIds `` : These are defined within settings > Booking Tags, they allow you to tag a booking with the relevant tag i.e. 'Website Booking', 'Website Booking in Progress'.  Please note that iPro has automated tags  based on criteria so you do not need to manage everything via the create booking API
 
-* ``GuestNotes `` : This parameter will allow you to push guest notes into "Guest Notes" field within the booking page
-
 * ``internalNotes `` : This parameter will allow you to push any notes from your custom checkout process into "Private Internal Notes" within the booking page
 
 * ``InsuranceBreakages``: None = 0, Insurance = 1, BreakagesDeposit =2
