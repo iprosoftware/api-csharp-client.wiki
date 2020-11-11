@@ -174,3 +174,10 @@ iv. Compulsory extras will be removed
 A provisional booking within iPro is a live booking that has not received a guest payment, so to process a booking as a 'Provisional' you simply pass the booking to iPro with no payment assigned.
 
 PaidAmount=0
+
+## How to process a booking in Progress
+
+If you wish to place a property on hold while the guest is processing the booking payment, we would recommend doing the following:
+
+1/ Process a provisional booking once you have the guest details, with the addition of a booking tag 'Website Booking in Progress'
+2/ You can then process your payment via your chosen payment provider and once you have received the confirmed payment you will use the 'Create Payment' API endpoint to update the booking with the payment.
