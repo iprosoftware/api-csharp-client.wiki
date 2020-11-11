@@ -6,6 +6,28 @@ _Request Body:_
 Amount=200&BookingId=4354&Charges=10&Currency=€&Comments=Test from iPro&PaymentMethod=PayPal&PaymentScheduleIds=1,2&PaymentDate=2015-08-22&Status=1&PropertyId=,BalanceDueDate==2015-09-22
 ```
 
+* ``Amount `` : (Compulsory) You must push the iPro PropertyID when creating a new booking
+
+* ``BookingID `` : (Compulsory) You must push the iPro PropertyID when creating a new booking
+
+* ``PaymentSchedules `` : (Compulsory) This should always be set to 1,2
+
+* ``Status `` : (Compulsory) 0, 1, 2
+
+0 = Cleared Payment Status
+
+1 = Not Cleared Payment Status
+
+2 = Deferred Payment Status - The money will be paid at a later date but has been accepted
+
+* ``Currency `` : (Compulsory) You must push correct currency for the booking, iPro does not allow multi currency payments for one booking
+
+* ``PaymentDate `` : (Compulsory) You must set the date in format yyyy-mm-dd
+
+* ``PaymentMethod`` : (Compulsory) You must use an exact word match with payment methods setup in iPro
+
+* ``Comments `` : (Optional) We recommend recording the source of the payment i.e Guest Portal, Checkout Page, Payment page
+
 _Response:_
 
 ```json
@@ -23,14 +45,6 @@ _Response:_
 
 2 = Deferred
 
-Payment Schedules:
+**Payment Schedules:**
 
-YOU MUST DEFINE THE PAYMENT SCHEDULE
-
-1 = Pay Booking Fee, Deposit, Balance, Extras in Order
-
-Assign specific payment schedule ID = 54828
-
-The *PaymentScheduleIds* determine to which payment schedule the payment you are sending will be applied (e.g. rental deposit, rental balance).
-
-Setting the value as "1,2" will automatically link the payment towards the rental deposit, and if that's already paid will automatically link it then to the rental balance.
+For advanced setup's it is possible to assign payments to individual payment schedules by setting the scheduleID.  However we recommend allowing iPro to allocate the money automatically by always pushing 1,2
