@@ -185,3 +185,5 @@ If you wish to place a property on hold while the guest is processing the bookin
 1/ Process a provisional booking once you have the guest details, with the addition of a booking tag 'Website Booking in Progress'
 
 2/ You can then process your payment via your chosen payment provider and once you have received the confirmed payment you will use the ['Create Payment'](https://github.com/iprosoftware/api-csharp-client/wiki/Create-Payment) API endpoint to update the booking with the payment.
+
+3/ If the payment succeeds you will remove the booking tag 'Website Booking in Progress', if the payment fails you will insert a uncleared payment send the booking Tag 'Payment Failed'
