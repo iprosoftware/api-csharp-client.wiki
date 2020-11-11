@@ -49,31 +49,48 @@ BookingTagIds=&EnquiryId=&Source=&PaidAmount=300.00&Contact.ContactId=&Contact.T
 
 * ``Contact.ContactId `` : If the guest has signed in or you are processing an 'Owner Booking' you can push the contactID and we will automatically assign the booking to that contact.
 
-* ``Contact.Title `` : If you are creating a booking with a confirmed payment, you will need to push the paidAmount with the 'Create Booking' API call.  If you wish to push a provisional booking then set this amount to 0 as follows PaidAmount=0
+If you are sending a new contact you will need to push the following parameters to iPro, if an existing contact you can push any updated fields to iPro
 
-* ``Contact.FirstName `` : If you are creating a booking with a confirmed payment, you will need to push the paidAmount with the 'Create Booking' API call.  If you wish to push a provisional booking then set this amount to 0 as follows PaidAmount=0
+* ``Contact.Title `` : (Optional) - The contact title:
 
-* ``Contact.LastName `` : If you are creating a booking with a confirmed payment, you will need to push the paidAmount with the 'Create Booking' API call.  If you wish to push a provisional booking then set this amount to 0 as follows PaidAmount=0
+Mr
+Mrs
+Mr &amp; Mrs
+Ms
+Miss
+Sir
+Dr
+Dame
+Lady
+Lord
+Master
+Reverend
+Archbishop
+Professor
 
-* ``Contact.Email `` : If you are creating a booking with a confirmed payment, you will need to push the paidAmount with the 'Create Booking' API call.  If you wish to push a provisional booking then set this amount to 0 as follows PaidAmount=0
+* ``Contact.FirstName `` : (Compulsory) The guest or owner first name
 
-* ``Contact.Email1 `` : If you are creating a booking with a confirmed payment, you will need to push the paidAmount with the 'Create Booking' API call.  If you wish to push a provisional booking then set this amount to 0 as follows PaidAmount=0
+* ``Contact.LastName `` : (Compulsory) The guest or owner last name
 
-* ``Contact.Telephone `` : If you are creating a booking with a confirmed payment, you will need to push the paidAmount with the 'Create Booking' API call.  If you wish to push a provisional booking then set this amount to 0 as follows PaidAmount=0
+* ``Contact.Email `` : (Compulsory) The guest or owner email address
 
-* ``Contact.Mobile `` : If you are creating a booking with a confirmed payment, you will need to push the paidAmount with the 'Create Booking' API call.  If you wish to push a provisional booking then set this amount to 0 as follows PaidAmount=0
+* ``Contact.Email1 `` : (Optional) The guest or owner alternative email address
 
-* ``Contact.Address1 `` : If you are creating a booking with a confirmed payment, you will need to push the paidAmount with the 'Create Booking' API call.  If you wish to push a provisional booking then set this amount to 0 as follows PaidAmount=0
+* ``Contact.Telephone `` : (Optional) The guest or owner phone number
 
-* ``Contact.Address2 `` : If you are creating a booking with a confirmed payment, you will need to push the paidAmount with the 'Create Booking' API call.  If you wish to push a provisional booking then set this amount to 0 as follows PaidAmount=0
+* ``Contact.Mobile `` : (Optional) The guest or owner mobile number
 
-* ``Contact.City `` : If you are creating a booking with a confirmed payment, you will need to push the paidAmount with the 'Create Booking' API call.  If you wish to push a provisional booking then set this amount to 0 as follows PaidAmount=0
+* ``Contact.Address1 `` : (Optional) The guest or owner address 1
 
-* ``Contact.County `` : If you are creating a booking with a confirmed payment, you will need to push the paidAmount with the 'Create Booking' API call.  If you wish to push a provisional booking then set this amount to 0 as follows PaidAmount=0
+* ``Contact.Address2 `` : (Optional) The guest or owner address 2
 
-* ``Contact.Postcode `` : If you are creating a booking with a confirmed payment, you will need to push the paidAmount with the 'Create Booking' API call.  If you wish to push a provisional booking then set this amount to 0 as follows PaidAmount=0
+* ``Contact.City `` : (Compulsory) The guest or owner city
 
-* ``Contact.Country `` : If you are creating a booking with a confirmed payment, you will need to push the paidAmount with the 'Create Booking' API call.  If you wish to push a provisional booking then set this amount to 0 as follows PaidAmount=0
+* ``Contact.County `` : (Optional) The guest or owner county
+
+* ``Contact.Postcode `` : (Compulsory) The guest or owner postcode
+
+* ``Contact.Country `` : (Optional) The guest or owner country of residence
 
 _Response:_
 
