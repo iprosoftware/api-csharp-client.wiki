@@ -130,7 +130,9 @@ Professor,
 
 * ``SendEmail``: true/false allows you to set whether to send or NOT send the emails
 
-* ``BookingTagIds `` : These are defined within settings > Booking Tags, they allow you to tag a booking with the relevant tag i.e. 'Website Booking', 'Website Booking in Progress'.  Please note that iPro has automated tags  based on criteria so you do not need to manage everything via the create booking API
+* ``BookingTagIds `` : These are defined within settings > Booking Tags, they allow you to tag a booking with the relevant tag i.e. 'Website Booking', 'Website Booking in Progress'.  Please note that iPro has automated tags  based on criteria so you do not need to manage everything via the create booking API.
+
+You can set multiple bookingTags i.e. 16, 17 (provisional booking & website booking)
 
 * ``internalNotes `` : This parameter will allow you to push any notes from your custom checkout process into "Private Internal Notes" within the booking page
 
