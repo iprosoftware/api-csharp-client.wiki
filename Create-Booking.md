@@ -53,9 +53,9 @@ It is possible to push multiple properties within 1 API Call, you will set all i
 
 ## Booking Financials & Payments
 
-* ``AccommodationCost `` : This parameter will allow you to specify the cost of the booking.  If not included the cost will be calculated based on the rates, but if it is included the price in the booking will be set to this value
+* ``Properties[0].AccommodationCost `` : This parameter will allow you to specify the cost of the booking.  If not included the cost will be calculated based on the rates, but if it is included the price in the booking will be set to this value
 
-* ``ownerAmount `` : This parameter will allow you to specify the amount that the owner receives from the booking.  If not included the owner amount  will be calculated based on the commission, but if it is included the owner amount in the booking will be set to this value
+* ``Properties[0].ownerAmount `` : This parameter will allow you to specify the amount that the owner receives from the booking.  If not included the owner amount  will be calculated based on the commission, but if it is included the owner amount in the booking will be set to this value
 
 * ``PaidAmount `` : If you are creating a booking with a confirmed payment, you will need to push the paidAmount with the 'Create Booking' API call.  If you wish to push a provisional booking then set this amount to 0 as follows PaidAmount=0
 
