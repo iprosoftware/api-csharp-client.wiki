@@ -15,23 +15,41 @@ BookingTagIds=&EnquiryId=&Source=&PaidAmount=300.00&Contact.ContactId=&Contact.T
 
 ## Property & Extras
 
-* ``Properties[0].Id `` : This parameter will allow you to specify the cost of the booking.  If not included the cost will be calculated based on the rates, but if it is included the price in the booking will be set to this value
+It is possible to push multiple properties within 1 API Call, you will set all items within Properties[0] for the first property and then for the 2nd property it will be Properties[1], the 3rd property will be Properties[2] and so on
 
-* ``Properties[0].Checkin `` : This parameter will allow you to specify the cost of the booking.  If not included the cost will be calculated based on the rates, but if it is included the price in the booking will be set to this value
+* ``Properties[0].Id `` : (Compulsory) You must push the iPro PropertyID when creating a new booking
 
-* ``Properties[0].Checkout `` : This parameter will allow you to specify the cost of the booking.  If not included the cost will be calculated based on the rates, but if it is included the price in the booking will be set to this value
+* ``Properties[0].Checkin `` : (Compulsory) You must push the checkin date when creating a new booking
 
-* ``Properties[0].Adults `` : This parameter will allow you to specify the cost of the booking.  If not included the cost will be calculated based on the rates, but if it is included the price in the booking will be set to this value
+* ``Properties[0].Checkout `` : (Compulsory) You must push the checkout date when creating a new booking
 
-* ``Properties[0].Children `` : This parameter will allow you to specify the cost of the booking.  If not included the cost will be calculated based on the rates, but if it is included the price in the booking will be set to this value
+* ``Properties[0].GuestNotes `` : (Optional) Push any comments from the guest to iPro
 
-* ``Properties[0].Infants `` : This parameter will allow you to specify the cost of the booking.  If not included the cost will be calculated based on the rates, but if it is included the price in the booking will be set to this value
+**By using the unique parameter Extras[0], Extras[1], You can push multiple extras to iPro via the API Call**
 
-* ``Properties[0].LeadGuestName `` : This parameter will allow you to specify the cost of the booking.  If not included the cost will be calculated based on the rates, but if it is included the price in the booking will be set to this value
+* ``Properties[0].Extras[0].Id `` : (Optional) If they have ordered an extra with their booking, you will need to push the uniqueID
 
-* ``Properties[0].LeadGuestAge `` : This parameter will allow you to specify the cost of the booking.  If not included the cost will be calculated based on the rates, but if it is included the price in the booking will be set to this value
+* ``Properties[0].Extras[0].Qty `` : (Optional) If they have ordered an extra with their booking, you will need to push the QTY they have ordered
 
-* ``Properties[0].LeadGuestPassport `` : This parameter will allow you to specify the cost of the booking.  If not included the cost will be calculated based on the rates, but if it is included the price in the booking will be set to this value
+* ``Properties[0].Adults `` : (Compulsory) You must push at least 1 adult when creating a new booking
+
+* ``Properties[0].Children `` : (Optional) You can push the number of children confirmed with the booking
+
+* ``Properties[0].Infants `` : (Optional) You can push the number of infants  confirmed with the booking
+
+* ``Properties[0].LeadGuestName `` : (Compulsory) You will need to push the lead guest name so save admin work for the client
+
+* ``Properties[0].LeadGuestAge `` : (Optional) If this is collected it is advised to push with the booking
+
+* ``Properties[0].LeadGuestPassport `` : (Optional) If this is collected it is advised to push with the booking
+
+**You can push multiple guest data to iPro, by using the unique parameter Guests[0], Guests[1], etc....**
+
+* ``Properties[0].Guests[0].Name `` : (Optional) If this is collected it is advised to push with the booking
+
+* ``Properties[0].Guests[0].Age `` : (Optional) If this is collected it is advised to push with the booking
+
+* ``Properties[0].Guests[0].Passport `` : (Optional) If this is collected it is advised to push with the booking
 
 ## Booking Financials & Payments
 
