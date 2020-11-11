@@ -161,8 +161,11 @@ You can easily process an owner booking via the API, you will simply need to do 
 1/ Set ownerBooking = 1 (ownerBooking=1) - This will identify the booking as an owner and will then insert the following information
 
 i. Rental Amount = 0
+
 ii. Booking Tag assigned 'Owner Booking'
+
 iii. Contact will be set as the Owner
+
 iv. Compulsory extras will be removed
 
 2/ We recommend you push the lead guest name, as this maybe different to the owner
