@@ -8,7 +8,7 @@ Amount=200&BookingId=4354&Charges=10&Currency=€&Comments=Test from iPro&Paymen
 
 * ``Amount `` : (Compulsory) You must push the amount the guest has paid
 
-* ``BookingID `` : (Compulsory) You must push the iPro PropertyID when creating a new booking
+* ``BookingID `` : (Compulsory) You must push the correct BookingID when creating a new payment
 
 * ``PaymentSchedules `` : (Compulsory) This should always be set to 1,2
 
