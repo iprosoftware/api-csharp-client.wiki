@@ -55,7 +55,7 @@ BookingTagIds=&EnquiryId=&Source=&PaidAmount=300.00&Contact.ContactId=&Contact.T
 
 * ``IsDeferredPayment`` When the booking payment is deferred payment, please indicate IsDeferredPayment=true and the related deferred payment tokens.
 
-* ``CardType`` should be any value of "VISA", "MASTERCARD", "MAESTRO", "AMEX".
+* ``PaymentMethod`` should be any value of "VISA", "MASTERCARD", "MAESTRO", "AMEX".
 
 * ``voucherCode `` : This parameter will allow you to push the voucherCode with the booking, iPro will validate the voucherCode and confirm if accepted i.e. &voucherCode=AB1234
 
