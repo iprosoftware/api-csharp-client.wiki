@@ -140,11 +140,6 @@ Professor,
 
 * ``EnquiryID `` : When a client is visits the website from an enquiry link, we will pass the enquiryID into the URL. This means you can 'Create the Booking' with reference to the original enquiry source so that we can link the 2 records together automatically.
 
-
-
-
-
-
 _Response:_
 
 ```json
@@ -156,3 +151,18 @@ _Response:_
 ```
 
 The paymentURL allows you to use the built in payment providers within your custom checkout process, you will need to provide iPro with a returnURL so that we can direct the customer back to your website on completion.
+
+## How to process an owner booking
+
+You can easily process an owner booking via the API, you will simply need to do the following:
+
+1/ Set ownerBooking = 1 (ownerBooking=1) - This will identify the booking as an owner and will then insert the following information
+
+i. Rental Amount = 0
+ii. Booking Tag assigned 'Owner Booking'
+iii. Contact will be set as the Owner
+iv. Compulsory extras will be removed
+
+2/ We recommend you push the lead guest name, as this maybe different to the owner
+
+3/ We recommend you push the source of the booking into 'internalNotes' i.e. Owner booking added via owner portal
