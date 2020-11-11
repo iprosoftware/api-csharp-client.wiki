@@ -166,3 +166,9 @@ iv. Compulsory extras will be removed
 2/ We recommend you push the lead guest name, as this maybe different to the owner
 
 3/ We recommend you push the source of the booking into 'internalNotes' i.e. Owner booking added via owner portal
+
+## How to process a provisional booking
+
+A provisional booking within iPro is a live booking that has not received a guest payment, so to process a booking as a 'Provisional' you simply pass the booking to iPro with no payment assigned.
+
+PaidAmount=0
