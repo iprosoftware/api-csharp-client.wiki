@@ -8,6 +8,10 @@ _Request:_
 
 * Payload
 
+## Booking Migration & Import
+
+This API endpoint is used to migrate booking data from one system to another, it should not be used for real time bookings from a website
+
 1. Specify `"BookingId"` in request payload to update existing booking.
 2. Remove `"BookingId"` field or specify `null` value for creating new booking.
 4. Use `"RepContactId"` for linking to a existing user. Specify the user email on `"RepContact"` for linking via user's email. `"RepContactId"` is prior when both `"RepContactId"` and `"RepContact"` have value.
