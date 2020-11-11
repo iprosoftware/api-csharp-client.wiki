@@ -1,5 +1,12 @@
 **Request Url: /apis/booking**
 
+By using different parameters within the API you can push different booking types through to iPro
+
+* Provisional Booking
+* Deposit Paid
+* Balance Paid
+* Owner Booking (Blockout, Maintenance, Own Use, Owner Family, etc..)
+
 _Request Body:_
 
 ```
@@ -29,6 +36,16 @@ BookingTagIds=&EnquiryId=&Source=&PaidAmount=300.00&Contact.ContactId=&Contact.T
 * ``AccommodationCost `` : This parameter will allow you to specify the cost of the booking.  If not included the cost will be calculated based on the rates, but if it is included the price in the booking will be set to this value
 
 * ``ownerAmount `` : This parameter will allow you to specify the amount that the owner receives from the booking.  If not included the owner amount  will be calculated based on the commission, but if it is included the owner amount in the booking will be set to this value
+
+* ``BookingTagIds `` : These are defined within settings > Booking Tags, they allow you to tag a booking with the relevant tag i.e. 'Website Booking', 'Website Booking in Progress'.  Please note that iPro has automated tags  based on criteria so you do not need to manage everything via the create booking API
+
+* ``EnquiryID `` : When a client is visits the website from an enquiry link, we will pass the enquiryID into the URL. This means you can 'Create the Booking' with reference to the original enquiry source so that we can link the 2 records together automatically.
+
+* ``PaidAmount `` : If you are creating a booking with a confirmed payment, you will need to push the paidAmount with the 'Create Booking' API call.  If you wish to push a provisional booking then set this amount to 0 as follows PaidAmount=0
+
+* ``Contact.ContactId `` : If you are creating a booking with a confirmed payment, you will need to push the paidAmount with the 'Create Booking' API call.  If you wish to push a provisional booking then set this amount to 0 as follows PaidAmount=0
+
+
 
 _Response:_
 
