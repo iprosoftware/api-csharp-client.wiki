@@ -7,7 +7,9 @@ By using different parameters within the API you can push different booking type
 * Balance Paid
 * Owner Booking (Blockout, Maintenance, Own Use, Owner Family, etc..)
 
-_Request Body:_
+_Request Query URL Params:_
+
+Please note that with this API we only support URL Query Params as this triggers an event to ensure that our payment schedules are created correctly based on the rules within the iPro System.
 
 ```
 BookingTagIds=&EnquiryId=&Source=&PaidAmount=300.00&Contact.ContactId=&Contact.Title=Mr&Contact.FirstName=Ronglin&Contact.LastName=Chen&SendEmail=true&Contact.Email=rulee@ipro-software.com&Contact.Email1=&Contact.Telephone=0592539975&Contact.Mobile=15078248863&Contact.Address1=&Contact.Address2=&Contact.City=xiamen&Contact.County=&Contact.Postcode=361000&Contact.Country=&Contact.Source=&Properties[0].Id=8849&Properties[0].Checkin=2017-11-23&Properties[0].Checkout=2017-11-30&Properties[0].LeadGuestName=Rulee Chen&Properties[0].InsuranceBreakages=1&Properties[0].CommissionType=0&Properties[0].LeadGuestAge=&Properties[0].LeadGuestPassport=&Properties[0].Adults=1&Properties[0].Children=&Properties[0].Infants=&Properties[0].Guests[0].Name=Bruce Lee&Properties[0].Guests[0].Age=&Properties[0].Guests[0].Passport=&Properties[0].Guests[1].Name=Wen Ye&Properties[0].Guests[1].Age=&Properties[0].Guests[1].Passport=&Properties[0].Extras[0].Id=8297&Properties[0].Extras[0].Qty=1&Properties[0].Extras[1].Id=9240&Properties[0].Extras[1].Qty=1&PaymentMethod=Debit%20Card&PaymentToken=d7124bc2-7276-473e-9c37-a1b154b8404e&CardPartialNumbers=1234&IsDeferredPayment=&SagepaySecurityKey=&SagepayVendorTxCode=&SagepayVPSTxId=&SagepayTxAuthNo=&CardType=VISA&InternalNotes=notes&BrandId=1
