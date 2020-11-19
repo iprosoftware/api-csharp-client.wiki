@@ -1,4 +1,4 @@
-**Request Url: /apis/propertysearch?size=15&index=1&checkIn=2015-09-21&checkout=2015-10-21&LocationID=&Adults=1&Children=&Nights=&PriceFilterType=Nightly&NightlyPriceRange=10,600&WeeklyPriceRange=&Attributes=123,456&Sort=Name&SortDirection=asc&IsBrokenRule=false**
+**Request Url: /apis/propertysearch?size=15&index=1&checkIn=2021-09-21&checkout=2021-10-21&LocationID=&Adults=1&Children=&Nights=&flexiblenights&PriceFilterType=Nightly&NightlyPriceRange=10,600&WeeklyPriceRange=&Attributes=123,456&Sort=Bedrooms&SortDirection=asc&IsBrokenRule=false
 
 * `checkin` Set the start date of the booking, this can be the earliest date they can travel
 
