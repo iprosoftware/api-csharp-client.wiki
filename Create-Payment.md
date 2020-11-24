@@ -31,6 +31,19 @@ Amount=200&BookingId=4354&Charges=10&Currency=€&Comments=Test from iPro&Paymen
 * ``AddBookingTag `` : (Optional) You can choose to add booking tag(s) based on the payment status i.e. Payment Failed, Payment Processed
 
 * ``RemoveBookingTag `` : (Optional) You can choose to remove specific tags base on the payment status
+
+* ``PaymentToken `` : (Optional)  When you use payment provider which supports token payment (such as SagePay), you can pass the payment token to us, so that the user can charge the cost from the card in our site via payment token system.
+
+* ``CardPartialNumbers `` : (Optional)  You should provide the last 4 digits of the credit card number when you pass the payment token.
+
+* ``SagepaySecurityKey `` : (Optional)  Required to link payment to a live SagePay transaction
+
+* ``SagepayVendorTxCode `` : (Optional)  Required to link payment to a live SagePay transaction
+
+* ``SagepayVPSTxId `` : (Optional)  Required to link payment to a live SagePay transaction
+
+* ``SagepayTxAuthNo `` : (Optional)  Required to link payment to a live SagePay transaction
+
 _Response:_
 
 ```json
