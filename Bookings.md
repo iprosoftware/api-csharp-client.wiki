@@ -4,8 +4,6 @@
 * `SortDirection` can be asc,desc.
 
 * `BookingStatus` 
-+ 1 Blockout
-+ 2 Provisional
 + 3 Booking
 + 4 Cancelled
 
