@@ -75,7 +75,7 @@ It is possible to push multiple properties within 1 API Call, you will set all i
 
 * ``IsDeferredPayment`` When the booking payment is deferred payment, please indicate IsDeferredPayment=true and the related deferred payment tokens.
 
-* ``PaymentMethod`` should be any value of "VISA", "MASTERCARD", "MAESTRO", "AMEX".
+* ``PaymentMethod`` Depending on how payment methods are set within iPro, the default would be "Debit / Credit Card"
 
 * ``voucherCode `` : This parameter will allow you to push the voucherCode with the booking, iPro will validate the voucherCode and confirm if accepted i.e. &voucherCode=AB1234
 
