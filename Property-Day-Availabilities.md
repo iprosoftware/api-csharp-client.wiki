@@ -1,6 +1,7 @@
-**Request Url: /apis/property/{propertyId}/dayavailability**
+**Request Url: /apis/property/{propertyId}/dayavailability?months={numberOfMonths}**
 
 * `propertyId` is the property id, it is integer.
+* `numberOfMonths` is the number of months of data to be returned (default is 24).
 
 * `A` -- Available
 
