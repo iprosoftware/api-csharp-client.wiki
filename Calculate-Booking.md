@@ -45,7 +45,12 @@ _Response:_
 			"Price": 15,
 			"NetPrice": 0,
 			"Amount": "€25",
-			"Total": 25
+			"Total": 25,
+			"CompulsoryCharge": false,
+			"PayableOnOrder": false,
+			"InListPrice": false,
+			"Visible": false,
+			"Taxable": false
 		}, {
 			"Id": 9240,
 			"Name": "Air Conditioning",
@@ -55,7 +60,12 @@ _Response:_
 			"Price": 75.00,
 			"NetPrice": 0,
 			"Amount": "€110",
-			"Total": 110
+			"Total": 110,
+			"CompulsoryCharge": false,
+			"PayableOnOrder": false,
+			"InListPrice": false,
+			"Visible": false,
+			"Taxable": false
 		}, {
 			"Id": 9241,
 			"Name": "Pool Heating (Summer)",
@@ -65,7 +75,12 @@ _Response:_
 			"Price": 75.00,
 			"NetPrice": 0,
 			"Amount": "",
-			"Total": 0
+			"Total": 0,
+			"CompulsoryCharge": false,
+			"PayableOnOrder": false,
+			"InListPrice": false,
+			"Visible": false,
+			"Taxable": false
 		}, {
 			"Id": 8298,
 			"Name": "Highchair Hire",
@@ -75,7 +90,12 @@ _Response:_
 			"Price": 10,
 			"NetPrice": 0,
 			"Amount": "",
-			"Total": 0
+			"Total": 0,
+			"CompulsoryCharge": false,
+			"PayableOnOrder": false,
+			"InListPrice": false,
+			"Visible": false,
+			"Taxable": false
 		}, {
 			"Id": 8299,
 			"Name": "Stair Gate Hire",
@@ -85,7 +105,12 @@ _Response:_
 			"Price": 15,
 			"NetPrice": 0,
 			"Amount": "",
-			"Total": 0
+			"Total": 0,
+			"CompulsoryCharge": false,
+			"PayableOnOrder": false,
+			"InListPrice": false,
+			"Visible": false,
+			"Taxable": false
 		}, {
 			"Id": 10212,
 			"Name": "Ski Guide",
@@ -95,7 +120,12 @@ _Response:_
 			"Price": 25,
 			"NetPrice": 0,
 			"Amount": "",
-			"Total": 0
+			"Total": 0,
+			"CompulsoryCharge": false,
+			"PayableOnOrder": false,
+			"InListPrice": false,
+			"Visible": false,
+			"Taxable": false
 		}, {
 			"Id": 10274,
 			"Name": "Linen",
@@ -105,7 +135,12 @@ _Response:_
 			"Price": 25,
 			"NetPrice": 0,
 			"Amount": "",
-			"Total": 0
+			"Total": 0,
+			"CompulsoryCharge": false,
+			"PayableOnOrder": false,
+			"InListPrice": false,
+			"Visible": false,
+			"Taxable": false
 		}, {
 			"Id": 10628,
 			"Name": "Sofa Bed",
@@ -115,7 +150,12 @@ _Response:_
 			"Price": 62,
 			"NetPrice": 0,
 			"Amount": "",
-			"Total": 0
+			"Total": 0,
+			"CompulsoryCharge": false,
+			"PayableOnOrder": false,
+			"InListPrice": false,
+			"Visible": false,
+			"Taxable": false
 		}, {
 			"Id": 10682,
 			"Name": "One-off clean",
@@ -125,7 +165,12 @@ _Response:_
 			"Price": 50,
 			"NetPrice": 0,
 			"Amount": "",
-			"Total": 0
+			"Total": 0,
+			"CompulsoryCharge": false,
+			"PayableOnOrder": false,
+			"InListPrice": false,
+			"Visible": false,
+			"Taxable": false
 		}, {
 			"Id": 10686,
 			"Name": "Fishguard to Rosslare",
@@ -135,7 +180,12 @@ _Response:_
 			"Price": 150,
 			"NetPrice": 0,
 			"Amount": "",
-			"Total": 0
+			"Total": 0,
+			"CompulsoryCharge": false,
+			"PayableOnOrder": false,
+			"InListPrice": false,
+			"Visible": false,
+			"Taxable": false
 		}, {
 			"Id": 10687,
 			"Name": "Liverpool to Belfast",
@@ -145,7 +195,12 @@ _Response:_
 			"Price": 100,
 			"NetPrice": 0,
 			"Amount": "",
-			"Total": 0
+			"Total": 0,
+			"CompulsoryCharge": false,
+			"PayableOnOrder": false,
+			"InListPrice": false,
+			"Visible": false,
+			"Taxable": false
 		}, {
 			"Id": 10696,
 			"Name": "Golf",
@@ -155,7 +210,12 @@ _Response:_
 			"Price": 100,
 			"NetPrice": 0,
 			"Amount": "",
-			"Total": 0
+			"Total": 0,
+			"CompulsoryCharge": false,
+			"PayableOnOrder": false,
+			"InListPrice": false,
+			"Visible": false,
+			"Taxable": false
 		}]
 	}]
 }
