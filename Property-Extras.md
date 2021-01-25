@@ -45,7 +45,7 @@ _Response:_
         "ValidFromMonth": null,
         "ValidToMonth": null,
         "ShortBreaksOnly": false,
-        "MinimumPrice": null
+        "MinimumPrice": null,
         "FixedWeeklyPrices": false,
         "PayableToOwner": true,
         "Percentage": false,
@@ -70,7 +70,7 @@ _Response:_
         "ValidFromMonth": null,
         "ValidToMonth": null,
         "ShortBreaksOnly": false,
-        "MinimumPrice": null
+        "MinimumPrice": null,
         "FixedWeeklyPrices": false,
         "PayableToOwner": true,
         "Percentage": false,
@@ -95,7 +95,7 @@ _Response:_
         "ValidFromMonth": null,
         "ValidToMonth": null,
         "ShortBreaksOnly": false,
-        "MinimumPrice": null
+        "MinimumPrice": null,
         "FixedWeeklyPrices": false,
         "PayableToOwner": true,
         "Percentage": false,
@@ -120,7 +120,7 @@ _Response:_
         "ValidFromMonth": null,
         "ValidToMonth": null,
         "ShortBreaksOnly": false,
-        "MinimumPrice": null
+        "MinimumPrice": null,
         "FixedWeeklyPrices": false,
         "PayableToOwner": true,
         "Percentage": false,
@@ -145,7 +145,7 @@ _Response:_
         "ValidFromMonth": null,
         "ValidToMonth": null,
         "ShortBreaksOnly": false,
-        "MinimumPrice": null
+        "MinimumPrice": null,
         "FixedWeeklyPrices": false,
         "PayableToOwner": true,
         "Percentage": false,
@@ -170,7 +170,7 @@ _Response:_
         "ValidFromMonth": null,
         "ValidToMonth": null,
         "ShortBreaksOnly": false,
-        "MinimumPrice": null
+        "MinimumPrice": null,
         "FixedWeeklyPrices": false,
         "PayableToOwner": true,
         "Percentage": false,
@@ -195,7 +195,7 @@ _Response:_
         "ValidFromMonth": null,
         "ValidToMonth": null,
         "ShortBreaksOnly": false,
-        "MinimumPrice": null
+        "MinimumPrice": null,
         "FixedWeeklyPrices": false,
         "PayableToOwner": true,
         "Percentage": false,
@@ -220,7 +220,7 @@ _Response:_
         "ValidFromMonth": null,
         "ValidToMonth": null,
         "ShortBreaksOnly": false,
-        "MinimumPrice": null
+        "MinimumPrice": null,
         "FixedWeeklyPrices": false,
         "PayableToOwner": true,
         "Percentage": false,
@@ -245,7 +245,7 @@ _Response:_
         "ValidFromMonth": null,
         "ValidToMonth": null,
         "ShortBreaksOnly": false,
-        "MinimumPrice": null
+        "MinimumPrice": null,
         "FixedWeeklyPrices": false,
         "PayableToOwner": true,
         "Percentage": false,
@@ -270,7 +270,7 @@ _Response:_
         "ValidFromMonth": null,
         "ValidToMonth": null,
         "ShortBreaksOnly": false,
-        "MinimumPrice": null
+        "MinimumPrice": null,
         "FixedWeeklyPrices": false,
         "PayableToOwner": true,
         "Percentage": false,
@@ -295,7 +295,7 @@ _Response:_
         "ValidFromMonth": null,
         "ValidToMonth": null,
         "ShortBreaksOnly": false,
-        "MinimumPrice": null
+        "MinimumPrice": null,
         "FixedWeeklyPrices": false,
         "PayableToOwner": true,
         "Percentage": false,
@@ -320,7 +320,7 @@ _Response:_
         "ValidFromMonth": null,
         "ValidToMonth": null,
         "ShortBreaksOnly": false,
-        "MinimumPrice": null
+        "MinimumPrice": null,
         "FixedWeeklyPrices": false,
         "PayableToOwner": true,
         "Percentage": false,
@@ -345,7 +345,7 @@ _Response:_
         "ValidFromMonth": null,
         "ValidToMonth": null,
         "ShortBreaksOnly": false,
-        "MinimumPrice": null
+        "MinimumPrice": null,
         "FixedWeeklyPrices": false,
         "PayableToOwner": true,
         "Percentage": false,
