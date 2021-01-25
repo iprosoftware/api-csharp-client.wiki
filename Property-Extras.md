@@ -20,7 +20,16 @@ _Response:_
         "ValidFromMonth": 3,
         "ValidToMonth": 5,
         "ShortBreaksOnly": false,
-        "MinimumPrice": 11
+        "MinimumPrice": 11,
+        "FixedWeeklyPrices": false,
+        "PayableToOwner": true,
+        "Percentage": false,
+        "CustomPricing": [],
+        "ValidDates": [],
+        "PayableOnOrder": false,
+        "InListPrice": false,
+        "Visible": true,
+        "Taxable": false
     },
     {
         "Id": 9240,
@@ -37,6 +46,15 @@ _Response:_
         "ValidToMonth": null,
         "ShortBreaksOnly": false,
         "MinimumPrice": null
+        "FixedWeeklyPrices": false,
+        "PayableToOwner": true,
+        "Percentage": false,
+        "CustomPricing": [],
+        "ValidDates": [],
+        "PayableOnOrder": false,
+        "InListPrice": false,
+        "Visible": true,
+        "Taxable": false
     },
     {
         "Id": 8297,
@@ -53,6 +71,15 @@ _Response:_
         "ValidToMonth": null,
         "ShortBreaksOnly": false,
         "MinimumPrice": null
+        "FixedWeeklyPrices": false,
+        "PayableToOwner": true,
+        "Percentage": false,
+        "CustomPricing": [],
+        "ValidDates": [],
+        "PayableOnOrder": false,
+        "InListPrice": false,
+        "Visible": true,
+        "Taxable": false
     },
     {
         "Id": 8298,
@@ -69,6 +96,15 @@ _Response:_
         "ValidToMonth": null,
         "ShortBreaksOnly": false,
         "MinimumPrice": null
+        "FixedWeeklyPrices": false,
+        "PayableToOwner": true,
+        "Percentage": false,
+        "CustomPricing": [],
+        "ValidDates": [],
+        "PayableOnOrder": false,
+        "InListPrice": false,
+        "Visible": true,
+        "Taxable": false
     },
     {
         "Id": 8299,
@@ -85,6 +121,15 @@ _Response:_
         "ValidToMonth": null,
         "ShortBreaksOnly": false,
         "MinimumPrice": null
+        "FixedWeeklyPrices": false,
+        "PayableToOwner": true,
+        "Percentage": false,
+        "CustomPricing": [],
+        "ValidDates": [],
+        "PayableOnOrder": false,
+        "InListPrice": false,
+        "Visible": true,
+        "Taxable": false
     },
     {
         "Id": 10212,
@@ -101,6 +146,15 @@ _Response:_
         "ValidToMonth": null,
         "ShortBreaksOnly": false,
         "MinimumPrice": null
+        "FixedWeeklyPrices": false,
+        "PayableToOwner": true,
+        "Percentage": false,
+        "CustomPricing": [],
+        "ValidDates": [],
+        "PayableOnOrder": false,
+        "InListPrice": false,
+        "Visible": true,
+        "Taxable": false
     },
     {
         "Id": 10274,
@@ -117,6 +171,15 @@ _Response:_
         "ValidToMonth": null,
         "ShortBreaksOnly": false,
         "MinimumPrice": null
+        "FixedWeeklyPrices": false,
+        "PayableToOwner": true,
+        "Percentage": false,
+        "CustomPricing": [],
+        "ValidDates": [],
+        "PayableOnOrder": false,
+        "InListPrice": false,
+        "Visible": true,
+        "Taxable": false
     },
     {
         "Id": 10628,
@@ -133,6 +196,15 @@ _Response:_
         "ValidToMonth": null,
         "ShortBreaksOnly": false,
         "MinimumPrice": null
+        "FixedWeeklyPrices": false,
+        "PayableToOwner": true,
+        "Percentage": false,
+        "CustomPricing": [],
+        "ValidDates": [],
+        "PayableOnOrder": false,
+        "InListPrice": false,
+        "Visible": true,
+        "Taxable": false
     },
     {
         "Id": 10682,
@@ -149,6 +221,15 @@ _Response:_
         "ValidToMonth": null,
         "ShortBreaksOnly": false,
         "MinimumPrice": null
+        "FixedWeeklyPrices": false,
+        "PayableToOwner": true,
+        "Percentage": false,
+        "CustomPricing": [],
+        "ValidDates": [],
+        "PayableOnOrder": false,
+        "InListPrice": false,
+        "Visible": true,
+        "Taxable": false
     },
     {
         "Id": 10686,
@@ -165,6 +246,15 @@ _Response:_
         "ValidToMonth": null,
         "ShortBreaksOnly": false,
         "MinimumPrice": null
+        "FixedWeeklyPrices": false,
+        "PayableToOwner": true,
+        "Percentage": false,
+        "CustomPricing": [],
+        "ValidDates": [],
+        "PayableOnOrder": false,
+        "InListPrice": false,
+        "Visible": true,
+        "Taxable": false
     },
     {
         "Id": 10687,
@@ -181,6 +271,15 @@ _Response:_
         "ValidToMonth": null,
         "ShortBreaksOnly": false,
         "MinimumPrice": null
+        "FixedWeeklyPrices": false,
+        "PayableToOwner": true,
+        "Percentage": false,
+        "CustomPricing": [],
+        "ValidDates": [],
+        "PayableOnOrder": false,
+        "InListPrice": false,
+        "Visible": true,
+        "Taxable": false
     },
     {
         "Id": 10696,
@@ -197,6 +296,15 @@ _Response:_
         "ValidToMonth": null,
         "ShortBreaksOnly": false,
         "MinimumPrice": null
+        "FixedWeeklyPrices": false,
+        "PayableToOwner": true,
+        "Percentage": false,
+        "CustomPricing": [],
+        "ValidDates": [],
+        "PayableOnOrder": false,
+        "InListPrice": false,
+        "Visible": true,
+        "Taxable": false
     },
     {
         "Id": 10648,
@@ -213,6 +321,15 @@ _Response:_
         "ValidToMonth": null,
         "ShortBreaksOnly": false,
         "MinimumPrice": null
+        "FixedWeeklyPrices": false,
+        "PayableToOwner": true,
+        "Percentage": false,
+        "CustomPricing": [],
+        "ValidDates": [],
+        "PayableOnOrder": false,
+        "InListPrice": false,
+        "Visible": true,
+        "Taxable": false
     },
     {
         "Id": 10652,
@@ -229,6 +346,15 @@ _Response:_
         "ValidToMonth": null,
         "ShortBreaksOnly": false,
         "MinimumPrice": null
+        "FixedWeeklyPrices": false,
+        "PayableToOwner": true,
+        "Percentage": false,
+        "CustomPricing": [],
+        "ValidDates": [],
+        "PayableOnOrder": false,
+        "InListPrice": false,
+        "Visible": true,
+        "Taxable": false
     }
 ]
 ```
