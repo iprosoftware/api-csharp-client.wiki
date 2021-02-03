@@ -2,6 +2,7 @@
 
 * `propertyId` is the property id, it is integer.
 * `numberOfMonths` is the number of months of data to be returned (default is 24).
+* This api will start from yesterday, so it will not show historical information
 
 * `A` -- Available
 
