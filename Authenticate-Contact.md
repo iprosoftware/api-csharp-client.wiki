@@ -9,6 +9,10 @@
 1. Specify "Email" in request payload to provide email address
 2. Specify "Password" in request payload to provide password
 
+## How to implement
+
+This API endpoint is used to validate a guest using your own checkout pages, the guest can provide their email and password and the API will validate that they have an account and the details match.  You can then process the booking against an existing contactID to keep everything in sync.
+
 _Success response:_
 ```json
 {
