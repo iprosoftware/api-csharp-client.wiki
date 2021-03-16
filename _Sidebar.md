@@ -19,6 +19,7 @@
   * [Property Extras](/ipro-software/api-csharp-client/wiki/Property-Extras)
   * [Property Reference Lookup](/ipro-software/api-csharp-client/wiki/Property-Reference-Lookup)
   * [Property Rates](/ipro-software/api-csharp-client/wiki/Property-Rates)
+  * [Push Property Rates](/ipro-software/api-csharp-client/wiki/Push-Property-Rates)
   * [Property Custom Rates](/ipro-software/api-csharp-client/wiki/Property-Custom-Rates)
   * [Property Availabilities](/ipro-software/api-csharp-client/wiki/Property-Availabilities)
   * [Property Day Availabilities](/ipro-software/api-csharp-client/wiki/Property-Day-Availabilities)
