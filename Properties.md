@@ -115,6 +115,26 @@ _Response:_
         "DistanceType": "BEACH"
       }
     ],
+    "AssignedContacts": [
+            {
+                "CompanyId": 6,
+                "ContactId": 3,
+                "CompanyName": "",
+                "Email": "Gardner@example.com",
+                "Phone": "",
+                "Mobile": "",
+                "Type": "Gardner"
+            },
+            {
+                "CompanyId": 5,
+                "ContactId": 2,
+                "CompanyName": "",
+                "Email": "Housekeeper@example.com",
+                "Phone": "",
+                "Mobile": "",
+                "Type": "Housekeeper"
+            }
+    ],
     "Id": 8849,
     "LangNodeId": null,
     "Name": "Casa Jade",
