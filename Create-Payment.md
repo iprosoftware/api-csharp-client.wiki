@@ -46,6 +46,8 @@ Amount=200&BookingId=4354&Charges=10&Currency=€&Comments=Test from iPro&Paymen
 
 * ``SendEmail`` : (Optional)  true or false, determines if a payment received email is sent to the guest (default is true)
 
+* ``balanceDueDate`` : If wish to override the balance due date, you can send when the next payment is due. This is required if you are making instalment payments
+
 _Response:_
 
 ```json
