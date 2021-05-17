@@ -40,6 +40,22 @@ The API would then list all of the available weeks with price for that property 
 ]
 ```
 
+* ``PropertyId `` : Unique propertyID for the property with an applicable offer
+* ``Type `` : Unique propertyID for the property with an applicable offer
+* ``DiscountPercentage `` : Unique propertyID for the property with an applicable offer
+* ``StartDate `` : Unique propertyID for the property with an applicable offer
+* ``EndDate `` : Unique propertyID for the property with an applicable offer
+* ``Nights `` : Unique propertyID for the property with an applicable offer
+* ``CalculateOnFinalPrice `` : Unique propertyID for the property with an applicable offer
+* ``Seasons `` : Unique propertyID for the property with an applicable offer
+* ``Condition `` : Unique propertyID for the property with an applicable offer
+
+
+
+
+
+
+
 
 
 The StartDate and EndDate would be based on the booking rules, i.e. AllowedStartDays, availability
