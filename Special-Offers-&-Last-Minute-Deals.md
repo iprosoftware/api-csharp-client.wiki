@@ -41,14 +41,14 @@ The API would then list all of the available weeks with price for that property 
 ```
 
 * ``PropertyId `` : Unique propertyID for the property with an applicable offer
-* ``Type `` : Unique propertyID for the property with an applicable offer
-* ``DiscountPercentage `` : Unique propertyID for the property with an applicable offer
-* ``StartDate `` : Unique propertyID for the property with an applicable offer
-* ``EndDate `` : Unique propertyID for the property with an applicable offer
-* ``Nights `` : Unique propertyID for the property with an applicable offer
-* ``CalculateOnFinalPrice `` : Unique propertyID for the property with an applicable offer
-* ``Seasons `` : Unique propertyID for the property with an applicable offer
-* ``Condition `` : Unique propertyID for the property with an applicable offer
+* ``Type `` : StayLength, EarlyBird, LastMinute
+* ``DiscountPercentage `` : The amount of the discount - This could be a % or a fixed amount
+* ``StartDate `` : When is the offer applicable from
+* ``EndDate `` : When is the offer applicable to
+* ``Nights `` : Minimum number of nights required to activate the special offer
+* ``CalculateOnFinalPrice `` : If true, it means the discount is calculated after any other discount is added
+* ``Seasons `` : Is the offer limited to a rental season i.e Peak, Summer
+* ``Condition `` : Number of nights before check in to activate the special offer
 
 
 
