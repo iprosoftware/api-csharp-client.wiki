@@ -14,44 +14,30 @@ We have 3 types of offers:<br />
 
 The API would then list all of the available weeks with price for that property based on the offer rule.<br />
 
-`[{<br />
-"PropertyId":10328,<br />
-"Type":"StayLength",<br />
-"DiscountPercentage":0.00,<br />
-"StartDate":"28/09/2018",<br />
-"EndDate":"23/11/2018",<br />
-"Nights":null,<br />
-"CalculateOnFinalPrice":false,<br />
-"Seasons":"All",<br />
-"Condition":8,<br />
-"Weeks":[]},<br />
-{<br />
-"PropertyId":10328,<br />
-"Type":"StayLength",<br />
-"DiscountPercentage":0.10,<br />
-"StartDate":"28/09/2018",<br />
-"EndDate":"23/11/2018",<br />
-"Nights":null,<br />
-"CalculateOnFinalPrice":false,<br />
-"Seasons":"All",<br />
-"Condition":2,"Weeks":<br />
-[<br />
-{"StartDate":"05/11/2018",<br />
-"EndDate":"12/11/2018",<br />
-"Was":390,<br />
-"Now":351,<br />
-"Saving":39,<br />
-"URL":"/llyn-peninsula/pwllheli/llys-bach-y-ffor/?checkin=05%2f11%2f2018\u0026checkout=12%2f11%2f2018",<br />
-"Available":true},<br />
-{"StartDate":"12/11/2018",<br />
-"EndDate":"19/11/2018",<br />
-"Was":390,"Now":351,<br />
-"Saving":39,<br />
-"URL":"/llyn-peninsula/pwllheli/llys-bach-y-ffor/?checkin=12%2f11%2f2018\u0026checkout=19%2f11%2f2018",<br />
-"Available":true}<br />
-]<br />
-}<br />
-]`
+`
+{
+        "PropertyId": 22302,
+        "Type": "EarlyBird",
+        "DiscountPercentage": 0.20,
+        "StartDate": "",
+        "EndDate": "",
+        "Nights": 7,
+        "CalculateOnFinalPrice": true,
+        "Seasons": "All",
+        "Condition": 91,
+        "Weeks": [
+            {
+                "StartDate": "27/08/2021",
+                "EndDate": "03/09/2021",
+                "Was": 700,
+                "Now": 560,
+                "Saving": 140,
+                "URL": "https://ipro.nwhc.co.uk/north-coast/deganwy/cottage-1/?checkin=27%2f08%2f2021&checkout=03%2f09%2f2021",
+                "Available": true
+            }
+]
+`
+
 
 The StartDate and EndDate would be based on the booking rules, i.e. AllowedStartDays, availability
 
