@@ -14,6 +14,8 @@ We have 3 types of offers:<br />
 
 The API would then list all of the available weeks with price for that property based on the offer rule.<br />
 
+**Early Bird**
+
 ```
 {
         "PropertyId": 22302,
