@@ -14,7 +14,8 @@ We have 3 types of offers:<br />
 
 The API would then list all of the available weeks with price for that property based on the offer rule.<br />
 
-'{
+```
+{
         "PropertyId": 22302,
         "Type": "EarlyBird",
         "DiscountPercentage": 0.20,
@@ -31,10 +32,11 @@ The API would then list all of the available weeks with price for that property 
                 "Was": 700,
                 "Now": 560,
                 "Saving": 140,
-                "URL": "https://ipro.nwhc.co.uk/north-coast/deganwy/cottage-1/?checkin=27%2f08%2f2021&checkout=03%2f09%2f2021",
+                "URL": "https://ipro..co.uk/north-coast/deganwy/cottage-1/?checkin=27%2f08%2f2021&checkout=03%2f09%2f2021",
                 "Available": true
             }
-]'
+]
+```
 
 
 
