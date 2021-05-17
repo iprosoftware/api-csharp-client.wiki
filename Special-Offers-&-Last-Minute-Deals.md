@@ -51,12 +51,12 @@ The API would then list all of the available weeks with price for that property 
 * ``Condition `` : Number of nights before check in to activate the special offer
 * ``Weeks `` : This will list the specific weeks that can be booked with the offer
 * ``StartDate `` : Check in date of the offer
-* ``Enddate `` : Check in date of the offer
-* ``Was `` : This shows the original price
-* ``Now `` : This shows the price after the offer has been applied
-* ``Saving `` : This shows the saving
-* ``URL `` : URL of the offer to book via the iPro web page
-* ``Available `` : This should always say true, as if not available the week will not be listed.
+> * ``Enddate `` : Check in date of the offer
+> * ``Was `` : This shows the original price
+> * ``Now `` : This shows the price after the offer has been applied
+> * ``Saving `` : This shows the saving
+> * ``URL `` : URL of the offer to book via the iPro web page
+> * ``Available `` : This should always say true, as if not available the week will not be listed.
 
 
 
