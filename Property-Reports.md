@@ -71,7 +71,7 @@ _Response:_
 ```
 # Glossary
 
-**Income** - This is calculated based on the accommodation cost only
+**Income** - This is calculated based on the accommodation cost only and is the gross price paid by the guest
 
 **AgencyBookings** - Bookings that were processed by your own Agency
 
