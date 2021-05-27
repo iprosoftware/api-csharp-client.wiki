@@ -20,7 +20,8 @@ The API would then list all of the available weeks with price for that property 
 {
         "PropertyId": 22302,
         "Type": "EarlyBird",
-        "DiscountPercentage": 0.20,
+        "Discount": 0.20,
+        "DiscountFormat": 1,
         "StartDate": "",
         "EndDate": "",
         "Nights": 7,
@@ -42,7 +43,8 @@ The API would then list all of the available weeks with price for that property 
 
 * ``PropertyId `` : Unique propertyID for the property with an applicable offer
 * ``Type `` : StayLength, EarlyBird, LastMinute
-* ``DiscountPercentage `` : The amount of the discount - This could be a % or a fixed amount
+* ``Discount `` : The amount of the discount - This could be a % or a fixed amount
+* ``DiscountFormat`` : 0 = Percentage, 1 = Fixed Amount
 * ``StartDate `` : When is the offer applicable from
 * ``EndDate `` : When is the offer applicable to
 * ``Nights `` : Minimum number of nights required to activate the special offer
