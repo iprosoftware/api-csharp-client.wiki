@@ -4,9 +4,7 @@ _Request:_
 
 * Parameter `ownerid` is the property owner id, it is integer
 
-* Parameter `from` is the statement cleared date from
-
-* Parameter `to` is the statement cleared date to
+* Parameters `from` and `to` will return statements where the to date on the statement on on or between these dates
 
 * Method `GET`
 
