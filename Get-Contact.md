@@ -37,6 +37,7 @@ _Response:_
   "SubscribedToMailingList": false,
   "Commision": null,
   "Balance": null,
-  "Retainer": null
+  "Retainer": null,
+  "BrandId": null
 }
 ```
