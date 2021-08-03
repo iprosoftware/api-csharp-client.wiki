@@ -244,6 +244,20 @@ _Response:_
                     "OwnerBalance": 776.16,
                     "BalanceDueDate": ""
                 }
+            ],
+            "Bills": [
+                {
+                    "ID": 56,
+                    "Supplier": "5898",
+                    "IssuedDate": "03/08/2021",
+                    "BillType": "Miscellaneous",
+                    "Description": "This is the bill description.",
+                    "PropertyID": 12550,
+                    "NetCost": 50.0000,
+                    "Amount": 75.0000,
+                    "Commission": 25.0000,
+                    "Tax": 15.00000000
+                }
             ]
         }
     ]
