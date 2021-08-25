@@ -2,7 +2,7 @@
 
 * `propertyId` is the property id, it is integer.
 
-* `startDate` this call will show all rates after this date.
+* `startDate` this call will show all rates after this date (rates are only available for future dates, not dates in the past).
 
 * We have `RateMode` with Fixed = 0, ByGroupSize = 1
 
