@@ -33,6 +33,10 @@ It is possible to push multiple properties within 1 API Call, you will set all i
 
 * ``Properties[0].Extras[0].Qty `` : (Optional) If they have ordered an extra with their booking, you will need to push the QTY they have ordered
 
+* ``Properties[0].CommissionType `` : Discount not deducted = 1, Discount deducted from commission = 2, Discount deducted from owner amount = 3, Discount split between owner and commission 50/50 = 4, Commission Based on Net Price = 5
+
+IMPORTANT set the default as Properties[0].CommissionType=5
+
 * ``Properties[0].Adults `` : (Compulsory) You must push at least 1 adult when creating a new booking
 
 * ``Properties[0].Children `` : (Optional) You can push the number of children confirmed with the booking
