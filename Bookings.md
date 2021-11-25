@@ -103,7 +103,20 @@ _Response:_
                     "Mobile": "07815990567"
                 }
             ],
-            "HolidayExtrasOrdered": [],
+            "HolidayExtrasOrdered": [
+                {
+                    "Name": "Booking Fee",
+                    "Qty": 1,
+                    "Price": 50.00,
+                    "ExtraNetPrice": 0.00,
+                    "PayableToOwner": false,
+                    "CompulsoryCharge": true,
+                    "PayableOnOrder": true,
+                    "InListPrice": false,
+                    "Visible": true,
+                    "Taxable": false
+                }
+            ],
             "TransactionID": "669931e7-0b69-4da5-a507-817f9fc18687",
             "Deposit": 330.00,
             "DepositDueDate": "18/08/2017",
