@@ -5,6 +5,13 @@
 * `term` will be used to match FirstName, LastName, Email, City, Postcode in server.
 * `phone` this will search the following fields Phone, Mobile, Alt Phone
 
+The phone number can start with the * wildcard.  For example, *1632 689 000 would match contact with a phone number in any of the following formats:
+0044 1632 689 000
++44 1632 689 000
+01632 689 000
+1632 689 000
++0044 1632 689 000
+
 If there are duplicate records they will be displayed in contactID order so the latest ID will be displayed last.
 
 i.e. Id1, Id2, Id3, Id4 etc....
