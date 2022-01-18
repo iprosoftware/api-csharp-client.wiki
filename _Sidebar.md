@@ -55,6 +55,7 @@
   * [Reviews Search](/ipro-software/api-csharp-client/wiki/Reviews-Search)
 * Payments
   * [Create Payment](/ipro-software/api-csharp-client/wiki/Create-Payment)
+  * [Get Payments](/ipro-software/api-csharp-client/wiki/Get-Payments)
 * Offers & Deals
   * [Property Late Deals](/ipro-software/api-csharp-client/wiki/Late-Deals)
   * [Property Offers](/iprosoftware/api-csharp-client/wiki/Special-Offers-&-Last-Minute-Deals)
