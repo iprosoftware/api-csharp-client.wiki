@@ -63,3 +63,6 @@
   * [Push Voucher](/iprosoftware/api-csharp-client/wiki/Push-Voucher)
 * Reports
   * [Property Reports](/iprosoftware/api-csharp-client/wiki/Property-Reports)
+* Communications
+  * [Get Comms Notes](/ipr-osoftware/api-csharp-client/wiki/Get-Comms-Notes)
+  * [Push Comms Note](/ipr-osoftware/api-csharp-client/wiki/Push-Comms-Note)
