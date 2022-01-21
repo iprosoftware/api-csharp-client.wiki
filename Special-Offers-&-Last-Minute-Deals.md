@@ -8,7 +8,7 @@ This is used when adding a discount for an individual week or a date range:
 i.e.
 
 Individual Week
-![](https://drive.google.com/file/d/1wMIGlUEVPJIeL8vXy_6aFehEERLDlE42/view?usp=sharing) 
+![](https://www.iprodemo.co.uk/media/3595551/Specific-Special-Offer.png)
 
 
 ### propertyID
