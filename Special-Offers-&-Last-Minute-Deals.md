@@ -1,5 +1,16 @@
 **Request Url: /apis/specialoffers?propertyID=8707,8708,8709&type=specificDates**
 
+Within our UI, users can set a variety of discounts:
+
+1/ Specific Dates 
+
+This is used when adding a discount for an individual week or a date range:
+i.e.
+
+Individual Week
+![](https://drive.google.com/file/d/1wMIGlUEVPJIeL8vXy_6aFehEERLDlE42/view?usp=sharing) 
+
+
 ### propertyID
 List of unique references numbers of the properties (umbraco Node ID)<br />
 If you leave the propertyID blank it will call all properties
