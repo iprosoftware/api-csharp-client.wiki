@@ -2,13 +2,31 @@
 
 Within our UI, users can set a variety of discounts:
 
-1/ Specific Dates 
+**1/ Specific Dates **
 
 This is used when adding a discount for an individual week or a date range:
 i.e.
 
-Individual Week
+**Individual Week**
 ![](https://www.iprodemo.co.uk/media/3595551/Specific-Special-Offer.png)
+Bookings for this specific week will receive a 10% discount
+
+**Date Range**
+![](https://www.iprodemo.co.uk/media/3595898/Specific-Dates-Range-Special-Offer.png)
+
+Any 7 night booking between these dates will receive a 10% discount
+
+2/ Last Minute 
+![](https://www.iprodemo.co.uk/media/3595914/Last-Minute-Discount.png)
+
+This example shows a rolling last minute discount of 10% for any 7 nights or longer booking which starts within 30 days
+
+3/ Early Bird
+![](https://www.iprodemo.co.uk/media/3595906/Early-Bird-Discount.png)
+
+This example shows a rolling early bird discount of 10% for any 7 nights or longer bookings that start outside of 365 days or more
+
+
 
 
 ### propertyID
