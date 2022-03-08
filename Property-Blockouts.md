@@ -3,8 +3,7 @@
 * `propertyId` is the property id, it is integer.
 * `from-date` and `to-date` specify the date range to search for blockouts.  Dates are formatted as yyyy-mm-dd.
 
-_Response:_
-
+_Response if blockouts are found:_
 ```json
 [
     {
@@ -26,4 +25,9 @@ _Response:_
         "ImportedFromChannel": "No"
     }
 ]
+```
+
+_Response if blockouts are *NOT* found:
+```
+"No blockouts found for property {propertyID}"
 ```
