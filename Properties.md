@@ -1,4 +1,4 @@
-**Request Url: /apis/properties?ownerID=&PropertyID=8900&Bedrooms=5&Bathrooms=5&Sleeps=10**
+**Request Url: /apis/properties?ownerID=&PropertyID=8900
 
 Search Parameters:
 
