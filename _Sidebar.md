@@ -35,7 +35,11 @@
   * [Property Day Availability Check](/iprosoftware/api-csharp-client/wiki/Property-Day-Availability-Check)
   * [Property Reviews](/iprosoftware/api-csharp-client/wiki/Property-Reviews)
   * [Property Blockouts](/iprosoftware/api-csharp-client/wiki/Property-Blockouts)
+* Property Management
+  * [Bills](/ipro-software/api-csharp-client/wiki/Bills)
+  * [Tasks](/ipro-software/api-csharp-client/wiki/Tasks)
   * [Owner Statements](/iprosoftware/api-csharp-client/wiki/Owner-Statements)
+  * [Statements](/ipro-software/api-csharp-client/wiki/Statements)
 * Enquries
   * [Create Enquiry](/ipro-software/api-csharp-client/wiki/Create-Enquiry)
 * Bookings
@@ -44,7 +48,6 @@
   * [Create Booking](/ipro-software/api-csharp-client/wiki/Create-Booking)
   * [Cancel Booking](/ipro-software/api-csharp-client/wiki/Cancel-Booking)
   * [Update Booking](/ipro-software/api-csharp-client/wiki/Update-Booking)
-  * [Statements](/ipro-software/api-csharp-client/wiki/Statements)
   * [Booking Confirmations](/iprosoftware/api-csharp-client/wiki/Booking-Confirmations)
   * [Booking Complaints](/iprosoftware/api-csharp-client/wiki/Booking-Complaints)
   * [Complaints Search](/iprosoftware/api-csharp-client/wiki/Complaints-Search)
