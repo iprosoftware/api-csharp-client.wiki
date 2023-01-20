@@ -40,205 +40,207 @@ any: return all matching properties regardless of if the booking rules have been
 Response:
 
 
-``  {``
-    ``"TotalHits": 16,``
-    ``"Items": [``
-        ``{``
-            ``"Id": 10368,``
-            ``"DisplayPrice": 7450.00,``
-            ``"Dates": [``
-                ``{``
-                    ``"Checkin": "2023-07-01",``
-                    ``"Checkout": "2023-07-08",``
-                    ``"Nights": 7,``
-                    ``"DisplayPrice": "7450.00"``
-                ``}``
-            ``]``
-        ``},``
-        ``{``
-            ``"Id": 15994,``
-            ``"DisplayPrice": 5900.00,``
-            ``"Dates": [``
-                ``{``
-                    ``"Checkin": "2023-07-07",``
-                    ``"Checkout": "2023-07-14",``
-                    ``"Nights": 7,``
-                    ``"DisplayPrice": "5900.00"``
-                ``},``
-                ``{``
-                    ``"Checkin": "2023-07-14",``
-                    ``"Checkout": "2023-07-21",``
-                    ``"Nights": 7,``
-                    ``"DisplayPrice": "5900.00"``
-                ``}``
-            ``]``
-        ``},``
-        ``{``
-            ``"Id": 15950,``
-            ``"DisplayPrice": 14450.00,``
-            ``"Dates": [``
-                ``{``
-                    ``"Checkin": "2023-07-07",``
-                    ``"Checkout": "2023-07-14",``
-                    ``"Nights": 7,``
-                    ``"DisplayPrice": "14450.00"``
-                ``},``
-                ``{``
-                    ``"Checkin": "2023-07-14",``
-                    ``"Checkout": "2023-07-21",``
-                    ``"Nights": 7,``
-                    ``"DisplayPrice": "14450.00"``
-                ``},``
-                ``{``
-                    ``"Checkin": "2023-07-21",``
-                    ``"Checkout": "2023-07-28",``
-                    ``"Nights": 7,``
-                    ``"DisplayPrice": "14450.00"``
-                ``}``
-            ``]``
-        ``},``
-        ``{``
-            ``"Id": 16214,``
-            ``"DisplayPrice": 5550.00,``
-            ``"Dates": [``
-                ``{``
-                    ``"Checkin": "2023-07-13",``
-                    ``"Checkout": "2023-07-20",``
-                    ``"Nights": 7,``
-                    ``"DisplayPrice": "5550.00"``
-                ``},``
-                ``{``
-                    ``"Checkin": "2023-07-20",``
-                    ``"Checkout": "2023-07-27",``
-                    ``"Nights": 7,``
-                    ``"DisplayPrice": "5550.00"``
-                ``}``
-            ``]``
-        ``},``
-        ``{``
-            ``"Id": 15980,``
-            ``"DisplayPrice": 6250.00,``
-            ``"Dates": [``
-                ``{``
-                    ``"Checkin": "2023-07-14",``
-                    ``"Checkout": "2023-07-21",``
-                    ``"Nights": 7,``
-                    ``"DisplayPrice": "6250.00"``
-                ``}``
-            ``]``
-        ``},``
-        ``{``
-            ``"Id": 10262,``
-            ``"DisplayPrice": 4250.00,``
-            ``"Dates": [``
-                ``{``
-                    ``"Checkin": "2023-07-06",``
-                    ``"Checkout": "2023-07-13",``
-                    ``"Nights": 7,``
-                    ``"DisplayPrice": "4250.00"``
-                ``}``
-            ``]``
-        ``},``
-        ``{``
-            ``"Id": 10392,``
-            ``"DisplayPrice": 7700.00,``
-            ``"Dates": [``
-                ``{``
-                    ``"Checkin": "2023-07-21",``
-                    ``"Checkout": "2023-07-28",``
-                    ``"Nights": 7,``
-                    ``"DisplayPrice": "7700.00"``
-                ``}``
-            ``]``
-        ``},``
-        ``{``
-            ``"Id": 15964,``
-            ``"DisplayPrice": 6950.00,``
-            ``"Dates": [``
-                ``{``
-                    ``"Checkin": "2023-07-06",``
-                    ``"Checkout": "2023-07-13",``
-                    ``"Nights": 7,``
-                    ``"DisplayPrice": "6950.00"``
-                ``}``
-            ``]``
-        ``},``
-        ``{``
-            ``"Id": 11366,``
-            ``"DisplayPrice": 10000.00,``
-            ``"Dates": [``
-                ``{``
-                    ``"Checkin": "2023-07-21",``
-                    ``"Checkout": "2023-07-28",``
-                    ``"Nights": 7,``
-                    ``"DisplayPrice": "10000.00"``
-                ``}``
-            ``]``
-        ``},``
-        ``{``
-            ``"Id": 15749,``
-            ``"DisplayPrice": 7450.00,``
-            ``"Dates": [``
-                ``{``
-                    ``"Checkin": "2023-07-21",``
-                    ``"Checkout": "2023-07-28",``
-                    ``"Nights": 7,``
-                    ``"DisplayPrice": "7450.00"``
-                ``}``
-            ``]``
-        ``},``
-        ``{``
-            ``"Id": 15927,``
-            ``"DisplayPrice": 7550.00,``
-            ``"Dates": [``
-                ``{``
-                    ``"Checkin": "2023-07-07",``
-                    ``"Checkout": "2023-07-14",``
-                    ``"Nights": 7,``
-                    ``"DisplayPrice": "7550.00"``
-                ``}``
-            ``]``
-        ``},``
-        ``{``
-            ``"Id": 14152,``
-            ``"DisplayPrice": 6850.00,``
-            ``"Dates": [``
-                ``{``
-                    ``"Checkin": "2023-07-21",``
-                    ``"Checkout": "2023-07-28",``
-                    ``"Nights": 7,``
-                    ``"DisplayPrice": "6850.00"``
-                ``}``
-            ``]``
-        ``},``
-        ``{``
-            ``"Id": 14371,``
-            ``"DisplayPrice": 9250.00,``
-            ``"Dates": [``
-                ``{``
-                    ``"Checkin": "2023-07-07",``
-                    ``"Checkout": "2023-07-14",``
-                    ``"Nights": 7,``
-                    ``"DisplayPrice": "9250.00"``
-                ``}``
-            ``]``
-        ``},``
-        ``{``
-            ``"Id": 14386,``
-            ``"DisplayPrice": 5400.00,``
-            ``"Dates": [``
-                ``{``
-                    ``"Checkin": "2023-07-14",``
-                    ``"Checkout": "2023-07-21",``
-                    ``"Nights": 7,``
-                    ``"DisplayPrice": "5400.00"``
-                ``}``
-            ``]``
-        ``},``
-        ``{``
-            ``"Id": 16827,``
-            ``"DisplayPrice": 0.0,``
-            ``"Dates": []``
-        ``}``
-    ``]``
-``}``
+``
+{
+    "TotalHits": 16,
+    "Items": [
+        {
+            "Id": 10368,
+            "DisplayPrice": 7450.00,
+            "Dates": [
+                {
+                    "Checkin": "2023-07-01",
+                    "Checkout": "2023-07-08",
+                    "Nights": 7,
+                    "DisplayPrice": "7450.00"
+                }
+            ]
+        },
+        {
+            "Id": 15994,
+            "DisplayPrice": 5900.00,
+            "Dates": [
+                {
+                    "Checkin": "2023-07-07",
+                    "Checkout": "2023-07-14",
+                    "Nights": 7,
+                    "DisplayPrice": "5900.00"
+                },
+                {
+                    "Checkin": "2023-07-14",
+                    "Checkout": "2023-07-21",
+                    "Nights": 7,
+                    "DisplayPrice": "5900.00"
+                }
+            ]
+        },
+        {
+            "Id": 15950,
+            "DisplayPrice": 14450.00,
+            "Dates": [
+                {
+                    "Checkin": "2023-07-07",
+                    "Checkout": "2023-07-14",
+                    "Nights": 7,
+                    "DisplayPrice": "14450.00"
+                },
+                {
+                    "Checkin": "2023-07-14",
+                    "Checkout": "2023-07-21",
+                    "Nights": 7,
+                    "DisplayPrice": "14450.00"
+                },
+                {
+                    "Checkin": "2023-07-21",
+                    "Checkout": "2023-07-28",
+                    "Nights": 7,
+                    "DisplayPrice": "14450.00"
+                }
+            ]
+        },
+        {
+            "Id": 16214,
+            "DisplayPrice": 5550.00,
+            "Dates": [
+                {
+                    "Checkin": "2023-07-13",
+                    "Checkout": "2023-07-20",
+                    "Nights": 7,
+                    "DisplayPrice": "5550.00"
+                },
+                {
+                    "Checkin": "2023-07-20",
+                    "Checkout": "2023-07-27",
+                    "Nights": 7,
+                    "DisplayPrice": "5550.00"
+                }
+            ]
+        },
+        {
+            "Id": 15980,
+            "DisplayPrice": 6250.00,
+            "Dates": [
+                {
+                    "Checkin": "2023-07-14",
+                    "Checkout": "2023-07-21",
+                    "Nights": 7,
+                    "DisplayPrice": "6250.00"
+                }
+            ]
+        },
+        {
+            "Id": 10262,
+            "DisplayPrice": 4250.00,
+            "Dates": [
+                {
+                    "Checkin": "2023-07-06",
+                    "Checkout": "2023-07-13",
+                    "Nights": 7,
+                    "DisplayPrice": "4250.00"
+                }
+            ]
+        },
+        {
+            "Id": 10392,
+            "DisplayPrice": 7700.00,
+            "Dates": [
+                {
+                    "Checkin": "2023-07-21",
+                    "Checkout": "2023-07-28",
+                    "Nights": 7,
+                    "DisplayPrice": "7700.00"
+                }
+            ]
+        },
+        {
+            "Id": 15964,
+            "DisplayPrice": 6950.00,
+            "Dates": [
+                {
+                    "Checkin": "2023-07-06",
+                    "Checkout": "2023-07-13",
+                    "Nights": 7,
+                    "DisplayPrice": "6950.00"
+                }
+            ]
+        },
+        {
+            "Id": 11366,
+            "DisplayPrice": 10000.00,
+            "Dates": [
+                {
+                    "Checkin": "2023-07-21",
+                    "Checkout": "2023-07-28",
+                    "Nights": 7,
+                    "DisplayPrice": "10000.00"
+                }
+            ]
+        },
+        {
+            "Id": 15749,
+            "DisplayPrice": 7450.00,
+            "Dates": [
+                {
+                    "Checkin": "2023-07-21",
+                    "Checkout": "2023-07-28",
+                    "Nights": 7,
+                    "DisplayPrice": "7450.00"
+                }
+            ]
+        },
+        {
+            "Id": 15927,
+            "DisplayPrice": 7550.00,
+            "Dates": [
+                {
+                    "Checkin": "2023-07-07",
+                    "Checkout": "2023-07-14",
+                    "Nights": 7,
+                    "DisplayPrice": "7550.00"
+                }
+            ]
+        },
+        {
+            "Id": 14152,
+            "DisplayPrice": 6850.00,
+            "Dates": [
+                {
+                    "Checkin": "2023-07-21",
+                    "Checkout": "2023-07-28",
+                    "Nights": 7,
+                    "DisplayPrice": "6850.00"
+                }
+            ]
+        },
+        {
+            "Id": 14371,
+            "DisplayPrice": 9250.00,
+            "Dates": [
+                {
+                    "Checkin": "2023-07-07",
+                    "Checkout": "2023-07-14",
+                    "Nights": 7,
+                    "DisplayPrice": "9250.00"
+                }
+            ]
+        },
+        {
+            "Id": 14386,
+            "DisplayPrice": 5400.00,
+            "Dates": [
+                {
+                    "Checkin": "2023-07-14",
+                    "Checkout": "2023-07-21",
+                    "Nights": 7,
+                    "DisplayPrice": "5400.00"
+                }
+            ]
+        },
+        {
+            "Id": 16827,
+            "DisplayPrice": 0.0,
+            "Dates": []
+        }
+    ]
+}
+``
