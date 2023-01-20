@@ -2,7 +2,7 @@ API Endpoint: /apis/propertysearchlite
 
 Example parameter url: ?version=2&checkIn=2023-07-01&checkout=2023-07-31&Adults=2&Children=2&Attributes&SortDirection&SortName&IsBrokenRule=false&NightlyPriceRange&nights=7
 
-![API Walkthrough](https://www.loom.com/share/28e5a53247054cf79ec6b9050ce785d5)
+[API Walkthrough](https://www.loom.com/share/28e5a53247054cf79ec6b9050ce785d5)
 
 size Set how many search results to display per page, the default is 15
 
