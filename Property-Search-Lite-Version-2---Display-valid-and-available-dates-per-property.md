@@ -1,3 +1,7 @@
+## Variable Date Searches
+
+There are many situations where a specific date search doesn't provide enough options for the guest searching, to add additional functionality to the 'Property Search Lite' endpoint, you can now user Version=2.  This API response will provide price results per property for every valid holiday between the dates provided based on either the parameter 'Nights' or 'FlexibleNights'.  Please note that the dates / prices listed will only be valid dates based on the booking rules per property.
+
 **API Endpoint:** /apis/propertysearchlite
 
 **Example parameter url:** ?version=2&checkIn=2023-07-01&checkout=2023-07-31&Adults=2&Children=2&Attributes&SortDirection&SortName&IsBrokenRule=false&NightlyPriceRange&nights=7
