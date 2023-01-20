@@ -4,7 +4,7 @@ Example parameter url: ?version=2&checkIn=2023-07-01&checkout=2023-07-31&Adults=
 
 [API Walkthrough](https://www.loom.com/share/28e5a53247054cf79ec6b9050ce785d5)
 
-![](https://cdn.loom.com/sessions/thumbnails/28e5a53247054cf79ec6b9050ce785d5-with-play.gif)
+[![](https://cdn.loom.com/sessions/thumbnails/28e5a53247054cf79ec6b9050ce785d5-with-play.gif)](https://www.loom.com/share/28e5a53247054cf79ec6b9050ce785d5)
 
 size Set how many search results to display per page, the default is 15
 
