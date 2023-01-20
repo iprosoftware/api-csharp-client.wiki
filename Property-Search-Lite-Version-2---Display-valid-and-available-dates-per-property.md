@@ -40,7 +40,8 @@ any: return all matching properties regardless of if the booking rules have been
 Response:
 
 
-``
+`````
+
 {
     "TotalHits": 16,
     "Items": [
@@ -243,4 +244,5 @@ Response:
         }
     ]
 }
-``
+
+````
