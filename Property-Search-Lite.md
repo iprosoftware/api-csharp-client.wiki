@@ -2,6 +2,8 @@
 
 * `size` Set how many search results to display per page, the default is 15
 
+* `index` Set which page to return
+
 * `checkin` Set the start date of the booking, this can be the earliest date they can travel
 
 * `checkout` Set the end date of the booking, this can be the latest date they can travel to
