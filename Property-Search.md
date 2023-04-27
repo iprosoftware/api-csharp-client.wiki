@@ -32,7 +32,7 @@ False: return only those properties where the booking rules haven't been broken
 
 True: Return only the properties where the booking rules have been broken
 
-any: return all matching properties regardless of if the booking rules have been broken.  The default value is false
+any: return all matching properties regardless of if the booking rules have been broken.  The default value is any
 
 _Response:_
 
