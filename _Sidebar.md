@@ -37,6 +37,7 @@
   * [Property Reviews](/iprosoftware/api-csharp-client/wiki/Property-Reviews)
   * [Property Blockouts](/iprosoftware/api-csharp-client/wiki/Property-Blockouts)
   * [Property Detail Events](/iprosoftware/api-csharp-client/wiki/Property-Detail-Events)
+  * [Property Search Events](/iprosoftware/api-csharp-client/wiki/Property-Search-Events)
 * Property Management
   * [Bills](/ipro-software/api-csharp-client/wiki/Bills)
   * [Tasks](/ipro-software/api-csharp-client/wiki/Tasks)
