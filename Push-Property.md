@@ -15,6 +15,7 @@ _Request:_
 5. Use `"OwnerCompanyId"` for linking to a existing owner. Specify the owner details on `"OwnerCompany"` for creating new. `"OwnerCompanyId"` is prior when both `"OwnerCompanyId"` and `"OwnerCompany"` have value.
 6. Use `"AssignedContacts"`: [{ "ContactId": 3423 }, { "ContactId": 6216 }] for linking to existing contacts and specify contact details for creating new.
 7. Reviews `"Rating"` must be between 0 and 5. It's a optional field. Remove it or specify `null` value if you don't have rating.
+8. `Amenities` If you push an amenity that does not exist within the CMS, then it will be automatically created
 
 ```json
 {
