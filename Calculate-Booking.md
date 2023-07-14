@@ -9,6 +9,8 @@ Properties[0].Id=8849&Properties[0].Checkin=2016-01-15&Properties[0].Checkout=20
 * ``InsuranceBreakages``: None = 0, Insurance = 1, BreakagesDeposit =2
 * ``voucherCode``: If you supply a voucherCode iPro will validate the code and apply the discount to the booking i.e. &voucherCode=AB1234
 
+Use this API to get a detailed breakdown of the cost of a booking a specific property on the given dates with the specified extras.  The data returned has a breakdown of the costs, including the amount due as a deposit payment and a detailed list of the extras, both the optional extras you've specified when calling the API and any mandatory extras.  It will also tell you if the date range breaks any of the booking rules, along with the warning message to display to the guest if it has.
+Use this API to get the data that you display on your booking form after a guest has selected the dates.  You can call the API again during the booking process to get an updated price and breakdown if you give the guest the option to add additional extras whilst booking, and again at the end of the booking process to make sure that you display the correct final total price, deposit price and full price breakdown.
 
 _Response:_
 
