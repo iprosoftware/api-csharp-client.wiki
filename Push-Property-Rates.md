@@ -12,8 +12,8 @@ Please note if you know the ID for the custom changeover day rule, use 'ID' or i
 
 This rule will allow arrivals and departures on a Friday or Saturday
 
-"Arrival": "Friday, Saturday",
-"Departure": "Friday, Saturday"
+"Arrival": "Friday,Saturday",
+"Departure": "Friday,Saturday"
 
 Any = Flexible arrivals any day of the week
 
