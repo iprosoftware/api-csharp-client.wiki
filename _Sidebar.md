@@ -28,7 +28,7 @@
   * [Property All](/ipro-software/api-csharp-client/wiki/Property-All)
   * [Property Search](/ipro-software/api-csharp-client/wiki/Property-Search)
   * [Property Search Lite](/ipro-software/api-csharp-client/wiki/Property-Search-Lite)
-  * [Property Search Lite v2](/ipro-software/api-csharp-client/wiki/Property-Search-Litev2)
+  * [Property Search Lite v2](/iprosoftware/api-csharp-client/wiki/Property-Search-Lite-Version-2---Display-valid-and-available-dates-per-property)
   * [Property Enquiries](/ipro-software/api-csharp-client/wiki/Property-Enquiries)
   * [Property Welcome Pack](/ipro-software/api-csharp-client/wiki/Property-Welcome-Pack)
   * [Push Property](/iprosoftware/api-csharp-client/wiki/Push-Property)
