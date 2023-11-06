@@ -162,6 +162,8 @@ _Response:_
     "RatesIncludeVat": true,
     "MinMaxPriceRange": "€4655",
     "Price": 4655.00,
+    "BrandId": 1,
+    "BrandName": "iPro Holidays",
     "Owner": {
       "CompanyId": 3435,
       "CompanyName": "Owner Jones",
