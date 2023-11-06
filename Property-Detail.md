@@ -10,6 +10,8 @@ _Response (V1):_
   "Id": 8849,
   "OwnerCompanyId": 1705,
   "OwnerContactId": 12,
+  "BrandId": 1,
+  "BrandName": "iPro Holidays",
   "Name": "Casa Jade",
   "PropertyName": "Casa Jade",
   "Title": "Casa Jade",
