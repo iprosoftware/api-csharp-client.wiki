@@ -4,6 +4,7 @@
 * `SortDirection` can be asc,desc.
 
 * `BookingStatus` 
+* `BrandID` 
 + 3 Booking
 + 4 Cancelled
 
