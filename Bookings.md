@@ -53,6 +53,8 @@ _Response:_
             "RatePerDay": 112.78,
             "Status": "Cancelled",
             "Source": "Airbnb",
+            "BrandId": 1,
+            "BrandName": "iPro Holidays",
             "BookingTags": [
                 {
                     "Id": 10,
