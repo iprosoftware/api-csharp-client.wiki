@@ -7,6 +7,7 @@ Search Parameters:
 * Bedrooms is fixed attribute, it is an integer
 * Bathrooms: fixed attribute, it is an integer
 * Sleeps: fixed Attributes, it is an integer
+* BrandID: ID of the brand, it is an integer
 
 _Response:_
 
