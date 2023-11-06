@@ -58,6 +58,8 @@ _Response:_
             "IsAvailable": true,
             "IsBrokenRule": false,
             "AverageRating": 10.0,
+            "BrandId": 1,
+            "BrandName": "iPro Holidays",
             "Attributes": {
                 "Theme": [
                     "Rural"
