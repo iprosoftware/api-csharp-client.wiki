@@ -17,6 +17,8 @@ _Response:_
     "HideOnWebsite": false,
     "DisableOnlineBooking": false,
     "PropertyReference": "1",
+    "BrandId": 1,
+    "BrandName": "iPro Holidays",
     "PropertyWebsite": null,
     "VirtualTour":"",
     "VirtualTourTitle":"",
