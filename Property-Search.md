@@ -26,7 +26,10 @@ The request url will be like /apis/propertysearch?size=15&index=1&checkIn=2015-0
 
 * `SortDirection` Possible values: asc, desc. The default value is desc.
 
-* `IsBrokenRule` Possible values: false, true, any.  
+* `IsBrokenRule` Possible values: false, true, any.
+
+* BrandID: Search for properties with this brand id.
+
 
 False: return only those properties where the booking rules haven't been broken
 
