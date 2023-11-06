@@ -14,6 +14,8 @@ _Response:_
     "Id": 81376,
     "OwnerCompanyId": 30309,
     "OwnerContactId": 30256,
+    "BrandId": 1,
+    "BrandName": "iPro Holidays",
     "Name": "Wedding Venue",
     "PropertyName": "Wedding Venue",
     "Title": "Magnificent 18th-century bastide with 7 bedrooms and large pool set within 15 hectares of private grounds",
