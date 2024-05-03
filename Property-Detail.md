@@ -3,6 +3,8 @@
 * `propertyId` is the property id, it is integer.
 * You can add ?version=2.0 to get a different format for the location and attributes
 
+When using the image URL as returned by the API with no parameters you will get the full size image.  If you are using large images iPRO can resize them by including a few optional parameters on the URL to specify the width and height.  For example, if you wanted an image to be resized to be 600x420 you would add `?width=600&height=420&mode=crop` to the end of the URL, so the full URL would look like `https://www.iprodemo.co.uk/media/1779102/green-grass-near-shoreline-beside-sea-under-blue-sky-132339.jpg?width=600&height=420&mode=crop`
+
 _Response (V1):_
 
 ```json
