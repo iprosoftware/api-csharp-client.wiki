@@ -134,6 +134,97 @@ This endpoint calculates the booking price based on the selected dates and numbe
 
 This will return the total price and any other financial details required to finalise the booking.
 
+**Example Response:**
+
+```
+{
+	"BalanceDueDate": "2015-12-18",
+	"BookingFee": 25,
+	"FullPaymentValue": 175,
+	"DepositPaymentValue": 45,
+	"Currency": "€",
+	"VATRate": 20,
+	"PropertyItems": [{
+		"Id": 8849,
+		"Title": null,
+		"Discount": 0,
+		"Extras": 135,
+		"Insurance": 5,
+		"AgentFee": 0,
+		"AccommodationCost": 175,
+		"SmallPartyDiscount": 0,
+		"BreakagesDeposit": 0,
+		"BreakagesDepositInTotalPrice": false,
+		"Availability": false,
+		"MinStayPassed": true,
+		"ChangeoverPassed": true,
+		"voucherCode": 1,
+		"Message": "Booking overlaps with another booking.",
+		"ExtraItems": [{
+			"Id": 8297,
+			"Name": "Cot Hire",
+			"Title": "Travel Cot (including bedding)",
+			"GroupName": "Other Extras",
+			"Qty": 1,
+			"Price": 15,
+			"NetPrice": 0,
+			"Amount": "€25",
+			"Total": 25,
+			"CompulsoryCharge": false,
+			"PayableOnOrder": false,
+			"InListPrice": false,
+			"Visible": false,
+			"Taxable": false
+		}, {
+			"Id": 9240,
+			"Name": "Air Conditioning",
+			"Title": "",
+			"GroupName": "Other Extras",
+			"Qty": 1,
+			"Price": 75.00,
+			"NetPrice": 0,
+			"Amount": "€110",
+			"Total": 110,
+			"CompulsoryCharge": false,
+			"PayableOnOrder": false,
+			"InListPrice": false,
+			"Visible": false,
+			"Taxable": false
+		}, {
+			"Id": 9241,
+			"Name": "Pool Heating (Summer)",
+			"Title": "Pool heating required during the Summer Months from May to Sept",
+			"GroupName": "Other Extras",
+			"Qty": 0,
+			"Price": 75.00,
+			"NetPrice": 0,
+			"Amount": "",
+			"Total": 0,
+			"CompulsoryCharge": false,
+			"PayableOnOrder": false,
+			"InListPrice": false,
+			"Visible": false,
+			"Taxable": false
+		}, {
+			"Id": 8298,
+			"Name": "Highchair Hire",
+			"Title": "",
+			"GroupName": "Other Extras",
+			"Qty": 0,
+			"Price": 10,
+			"NetPrice": 0,
+			"Amount": "",
+			"Total": 0,
+			"CompulsoryCharge": false,
+			"PayableOnOrder": false,
+			"InListPrice": false,
+			"Visible": false,
+			"Taxable": false
+		}]
+	}]
+}
+```
+
 ## **5. Create Lead**
 
 **Request URL:** `/apis/leads/create`
