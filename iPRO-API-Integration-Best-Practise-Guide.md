@@ -10,6 +10,15 @@ This guide walks you through a sequence of API endpoints that enable a smooth in
 
 This endpoint retrieves the list of all properties available in the iPRO system. The response will contain a list of property IDs and their associated details, which you can use for further API calls.
 
+**Response Example**
+
+```
+[
+    {"PropertyId":7858,"Details":{"Rates":"No","PropertyDetails":"Yes"}},
+    {"PropertyId":7864,"Details":{"Rates":"Yes","PropertyDetails":"Yes"}},
+    {"PropertyId":7902,"Details":{"Rates":"Yes","PropertyDetails":"Yes"}}
+]
+```
 
 ## **2. Pull Property Information**
 **Request URL:** `/apis/properties/{propertyId}`
