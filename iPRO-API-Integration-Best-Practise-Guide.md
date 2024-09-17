@@ -5,7 +5,7 @@
 This guide walks you through a sequence of API endpoints that enable a smooth integration of iPRO's booking and property management functionalities into your web platform. By setting up these endpoints, you can retrieve property data, check availability, calculate booking costs, and handle lead creation and booking processes. It also covers managing property updates and availability checks through automated CRON jobs.
 
 
-## ****1. Get Property List****
+## **1. Get Property List**
 **Request URL:** `/apis/properties`
 
 This endpoint retrieves the list of all properties available in the iPRO system. The response will contain a list of property IDs and their associated details, which you can use for further API calls.
@@ -16,8 +16,8 @@ This endpoint retrieves the list of all properties available in the iPRO system.
 
 Use this endpoint to pull detailed information for a specific property. You’ll need to pass the property ID in the URL.
 
-* **Request Parameter:** {propertyId} (Compulsory)
-* > The unique property ID.
+* **Request Parameter:** `{propertyId}` (Compulsory)
+* *  The unique property ID.
 
 **## 3. Day Availability API (Live Availability)**
 **Request URL: **`/apis/property/dayavailability?propertyId={propertyId}&start={startDate}&end={endDate}`
