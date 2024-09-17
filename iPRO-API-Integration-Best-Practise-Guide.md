@@ -31,7 +31,7 @@ This endpoint checks the availability of a property for specific days.
 
 The response will provide live availability data for the property between the start and end dates specified.
 
-**## 4. Calculate Booking (Get Prices)**
+## **4. Calculate Booking (Get Prices)**
 
 **Request URL:** `/apis/property/calculatebooking?propertyId={propertyId}&start={startDate}&end={endDate}&adults={adults}&children={children}&infants={infants}`
 
@@ -58,7 +58,7 @@ This endpoint allows you to create a lead. The lead information can later be use
 
 This will return a lead ID, which is essential when creating a booking.
 
-**## 6. Create Booking**
+## **6. Create Booking**
 **Request URL:** `/apis/booking`
 
 This endpoint pushes a new booking to iPRO. You can create various booking types such as provisional bookings, owner bookings, or standard bookings with or without payments.
@@ -75,7 +75,7 @@ This endpoint pushes a new booking to iPRO. You can create various booking types
 
 This call will return a `BookingId` and a `PaymentUrl` if payments are involved.
 
-**## 7. Check Properties Last Updated**
+## **7. Check Properties Last Updated**
 
 To ensure your property details are up-to-date, you need to monitor for updates in property information or rates. This is done by setting up a **CRON job** that checks for updates.
 
@@ -98,7 +98,7 @@ This will return a list of properties with updated details or rates within the s
 
 If the `Rates` or `PropertyDetails` are marked as updated, you will need to call the respective detail or rate endpoints to get the latest information.
 
-**## 8. Properties Availability Check**
+## **8. Properties Availability Check**
 
 In addition to checking property updates, it’s important to monitor property availability, especially when new bookings or blockouts occur. Use this endpoint to track properties with updated availability:
 
@@ -117,7 +117,7 @@ In addition to checking property updates, it’s important to monitor property a
 
 This will return a list of property IDs that have had availability changes, such as bookings or blockouts.
 
-**## 9. CRON Job Setup for Property Updates and Availability**
+## **9. CRON Job Setup for Property Updates and Availability**
 
 To keep your website or application synchronized with iPRO, set up a CRON job that runs every minute to check for property updates and availability changes.
 
@@ -131,7 +131,7 @@ To keep your website or application synchronized with iPRO, set up a CRON job th
    Track the time of the last successful CRON job. If your job fails and misses updates, adjust the `lastUpdated` parameter accordingly 
    (e.g., if the last successful check was 30 minutes ago, use `lastUpdated=30`).
 
-**## Conclusion**
+## **Conclusion**
 
 By following these steps, you can integrate iPRO's APIs into your platform, allowing you to manage property data, check availability in real-time, calculate booking costs, and process bookings efficiently. Setting up a reliable CRON job will ensure that your property information remains accurate and up-to-date with any changes in the iPRO system.
 
