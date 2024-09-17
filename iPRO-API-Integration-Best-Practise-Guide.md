@@ -24,7 +24,7 @@ Use this endpoint to pull detailed information for a specific property. You’ll
 
 This endpoint checks the availability of a property for specific days.
 
-*** Request Parameters:**
+* ** Request Parameters:**
   * `propertyId:` ID of the property to check.
   * `startDate:` Starting date for availability (in `YYYY-MM-DD` format).
   * `endDate:` Ending date for availability.
@@ -37,7 +37,7 @@ The response will provide live availability data for the property between the st
 
 This endpoint calculates the booking price based on the selected dates and number of guests.
 
-*** Request Parameters:**
+* ** Request Parameters:**
   * `propertyId`: ID of the property.
   * `startDate`: Check-in date.
   * `endDate`: Check-out date.
