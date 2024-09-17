@@ -81,7 +81,7 @@ This endpoint checks the availability of a property for specific days.
 
 The response will provide live availability data for the property between the start and end dates specified.
 
-**Example Response**
+**Response Example**
 
 ```
          "14":"OB",
@@ -134,7 +134,9 @@ This endpoint calculates the booking price based on the selected dates and numbe
 
 This will return the total price and any other financial details required to finalise the booking.
 
-**Example Response:**
+[View API guide](https://github.com/iprosoftware/api-csharp-client/wiki/Calculate-Booking)
+
+**Response Example**
 
 ```
 {
@@ -236,7 +238,9 @@ This endpoint allows you to create a lead. The lead information can later be use
 
 This will return a lead ID, which is essential when creating a booking.
 
-**Example Response:**
+[View API guide](https://github.com/iprosoftware/api-csharp-client/wiki/Create-Enquiry)
+
+**Response Example**
 
 ```
 {
@@ -282,7 +286,9 @@ This endpoint pushes a new booking to iPRO. You can create various booking types
 
 This call will return a `BookingId` and a `PaymentUrl` if payments are involved.
 
-Example Response:
+[View API guide](https://github.com/iprosoftware/api-csharp-client/wiki/Create-Booking)
+
+**Response Example**
 
 ```
 {
@@ -303,7 +309,7 @@ To ensure your property details are up-to-date, you need to monitor for updates 
 
 This will return a list of properties with updated details or rates within the specified timeframe.
 
-**Response Example:**
+**Response Example**
 
 ```
 [
