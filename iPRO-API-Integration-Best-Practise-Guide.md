@@ -236,6 +236,35 @@ This endpoint allows you to create a lead. The lead information can later be use
 
 This will return a lead ID, which is essential when creating a booking.
 
+**Example Response:**
+
+```
+{
+  "Id": 4373,
+  "Adults": 2,
+  "Children": 1,
+  "Infants", "1",
+  "Pets": "1",
+  "Budget": null,
+  "Comments": "Test from iPro",
+  "Notes": "Added from website IP 123.6.6.6.1 07/07/2020 14:53",
+  "Days": null,
+  "Email": "dayi@ipro-software.com",
+  "StartDate": "2015-11-23",
+  "EndDate": "2015-11-30",
+  "FullName": "Dayi Chen",
+  "Mobile": "13599927367",
+  "Phone": null,
+  "Properties": [
+    "8849",
+    "8862"
+  ],
+  "CreateDate": "2015-10-23T09:49:17.0365971Z",
+  "Currency": "€",
+  "NatureOfStay": "Birthday"
+}
+```
+
 ## **6. Create Booking**
 **Request URL:** `/apis/booking`
 
@@ -252,6 +281,16 @@ This endpoint pushes a new booking to iPRO. You can create various booking types
   * `PaymentMethod`: Payment method used (e.g., `Debit Card`).
 
 This call will return a `BookingId` and a `PaymentUrl` if payments are involved.
+
+Example Response:
+
+```
+{
+  "Success": true,
+  "BookingId": 3347,
+  "PaymentUrl":"http://booking.clientdomain.com/tenerife/golf-del-sur/villa-mountain-view?alttemplate=make-booking-payment&id=3683"
+}
+```
 
 ## **7. Check Properties Last Updated**
 
