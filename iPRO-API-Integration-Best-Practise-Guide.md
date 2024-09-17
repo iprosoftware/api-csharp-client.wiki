@@ -14,9 +14,14 @@ This endpoint retrieves the list of all properties available in the iPRO system.
 
 ```
 [
-    {"PropertyId":7858,"Details":{"Rates":"No","PropertyDetails":"Yes"}},
-    {"PropertyId":7864,"Details":{"Rates":"Yes","PropertyDetails":"Yes"}},
-    {"PropertyId":7902,"Details":{"Rates":"Yes","PropertyDetails":"Yes"}}
+  {
+    "PropertyId": 6921,
+    "PropertyReference": 1
+  },
+  {
+    "PropertyId": 6931,
+    "PropertyReference": 2
+  }
 ]
 ```
 
@@ -27,6 +32,42 @@ Use this endpoint to pull detailed information for a specific property. You’ll
 
 * **Request Parameter:** `{propertyId}` (Compulsory)
   *  The unique property ID.
+
+**Response Example**
+
+```
+{
+   "Id": 8864,
+   "Name": "Villa Mountain View",
+   "Suspended": false,
+   "Withdrawn": false,
+   "HideOnWebsite": false,
+   "HideCalendar": false,
+   "DisableOnlineBooking": false,
+   "MinRate": 1395,
+   "MaxRate": 1795,
+   "Currency": "£",
+   "CurrencyISO": "GBP",
+   "Intro": "This fabulous, contemporary villa...",
+   "Address": "145 Calle Alamo Park, Golf del Sur, Tenerife",
+   "Postcode": "38639",
+   "Country": "Canary Islands",
+   "Attributes": {
+      "Property Type": [{ "Id": 1368, "Name": "Villa" }],
+      "Bedrooms": [{ "Id": 1325, "Name": "4" }],
+      "Bathrooms": [{ "Id": 1381, "Name": "5" }],
+      "Sleeps": [{ "Id": 1195, "Name": "8" }],
+      "Amenities": [
+         { "Id": 1254, "Name": "Air Conditioning" },
+         { "Id": 1265, "Name": "Wi-Fi" },
+         { "Id": 1249, "Name": "BBQ" }
+      ]
+   },
+   "Images": [
+      { "Id": 11543, "Source": "http://azores-dev5.iprostage.com/media/1578868/AH759-Terrace.jpg" }
+   ]
+}
+```
 
 **## 3. Day Availability API (Live Availability)**
 **Request URL: **`/apis/property/dayavailability?propertyId={propertyId}&start={startDate}&end={endDate}`
@@ -39,6 +80,43 @@ This endpoint checks the availability of a property for specific days.
   * `endDate:` Ending date for availability.
 
 The response will provide live availability data for the property between the start and end dates specified.
+
+**Example Response**
+
+```
+         "14":"OB",
+         "15":"OB",
+         "16":"OB",
+         "17":"OB",
+         "18":"OB",
+         "19":"OB",
+         "20":"OB",
+         "21":"OB",
+         "22":"OB",
+         "23":"OB",
+         "24":"OB",
+         "25":"OB",
+         "26":"OB",
+         "27":"OB",
+         "28":"OB",
+         "29":"OB",
+         "30":"OB",
+         "31":"OB"
+      },
+      "9":{
+         "1":"OB",
+         "2":"OB",
+         "3":"OB",
+         "4":"OB",
+         "5":"OB",
+         "6":"OB",
+         "7":"OB",
+         "8":"OB",
+         "9":"OB"
+      }
+   }
+}
+```
 
 ## **4. Calculate Booking (Get Prices)**
 
