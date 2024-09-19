@@ -69,8 +69,8 @@ Use this endpoint to pull detailed information for a specific property. You’ll
 }
 ```
 
-**## 3. Day Availability API (Live Availability)**
-**Request URL: **`/apis/property/dayavailability?propertyId={propertyId}&start={startDate}&end={endDate}`
+## **3. Day Availability API (Live Availability)**
+**Request URL:** `/apis/property/dayavailability?propertyId={propertyId}&start={startDate}&end={endDate}`
 
 This endpoint checks the availability of a property for specific days.
 
