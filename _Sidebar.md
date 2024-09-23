@@ -1,5 +1,5 @@
 * [Get Started Authentication](/ipro-software/api-csharp-client/wiki/Get-Started)
-* [Get Started Best Practise](/api-csharp-client/wiki/iPRO-API-Integration-Best-Practise-Guide)
+* [Get Started Best Practise](/ipro-software/api-csharp-client/iPRO-API-Integration-Best-Practise-Guide)
 * Settings
   * [Sources](/ipro-software/api-csharp-client/wiki/Sources)
   * [Booking Rules](/ipro-software/api-csharp-client/wiki/Booking-Rules)
