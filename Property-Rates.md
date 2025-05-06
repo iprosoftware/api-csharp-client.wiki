@@ -13,6 +13,11 @@
 * `PricingGroupsRates` filled when "Enable Pricing Groups" is enabled for property. Rates are taken from Pricing Groups page.
 
 * `nextWeeks` this call will show all rates up to provided number of weeks forward (should be used together with startDate)
+
+* `version` Specifying version=2.0 will return results much faster, but they will not include the short break pricing section.
+
+The GroupSizeRates section in the returned data contains details of length of stay pricing if it has been used.  If you are using short break pricing this is returned in both the ShortBreaks and GroupSizeRates sections.
+
 _Response:_
 
 ```json
