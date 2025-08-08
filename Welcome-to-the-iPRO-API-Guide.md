@@ -18,6 +18,6 @@ To get started with the API—including authentication, request structure, endpo
 
 ## Postman documentation:
 
-👉 [View the iPRO API Reference and Postman Guide](https://api.iproprod.com/)
+👉 [View the iPRO API Reference and Postman Guide](https://api.ipro-software.com/)
 
 This guide provides hands-on tools to explore, test, and implement our endpoints directly within Postman or your preferred development environment.
